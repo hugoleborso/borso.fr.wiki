@@ -59,8 +59,8 @@ metrics; humans review monthly whether the input metrics still proxy the output 
 
 ## Where this is enforced
 
-- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
-- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
+- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
+- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
 - The `specification` skill's step-12 inconsistency sweep flags any "measurable objective" that
   reads like an output metric without a paired input metric.
 

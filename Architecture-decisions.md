@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-12T1838: The monorepo runs on Node 24 locally, in CI and in every Lambda](adr-2026-11-12T1838-the-monorepo-runs-on-node-24)
 - [ADR-2026-11-12T1724: API Lambdas import the Hono adapter from `@hono/aws-lambda`](adr-2026-11-12T1724-api-lambdas-import-the-hono-adapter-from-hono-aws-lambda)
 - [ADR-2026-11-12T0008: API Lambdas bundle with Sentry's esbuild plugin](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin)
 - [ADR-2026-11-11T1903: every app traces to Sentry at sample rate 1.0, and each API's wide event lands on its request span](adr-2026-11-11T1903-every-app-traces-to-sentry-at-full-rate)

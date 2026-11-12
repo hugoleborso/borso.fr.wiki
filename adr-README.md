@@ -10,9 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/.claude/skills/adr/standard.md).
+Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/adr/standard.md).
 Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/.claude/skills/adr/SKILL.md)):
+[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/adr/SKILL.md)):
 the interactive decision-support walk when a human invokes it, or a
 piloted mode that takes a pre-built payload when
 `/tech-lead-orchestrator` calls it.
@@ -118,6 +118,7 @@ No:
 | [2026-11-11T1903](adr-2026-11-11T1903-every-app-traces-to-sentry-at-full-rate) | every app traces to Sentry at sample rate 1.0, and each API's wide event lands on its request span | accepted | 2026-11-11 |
 | [2026-11-12T0008](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin) | API Lambdas bundle with Sentry's esbuild plugin, so the database shows in traces | accepted | 2026-11-12 |
 | [2026-11-12T1724](adr-2026-11-12T1724-api-lambdas-import-the-hono-adapter-from-hono-aws-lambda) | API Lambdas import the Hono adapter from `@hono/aws-lambda` | accepted | 2026-11-12 |
+| [2026-11-12T1838](adr-2026-11-12T1838-the-monorepo-runs-on-node-24) | The monorepo runs on Node 24 locally, in CI and in every Lambda | proposed | 2026-11-12 |
 
 ### Data layer
 
@@ -162,6 +163,7 @@ No:
 - 2026-10-06T2302. talos deploys to prod only; an app opts out of previews with `"borso": { "previews": false }`, because a talos preview would serve private content on a public host.
 - 2026-10-29T1139. pragma's 20:00 streak reminder runs on EventBridge Scheduler in `Europe/Paris`, production only, and invokes the API Lambda with a fixed payload, so the time holds across daylight saving and the job reuses the API's DSQL role; the cost is a second event shape on the API entry point.
 - [`2026-11-11T1658-lambda-source-maps-go-to-sentry-not-into-the-bundle.md`](adr-2026-11-11T1658-lambda-source-maps-go-to-sentry-not-into-the-bundle). a Lambda API uploads its source map to Sentry at bundling time and deletes it from the asset once the upload succeeded, instead of carrying 13.7 MB that Node parses on every cold start; chosen over simply dropping the map because minified frames make a production exception a guess, and the cost is `@sentry/cli` in every full-stack deploy.
+- [`2026-11-12T1838-the-monorepo-runs-on-node-24.md`](adr-2026-11-12T1838-the-monorepo-runs-on-node-24). local, CI and every Lambda move to Node 24 in one pull request, chosen over staying on Node 22 and over Node 26, which `aws-cdk-lib` 2.276.0 cannot deploy yet; the cost is a prod redeploy of every full-stack app at merge.
 
 ### Harness
 
@@ -202,5 +204,5 @@ referenced in the diff. The ADR's *Decision* paragraph sits at level 1
 (always visible); its *Alternatives considered* + *Evaluation rubric*
 sit at level 2 (`<details>`); its *Implementation pointers* sit at
 level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/open-pr/SKILL.md) carries the
 exact mapping.
