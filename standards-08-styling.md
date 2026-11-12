@@ -1,0 +1,164 @@
+# 08. Styling
+
+## Rule
+
+Component styles are Tailwind utility classes written on the JSX element. Each
+application has exactly one CSS file, which declares design tokens in a
+Tailwind version 4 `@theme` block, and it holds nothing else.
+
+## Reason
+
+The CSS cascade across many files is hard to review, because specificity fights,
+dead rules, and selector drift are all invisible in a diff. A Tailwind class
+sits on the element it styles, so a reviewer reads the styling and the structure
+together.
+
+Deleting a component also deletes its styles, which does not happen when the
+styles live in a separate file that nobody remembers to clean up.
+
+## What is banned
+
+CSS modules are banned. Styled components are banned. An `import './Foo.css'`
+line beside a component is banned. A global `.classname { … }` rule is banned.
+
+The one exception is a library that renders its own DOM, where there is no JSX
+element to carry a utility. Leaflet is the case: it builds its tiles, its zoom
+bar and its attribution itself. Write those rules inside a marked region that
+names the library and the reason, the same shape an `eslint-disable-next-line`
+takes, so a reviewer reads the claim next to the code:
+
+```css
+/* @third-party-dom leaflet: renders its tiles into DOM it owns, so no JSX
+   element exists to carry a utility class. */
+.course-map .leaflet-tile {
+  filter: brightness(0.92);
+}
+/* @end-third-party-dom */
+```
+
+The region exempts class selectors and nothing else. An element rule inside it
+still has to be layered, because that rule is about the cascade rather than
+about who owns the DOM.
+A second CSS file in an application is banned.
+
+## Design tokens
+
+The single CSS file declares the palette, the fonts, and the spacing scale
+inside `@theme`, and Tailwind version 4 turns each variable into a utility
+automatically, so a token named `--color-surface-raised` becomes
+`bg-surface-raised` and `text-surface-raised`.
+
+```css
+/* site/src/styles/tokens.css */
+@import 'tailwindcss';
+
+@theme {
+  --color-surface: oklch(98% 0.005 250);
+  --color-surface-raised: oklch(100% 0 0);
+  --font-display: 'Instrument Serif', serif;
+}
+```
+
+When a design bundle exists, copy its named CSS variables into `@theme`
+unchanged, so the names in the design and the names in the code stay the same.
+
+## Variants
+
+A component with more than two visual variants uses `cva` from
+`class-variance-authority`, so the variants are one typed table.
+
+```ts
+const buttonVariants = cva('inline-flex items-center rounded-md font-medium', {
+  variants: {
+    variant: {
+      primary: 'bg-accent text-accent-foreground hover:bg-accent/90',
+      ghost: 'bg-transparent hover:bg-surface-raised',
+      danger: 'bg-danger text-danger-foreground',
+    },
+    size: { small: 'h-8 px-3 text-sm', medium: 'h-10 px-4' },
+  },
+  defaultVariants: { variant: 'primary', size: 'medium' },
+});
+```
+
+Conditional class composition goes through `clsx`, and building a class name by
+string concatenation is banned, because Tailwind cannot see a class it did not
+find in the source.
+
+## Class order
+
+Write classes in the order layout, box, typography, colour, state, and
+responsive prefix, so that a long class list stays scannable.
+
+```tsx
+<button className="flex items-center gap-2 h-10 px-4 text-sm font-medium bg-accent text-white hover:bg-accent/90 lg:h-12">
+```
+
+## Mobile comes first
+
+Write the unprefixed classes for the 375 pixel layout, and add `sm:`, `md:`,
+and `lg:` for wider screens. See
+[05. Front end architecture](standards-05-frontend-architecture).
+
+## Enforced by
+
+- `oxlint:borso/no-component-css-imports` rejects an import of a `.css` file
+  from anywhere other than the application entry point.
+- `oxlint:borso/no-string-concatenated-class-names` rejects a template literal
+  in a `className` attribute and points at `clsx`.
+- `oxlint:borso/no-circle-in-non-uniform-svg` rejects a `<circle>` inside an SVG
+  that scales unevenly, where it renders as an ellipse.
+- `oxlint:borso/no-flex-one-in-auto-height-dialog` rejects `flex-1` on a child of
+  a column inside a `dialog` that declares no height of its own. `flex-1` is
+  `flex: 1 1 0%`, and a percentage basis in a container whose height comes from
+  its content resolves to zero on an engine that follows the specification —
+  Blink draws it anyway, WebKit does not, so the dialog reaches a phone as a
+  bare title bar. `flex-auto` starts from the content instead. The rule stays
+  quiet on a dialog carrying `h-dvh` or `h-[85vh]`, and on a `flex-1` inside a
+  row, where the main axis is the width the dialog already has.
+- `oxlint:borso/no-scroll-container-on-main` rejects an `overflow-auto` or
+  `overflow-scroll` class on a `<main>` element. The document is the one thing
+  that scrolls: a shell that is exactly one screen tall and scrolls inside
+  `<main>` still has a window iOS can scroll to show a focused field, and on an
+  installed app that offset can stay after the keyboard closes, lifting the
+  shell over an empty band. Scroll areas inside dialogs and scenes are `div`s
+  and are not affected.
+- `oxlint:borso/no-arbitrary-tailwind-value (pragma/site)` rejects a
+  `text-[`, `bg-[`, `rounded-[` or `shadow-[` class and a raw hex, `rgb(`,
+  `rgba(` or `hsl(` colour in a class string, a `*_CLASS` constant or a
+  `.variants.ts` table, and a colour set through `style` anywhere but `Avatar`
+  and `MemberMark`, the two places a member's stored colour reaches the screen.
+  Every value the design uses has a name in `tokens.css`
+  ([ADR-2026-10-27T1115](adr-2026-10-27T1115-pragma-design-system-is-notebook-with-grafts)).
+- `oxlint:borso/no-vertical-scroll-container (pragma/site)` rejects
+  `overflow-auto`, `overflow-y-auto`, `overflow-scroll` and `overflow-y-scroll`
+  outside `Sheet` and the two scene views. The document scrolls; a list that
+  scrolls inside it traps a thumb that meant to scroll the page.
+- `test:design-tokens.utils.test.ts` reads pragma's `tokens.css`, fails on a
+  listed text pair under 4.5:1 in either scheme, and compiles every colour,
+  text, radius and shadow utility found under `site/src` through Tailwind: a
+  class naming a token the stylesheet does not define generates nothing, and the
+  test names the file. That is how `bg-surface` shipped unnoticed.
+- `script:scripts/check-single-stylesheet.sh` fails an application that ships
+  more than one `.css` file under its site directory. It reads the git index
+  rather than walking the filesystem, because `coverage/` and `.stryker-tmp/`
+  are gitignored and both contain CSS.
+- `script:scripts/check-stylesheet-contents.sh` reads that one file and rejects
+  a class selector, an id selector other than `#root`, and an element rule
+  written outside `@layer`. The last one matters because unlayered CSS outranks
+  every utility Tailwind emits, so a top-level `body { … }` silently beats the
+  classes on the element it targets.
+- `script:scripts/check-tailwind-arbitrary-variants.sh` rejects an arbitrary
+  variant whose bracket opens on a bare word, e.g. `[body.jumping_&]:opacity-0`.
+  Tailwind reads that as an attribute selector, the attribute name is invalid,
+  and the utility is dropped without an error — no rule, no warning, and a class
+  in the markup that looks correct. It runs over `.html` as well as `.tsx`,
+  because half the class attributes in this repository are in an entry point no
+  linter opens.
+- `reviewer` checks that a set of more than two visual variants goes through
+  `cva` rather than a conditional expression.
+- `reviewer` checks that a visual effect added to an existing screen is made out
+  of what that screen already renders, where it can be. An effect drawn over a
+  page that already draws something similar is two of that thing, one of them
+  fake; see
+  [`docs/dantotsus/two-starfields-one-of-them-fake.md`](dantotsus-two-starfields-one-of-them-fake).

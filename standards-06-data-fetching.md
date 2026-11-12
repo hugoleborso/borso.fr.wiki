@@ -1,0 +1,266 @@
+# 06. Data fetching
+
+## Rule
+
+Every call from a front end to its own back end goes through TanStack Query,
+and every request and response type comes from the Hono client. A front end
+never calls `fetch` against its own API, and it never declares a response type
+by hand.
+
+## Reason
+
+A hand-written fetch helper re-declares the response shape, so the front end
+and the back end hold two copies of the same contract and the copies drift. The
+drift compiles, and it fails at runtime.
+
+The Hono client removes the second copy. You export the router type from the
+API entry point, the front end reads it, and a renamed field on the back end
+becomes a TypeScript error in the component that reads it.
+
+TanStack Query removes the second problem, which is that hand-rolled fetching
+in React means writing loading state, error state, caching, deduplication, and
+refetching over and over, and getting one of the five wrong each time.
+
+## Wiring the Hono client
+
+The API exports the type of its router:
+
+```ts
+// api/src/app.ts
+const apiRouter = app
+  .route('/api/runners', runnerController)
+  .route('/api/punches', punchController);
+
+export type AppRouter = typeof apiRouter;
+```
+
+The front end builds one client from the type:
+
+```ts
+// site/src/lib/api.ts
+import { hc } from 'hono/client';
+import type { AppRouter } from '../../../api/src/app';
+
+export const api = hc<AppRouter>(API_BASE === '' ? '/' : API_BASE, {
+  init: { credentials: 'include' },
+});
+```
+
+Then every call is typed on both ends:
+
+```ts
+const response = await api.api.runners[':runnerId'].$get({
+  param: { runnerId },
+});
+```
+
+The API base URL matters, because the front end and the API sit on different
+origins in preview and in production. A relative `/api/...` string reaches the
+static site distribution, which has no `/api` behaviour, so the request falls
+through to the single page application and returns the 404 page. Always build
+URLs through the client.
+
+## Query modules
+
+Query keys and hooks live in one module per domain, under
+`site/src/lib/queries/<domain>.ts`, so that no caller invents a key.
+
+```ts
+export const runnerQueryKeys = {
+  all: ['runners'] as const,
+  detail: (runnerId: string) => ['runners', runnerId] as const,
+};
+
+export function useRunner(runnerId: string) {
+  return useQuery({
+    queryKey: runnerQueryKeys.detail(runnerId),
+    queryFn: async () => {
+      const response = await api.api.runners[':runnerId'].$get({
+        param: { runnerId },
+      });
+      return response.json();
+    },
+  });
+}
+```
+
+Reads use `useQuery`, and writes use `useMutation`.
+
+A mutation is one of three shapes, and it says which by carrying the marker of
+the blueprint it follows. Ask whether the client can name the row the server
+will return.
+
+| It can | Optimistic | `onMutate` writes the predicted state and `onError` restores the snapshot. Nothing refetches. `query-optimistic-mutation`. |
+| Everything but the identifier | Optimistic insert | `onMutate` writes the row under an identifier the client generates and keeps it in the context, and `onSuccess` swaps that row for the one the response carries. Nothing refetches. `query-optimistic-insert`. |
+| It cannot | Pessimistic | No `onMutate`. `onSuccess` invalidates the affected key, and the header says why the optimistic path is refused. `query-pessimistic-mutation`. |
+| No cached query holds the result | Uncached | A `mutationFn` and nothing else, with the header naming whatever does surface the write. `query-uncached-mutation`. |
+
+Reach for pessimistic only when the server computes something, e.g., a parsed
+file, a derived timestamp, a generated identifier. A status change, a delete
+and a reorder are all fully determined by the request, so they are optimistic
+and a spinner on one of them is a defect rather than a style.
+
+## A mutation that wrote the cache never refetches it
+
+A mutation carrying `onMutate` has already written the state it predicted, so
+refetching from that same mutation adds no data, and it can revert the user
+interface: an immediate `GET` after a write may be served by a different Lambda
+on a different DSQL connection that still sees the state from before the commit.
+DSQL read after write consistency holds per connection and not across
+connections.
+
+An insert is not the exception it looks like. The one thing its client cannot
+predict is the identifier, and the response carries it, so the insert settles
+from its own answer through `query-optimistic-insert` rather than from a `GET`
+that could take the new row straight back out of the list.
+
+A *sibling* key is a different matter, and needs no exception: the rule below
+expands both keys through the key factory, so refetching `editionKeys.current()`
+beside an optimistic write of `editionKeys.list()` passes on its own.
+`reportUnusedDisableDirectives` is on, so writing a disable there now fails for
+the opposite reason.
+
+Before reaching for that, ask whether the projection is derivable, because it
+usually is. `current` on `last-loop-lepin` is a pure selection over the very
+list the mutation just rewrote, so it lives in `apps/last-loop-lepin/domain/`
+and both sides apply it: the endpoint to answer the first read, and `onMutate`
+to keep the answer current without one. A refetch is the fallback for a
+projection the client genuinely cannot compute, not the first move.
+
+The two accounts are
+[`docs/dantotsus/optimistic-reorder-reverted-by-stale-dsql-read.md`](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read)
+and
+[`docs/dantotsus/the-blueprint-that-mandated-the-refetch-that-undid-it.md`](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it).
+
+## The one allowed direct fetch
+
+Uploading a file to a presigned S3 URL uses `fetch` directly, because the
+request goes to Amazon and not to our API, and the Hono client knows nothing
+about it. The presign call itself still goes through the client and through
+`useMutation`.
+
+## Forms
+
+A form uses `@tanstack/react-form`, so that field state, validation, dirty
+tracking, submission, and arrays of fields all go through one
+`useForm({ defaultValues, validators, onSubmit })` call. The validator wraps
+the same Zod schema the back end uses, so the two cannot disagree.
+
+Six `useState` calls for six fields, with a hand-written submit handler, is
+banned.
+
+## Tables
+
+A table, a grid, or a matrix uses `@tanstack/react-table` in its headless form,
+so that sorting, filtering, and virtualisation come from the library. A
+hand-rolled `<table>` with manual sort and filter state is banned.
+
+## Reporting goes through one adapter
+
+A reporting client, e.g. Sentry, is imported in exactly one module per
+application, under `site/src/observability/`, and every component calls a
+function that module exports.
+
+The vocabulary is the reason. A breadcrumb carries a category, a level and a
+message, and when each call site picks its own, two screens report the same
+thing under two spellings and the dashboard cannot group them. The adapter
+fixes those in one place and takes the event name as a closed union, so a name
+that does not exist is a type error rather than an event nobody finds.
+
+That module is named `<vendor>.adapter.ts`, so the folder and
+[ADR-2026-08-15T0234](adr-2026-08-15T0234-outbound-calls-live-in-adapter-files) agree rather
+than compete. They are answering different questions: the folder is a *scope*,
+and it is the narrower rule, because a reporting SDK is the one outbound
+dependency whose call sites are the whole application rather than one bounded
+context; the suffix is a *layer*, and the architecture map reads it off the path
+to know that the edge to the vendor leaves from here. A reporting module that
+kept a plain name would sit in the right folder and still land on the map with
+no layer at all.
+
+`apps/last-loop-lepin/site/src/observability/sentry.ts` is the one module that
+predates the suffix and has not been renamed.
+
+## Optimistic writes run one at a time
+
+A mutation that writes the cache in `onMutate` declares a `scope: { id }`,
+shared by every mutation in its file. TanStack Query still runs `onMutate` at
+once, so the screen moves on the tap, and holds the request until the previous
+answer is in (measured in `@tanstack/query-core` 5.102.8, `mutation.ts`, where
+`onMutate` runs before `retryer.start()` and only the retryer waits on
+`canRun`).
+
+The reason is that the client never refetches what it wrote, so it cannot see
+the server keep an older write. Two requests in flight at once can commit in
+either order. On 2026-10-31 two setlist reorders sent 577 ms apart reached prod
+together, and the first sent answered last, 1.65 s against 394 ms. Each carried
+the whole order, so whichever committed last won, and the screen kept showing
+the other one until the next visit refetched. On PR #234 the same race hit the
+study log and undo, which both answered the member's flames.
+
+## One request per item, and the read batch
+
+A site reads a collection in one request. It never sends one request per item of
+a list, and it never awaits a read inside a loop. When per-item keys have to be
+warm, it seeds them from the list response with `setQueryData`.
+
+The reason is the ceiling. A production API answers 10 requests at once, because
+its reserved concurrency is also its limit (`DEFAULT_RESERVED_CONCURRENCY` in
+`infra/cdk/src/constructs/lambda-api.ts`). On 2026-11-04 one member opening
+pragma sent a request per song, and the API refused 193 requests in one minute
+(measured, [the dantotsu](dantotsus-forty-requests-at-a-ten-seat-function)).
+
+pragma folds the reads issued in one tick into one `POST /api/read-batch`, with
+at most 10 reads per batch and 2 read requests in flight per tab
+([ADR-2026-11-05T0445](adr-2026-11-05T0445-pragma-reads-leave-in-one-batch-per-tick)).
+The batch does not make a fan-out free. A list longer than 10 becomes several
+batches, and each item still costs its own database read in the Lambda. The other
+full-stack apps have no batch, so there each item is a request of its own.
+
+An awaited read in a loop waits for the one before it. N reads take N round trips,
+and none of them shares a batch.
+
+A literal array of a fixed number of calls, such as `Promise.all([a(), b()])`, is
+bounded and allowed. A write in a loop is allowed, because the order of writes
+matters. A fan-out that is bounded by the data model carries an inline disable
+whose reason names the bound and where it was measured.
+
+## Enforced by
+
+- `oxlint:borso/no-vendor-sdk-outside-adapter` rejects an import of a reporting
+  SDK from anywhere under `site/` other than `observability/`.
+- `oxlint:borso/no-direct-api-fetch-in-site` rejects a `fetch` call whose URL
+  literal starts with `/api/`.
+- `oxlint:borso/no-api-anchor-in-site` rejects a JSX attribute whose literal
+  value starts with `/api/`.
+- `oxlint:borso/no-server-state-in-use-state` rejects a `useEffect` that calls
+  `fetch` or an API client method and then sets state.
+- `oxlint:borso/no-discarded-await-before-navigation` rejects a write whose
+  promise is dropped on the way to a route change, where the failure would land
+  on a screen nobody is looking at.
+- `oxlint:borso/no-refetch-of-optimistically-written-query` rejects an
+  `invalidateQueries` or `refetchQueries` call whose key covers one the same
+  mutation wrote in `onMutate`, including one reached through a helper declared
+  in the same file. It expands each key through its factory, so a sibling key
+  passes and a prefix of a written key does not; a key it cannot expand, such as
+  one from a factory declared in another file, counts as covering.
+- `oxlint:borso/no-request-fan-out-in-site` rejects, under `apps/*/site`, an
+  array iteration (`.map`, `.flatMap`, `.forEach`, `.reduce`, `.filter`, `.some`
+  and the rest, or `Array.from`) whose callback sends a request, directly or
+  through a function declared in the same file, and a `useQueries` or
+  `useSuspenseQueries` over a mapping. In a loop body it rejects a request sent
+  without `await`, and a read (`$get`, `query`, `fetchQuery`, `prefetchQuery`,
+  `ensureQueryData`) awaited on its own or inside an awaited `Promise.all`. A
+  literal array, an awaited write in a loop and a request inside an event
+  handler pass.
+- `oxlint:typescript/no-unsafe-assignment` fails on a response value that
+  has lost its type.
+- `oxlint:no-restricted-imports` rejects a database package imported from a
+  site. The typed client is the only way across, and a bundler pulling `pg` into
+  a browser build fails at run time rather than at build time.
+- `reviewer` checks that a mutation whose full result the client already holds
+  reconciles from the response rather than refetching, because an immediate read
+  after a write can be served a pre-commit snapshot.
+- `oxlint:borso/optimistic-mutation-declares-scope` rejects a `useMutation`
+  whose options carry `onMutate` and no `scope`.
+- `reviewer` checks that a form goes through `useForm` rather than a chain of
+  `useState`, and that a grid goes through `useReactTable`.

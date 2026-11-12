@@ -1,0 +1,100 @@
+---
+summary: 'Measured: a hosted session can merge and push to any branch, cannot dispatch a workflow, reach GraphQL (`gh pr view`) or read Dependabot alerts, and the `merged` field and `get_diff` size mislead.'
+triggers:
+  commands:
+    - 'workflow_dispatch|actions_run_trigger'
+    - 'gh auth status'
+    - 'gh pr (view|checks|status|list)\b'
+  output:
+    - 'The token in GH_TOKEN is invalid'
+    - 'GitHub GraphQL is not available'
+    - 'Resource not accessible by integration'
+---
+
+# What a hosted session cannot do on GitHub
+
+Measured on claude.ai/code against `hugoleborso/borso.fr`, 2026-08-20.
+Probe before believing any of it — this is what the API said that day,
+not a policy that cannot change.
+
+## It can
+
+- Read and write pull requests: list, read diffs, comment, review,
+  **merge**. Merging to `main` worked, despite CLAUDE.md's standing
+  note that only the human merges — that note is a working agreement,
+  not a permission boundary.
+- Close pull requests, apply labels, resolve review threads.
+- Push to any branch in the repository, including a `dependabot/*`
+  branch. Pushing a fix commit onto a Dependabot branch is how you get
+  a red Dependabot pull request green; Dependabot stops rebasing a
+  branch once it carries a commit that is not its own.
+- Read AWS. The session is `AI-Dev-ReadOnly`; `aws … get-…` and
+  `describe-…` work, writes do not.
+
+## It cannot
+
+**Dispatch a workflow.** Three independent routes, all refused:
+
+| Route | Result |
+| --- | --- |
+| `mcp__github__actions_run_trigger` | `403 Resource not accessible by integration` — the App token has no `actions: write` |
+| `curl` with `$GH_TOKEN` | `403 GitHub access is not enabled for this session` |
+| `curl` with `$GITHUB_TOKEN` | same |
+
+`GH_TOKEN` and `GITHUB_TOKEN` are both *set* in the environment and
+both rejected at the agent proxy, so a non-empty token is not evidence
+of anything. There is no git credential helper to borrow from.
+
+**List or delete environments.** `/repos/{owner}/{repo}/environments` answers
+HTTP 403 through the session proxy (measured by the operator before PR #236).
+Purge environments from a local session; see
+[`github-environments-outlive-their-pull-requests.md`](knowledge-github-environments-outlive-their-pull-requests).
+
+**`gh auth status` lies about `gh api`.** Measured 2026-10-29: the `gh` CLI
+is installed, `gh auth status` prints `The token in GH_TOKEN is invalid`, and
+`gh api repos/hugoleborso/borso.fr/pulls/224` still answers, because the agent
+proxy authenticates the request. Probe the one `gh api` call you need instead
+of reading the status line. PR #224's `ci-metrics` agent lost time to it.
+
+**GraphQL.** Measured 2026-11-04: every `gh` command that asks GraphQL,
+such as `gh pr view` and `gh pr checks`, answers `HTTP 403: GitHub GraphQL is
+not available from Claude Code sessions`. Ask REST instead, for example
+`gh api repos/{owner}/{repo}/pulls/<n> --jq .head.sha`. A hook that hid the 403
+behind `2>/dev/null` printed `unknown` on every hosted merge for a week; see
+[`the-merge-hook-asked-the-one-api-the-proxy-refuses`](dantotsus-the-merge-hook-asked-the-one-api-the-proxy-refuses).
+
+**Queue a merge for when CI goes green.** `mcp__github__enable_pr_auto_merge`
+answers `Auto-merge is not enabled for this repository`, measured on PR #153 on
+2026-10-10: the setting is off in the repository, not refused to the session.
+When the operator says "merge" while checks still run, wait for the
+`check_suite.completed` event on the subscribed pull request, read the check
+runs, then call `merge_pull_request` with `expectedHeadSha`.
+
+The practical consequence: **`workflow_dispatch`-only workflows are
+operator-only.** `shared-deploy` is the one that matters here. An
+agent can tell you a deploy is owed and can show you exactly what it
+will change; it cannot press the button.
+
+## Two API results that mislead
+
+- `list_pull_requests` returns `"merged": false` on a pull request
+  that *is* merged, while `merged_at` carries the timestamp. Trust
+  `merged_at`, or the merge commit in `git log`.
+- `search_pull_requests` does not populate `merged_at` at all.
+- Both `pull_request_read method: get_diff` and
+  `search_pull_requests` routinely exceed the tool-result token cap on
+  this repository — a Dependabot lockfile diff is 111k characters, a
+  PR search 1.1 MB. Fetch the branch and diff locally instead:
+
+  ```bash
+  git fetch origin "$branch:refs/remotes/origin/$branch"
+  git diff origin/main...origin/$branch -- pnpm-workspace.yaml '*package.json'
+  ```
+
+## Dependabot alerts answer 403 even once enabled
+
+_2026-11-05, PR #278._ The repository had Dependabot alerts disabled. Once the
+operator enabled them, the alerts API answered
+`403 Resource not accessible by integration`, because the session's GitHub
+token carries no Dependabot alerts permission. The operator decided that
+`pnpm audit` is the vulnerability source a session reads.

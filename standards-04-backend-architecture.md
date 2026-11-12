@@ -1,0 +1,243 @@
+# 04. Back end architecture
+
+## Rule
+
+Every back end is a set of vertical slices, with one folder per bounded context
+and the same five or six file names inside each folder. There is no horizontal
+`controllers/`, `services/`, or `domain/` folder.
+
+```
+api/src/
+  auth/
+    auth.controller.ts     HTTP only
+    auth.service.ts        orchestration, input and output
+    auth.repository.ts     Drizzle queries only
+    auth.schema.ts         Drizzle tables and Zod input schemas
+    auth.core.ts           pure rules, optional
+    auth.adapter.ts        the only file that leaves the process, optional
+    auth.types.ts          types shared inside the slice, optional
+    auth.*.test.ts         one sibling test per file
+  helpers/
+    geo/  gpx/  sun/       cross-cutting, and still layered
+```
+
+An outbound call — a `fetch`, a vendor SDK client — lives in
+`<domain>.adapter.ts`, never in the service or the repository. A repository is
+database access and a service is orchestration; neither also means "and
+sometimes the network". `borso/no-outbound-call-outside-adapter` enforces it,
+and [ADR-2026-08-15T0234](adr-2026-08-15T0234-outbound-calls-live-in-adapter-files) records why.
+
+## Reason
+
+A feature changes across all four layers at once. When the layers are folders,
+one change touches four directories, and the reviewer holds four files open.
+When the layers are file names inside one folder, the whole change is one
+directory listing.
+
+The slice also draws the ownership line. Only `punch.repository.ts` may query
+the punch tables, and while the rule holds, you can answer "what writes to
+this table" by opening one file.
+
+## The controller dispatches
+
+A handler does three things, which are validating the input, calling one
+service method, and shaping the response.
+
+```ts
+punchController.post('/punches', zValidator('json', createPunchSchema), async (context) => {
+  const punch = await punchService.recordPunch(context.req.valid('json'));
+  return context.json(punch, 201);
+});
+```
+
+A controller may not call `map`, `filter`, `reduce`, or `find` over domain
+data, and it may not hold a business condition or assemble a response object
+inline. It may not make a second service call that exists only because the
+first one did not do enough, and the orchestration moves into the service
+instead.
+
+A controller with logic in it is a service that nobody has extracted yet.
+
+## The service orchestrates
+
+The service owns the workflow, so it calls repositories, calls `.core.ts`
+functions to decide, calls other services, and manages transactions.
+
+The service is the one layer that is allowed to be impure and interesting at
+the same time, which is why every decision inside it delegates to a pure
+function.
+
+```ts
+export async function registerPunch(input: RegisterPunchInput, now: Date): Promise<LoopPunch> {
+  const edition = await getEdition(input.editionSlug);
+
+  const validation = validatePunchTiming(edition, now);
+  if (!validation.ok) throw new PunchRejectedError(validation.reason);
+
+  return await recordPunchUnlessLoopTaken(buildPunch(input, validation.loopIndex, now));
+}
+```
+
+`validatePunchTiming` is pure, it lives in `punch.core.ts`, and it holds every
+branch, so the service reads as a sentence.
+
+## A rule about rows another request can write is held by a key
+
+A decision computed from rows the service read is already stale when the
+service writes. Two requests for the same thing arrive together, both read the
+same rows, both pass the same pure check, and both write. That is how
+`last-loop-lepin` recorded two punches for one loop from a double tap, and how
+`banana-rush` seated five players at a three seat table. See
+[the dantotsu](dantotsus-five-monkeys-at-a-three-seat-table).
+
+So "at most one of these", "no more than N of these" and "nobody else has this
+one" are never decided from a read. The write claims them: a row whose primary
+key is exactly the thing that must be unique, inserted with
+`onConflictDoNothing` in the same transaction as the real write, and losing the
+claim is the refusal. Voiding or releasing the thing deletes the claim in the
+same transaction. The pure check may still run first, to answer the ordinary
+case with a named reason, but the key is what holds the rule.
+
+```ts
+const isRecorded = await runInOneTransaction(async (executor) => {
+  if (!(await didClaimLoop(executor, punch))) return false;
+  await insertPunch(executor, punch);
+  return true;
+});
+if (!isRecorded) throw await buildConflictError(punch);
+```
+
+A unique index is not a substitute on Aurora DSQL, which builds every non
+primary index asynchronously, and a partial one is refused outright. The
+blueprints are `repository-write-refused-by-the-primary-key`,
+`repository-owned-transaction-losing-a-race-quietly` and
+`schema-dsql-constraints`.
+
+The same question applies to anything a process keeps for itself, such as a
+counter or a cache in a module variable: two Lambda instances each hold their
+own copy, so a rule held there holds per instance and not for the application.
+
+## The repository reads and writes
+
+A repository holds Drizzle queries and transactions and nothing else, with no
+business condition, no derived field, and no formatting. It is the only file in
+the slice that imports the database client.
+
+```ts
+export function listForRunner(runnerId: string): Promise<Punch[]> {
+  return database
+    .select()
+    .from(punchesTable)
+    .where(eq(punchesTable.runnerId, runnerId))
+    .orderBy(asc(punchesTable.recordedAt));
+}
+```
+
+A repository method returns rows, arrays of rows, or a count. When it would
+return a shape the database does not have, the mapping moves into a `.core.ts`
+function that the service calls.
+
+## The schema defines the data once
+
+Drizzle table definitions and the Zod schemas for HTTP input live in the same
+file, because they describe the same nouns. Types come from both and are never
+hand-written. See [03. Typing](standards-03-typing).
+
+## The core file holds the rules
+
+The core file is pure, fully covered, and mutation tested. See
+[02. Purity and core files](standards-02-purity-and-core-files).
+
+## Rules across slices
+
+A controller may import only its own service, its own schema, and framework
+packages, and it may never import another slice's service or any repository.
+
+A service may import another slice's service, and it may never import another
+slice's repository, because reaching into a foreign repository takes ownership
+of a table that belongs to someone else.
+
+A repository imports nothing from another slice, and a `.core.ts` file imports
+only types and other pure functions.
+
+When two slices need the same rule, the rule moves to
+`helpers/<topic>/<topic>.core.ts` rather than into one of the two slices.
+
+## Errors
+
+A service throws a named domain error, and the controllers translate errors to
+status codes in one place, which is a Hono `onError` handler, rather than in a
+`try` and `catch` block per route.
+
+```ts
+export class PunchRejectedError extends Error {
+  constructor(readonly reason: PunchRejectionReason) {
+    super(reason);
+  }
+}
+```
+
+The mapping from error to status code is a lookup table in a `.core.ts` file,
+so it is a pure function of the error and it has tests.
+
+## Who the client is
+
+A limit that counts per client, such as a sign-in rate limit, keys on
+`readClientAddress(context)` from `helpers/client-address/`, never on a request
+header. `X-Forwarded-For` begins with whatever the client sent and CloudFront
+only appends after it, so a key read from it is chosen by the attacker. The
+helper trusts the viewer address that the CloudFront function writes only when
+the request also carries the origin-verify secret, and otherwise uses the
+address API Gateway accepted the connection from.
+
+```ts
+const clientAddress = readClientAddress(context);
+```
+
+A bucket that has to hold across Lambda instances lives in the database and
+is bumped by one `INSERT ... ON CONFLICT DO UPDATE ... RETURNING` statement, so
+two concurrent requests cannot both read the old count. See the
+`repository-atomic-counter` blueprint and
+[the dantotsu](dantotsus-rate-limits-keyed-on-a-header-the-client-writes).
+
+## Enforced by
+
+- `oxlint:borso/no-controller-imports-outside-service` keeps a controller to its
+  own service, its own schema, and the framework.
+- `oxlint:borso/no-cross-slice-repository-imports` stops a service reaching into
+  another slice's repository.
+- `oxlint:borso/no-database-client-outside-repository` allows the client import
+  only in `*.repository.ts` and `database/client.ts`.
+- `oxlint:borso/no-array-methods-in-controllers` rejects `map`, `filter`,
+  `reduce`, `find`, `some`, and `every` in a `*.controller.ts` file.
+- `oxlint:borso/no-outbound-call-outside-adapter` keeps a call that leaves the
+  process inside an `*.adapter.ts` file.
+- `oxlint:borso/no-horizontal-folders-in-api` rejects `domain/`, `controllers/`,
+  `services/`, `repositories/` and `routes/` inside `api/src/`, where every rule
+  has an owning bounded context. It does not touch `apps/<app>/domain/`, which
+  sits beside `api/` rather than inside it and holds only what both sides read.
+  See [ADR-2026-08-13T0026](adr-2026-08-13T0026-pragma-domain-folder-for-cross-boundary-rules).
+- `oxlint:borso/no-client-supplied-address-header` rejects `X-Forwarded-For`,
+  `X-Real-IP`, `Forwarded` and the other client-written address headers as
+  string literals in API source, and the trusted viewer address header outside
+  the one file that checks it against the origin secret.
+- `reviewer` checks that a rate-limit bucket meant to hold across instances is
+  bumped in one statement rather than read and then written.
+- `oxlint:borso/conditions-live-in-pure-functions` covers business branches
+  everywhere else. See
+  [02. Purity and core files](standards-02-purity-and-core-files).
+- `oxlint:no-restricted-imports` keeps `apps/<app>/domain/` free of React, Hono,
+  Drizzle, the AWS SDKs and either side's own modules. ADR-2026-08-13T0026 justifies that
+  folder entirely on both sides reading it, and one framework import ends that.
+- `reviewer` checks that a repository returns rows, arrays and counts rather
+  than a shape it derived, because a repository that projects is a service.
+- `reviewer` checks that a multi-table write is wrapped in one transaction owned
+  by the service.
+- `test:punch.service.test.ts` fires the same punch twice at once against the
+  back-e2e Postgres and asserts that one is refused and one punch was written.
+- `test:games.controller.test.ts` seats more players at once than the table
+  holds, and two players on one monkey, and asserts the extra ones are refused.
+- `reviewer` checks that a rule about rows another request can write, or state
+  another process holds, is held by a primary key or a single conditional write
+  rather than by a check over rows read earlier. It is the scale pass of
+  `/technical-validation`.

@@ -1,0 +1,288 @@
+---
+summary: 'Aurora DSQL is not Postgres: no jsonb, no foreign keys, one DDL per transaction, no partial indexes, no advisory locks, retries need `IF NOT EXISTS`.'
+triggers:
+  paths:
+    - 'apps/*/api/src/database/migrations/*.sql'
+    - 'infra/cdk/src/internal/migration-runner/*.ts'
+  output:
+    - 'datatype \w+ not supported'
+    - 'unsupported ALTER TABLE'
+    - 'multiple ddl statements not supported'
+    - '(USING|WHERE) not supported for CREATE INDEX'
+    - 'function pg_\w+ not supported'
+    - 'unsupported mode\. please use CREATE INDEX ASYNC'
+    - 'Found duplicate key while validating index'
+    - 'exists but is INVALID'
+---
+
+# Aurora DSQL is not a drop-in for Postgres
+
+DSQL ships a Postgres wire protocol, accepts most DML, and reads like
+the real thing under `psql`. But its DDL and connection layers diverge
+in ways drizzle-kit's default emission walks into face-first. This page
+catalogues every divergence we hit while bringing `last-loop-lepin`
+online so future apps don't re-discover them one CFN rollback at a
+time.
+
+## 1. No `jsonb` column type
+
+Hitting:
+
+```
+datatype jsonb not supported
+```
+
+at migration time. DSQL only supports `text`/`json` (no `jsonb`); the
+serverless storage layer doesn't have the same binary backing as RDS
+Postgres.
+
+**Adaptation:** store JSON as `text`, JSON.stringify at insert,
+JSON.parse + zod-validate at read. See `editions.gpx` in
+`apps/last-loop-lepin/api/src/edition/edition.schema.ts` + the
+`rowToEdition` parser in `edition.repository.ts`.
+
+## 2. `ALTER TABLE ADD CONSTRAINT` (foreign keys) is rejected
+
+```
+unsupported ALTER TABLE ADD CONSTRAINT
+```
+
+DSQL doesn't enforce FK semantics at write time anyway. Drizzle-kit
+emits FKs as a final `ALTER TABLE ADD CONSTRAINT` block at the bottom
+of each migration; DSQL refuses the statement and rolls back.
+
+**Adaptation:** drop `.references()` from drizzle schemas entirely.
+Domain invariants (don't insert a punch without a runner first) live
+in the service layer. Regenerate migrations after dropping the FKs
+(`drizzle-kit generate` then verify the migration has `0 fks`).
+
+## 3. Multi-DDL transactions are rejected
+
+```
+multiple ddl statements not supported in a transaction
+```
+
+`postgres-js`'s `sql.unsafe(<multi-statement>)` wraps a migration's
+CREATE TABLE / CREATE INDEX / ALTER TABLE block in a single tx.
+DSQL refuses.
+
+**Adaptation:** the migration runner
+(`infra/cdk/src/internal/migration-runner/index.ts`) splits on
+drizzle-kit's `--> statement-breakpoint` marker and runs each
+statement in its own round-trip.
+
+## 4. Partial reruns must use `IF NOT EXISTS`
+
+If migration N succeeds halfway, the `_migrations` row isn't written,
+and the retry restarts from statement 1 → `relation X already
+exists`.
+
+**Adaptation:** the migration runner rewrites `CREATE TABLE/INDEX/
+SCHEMA` to inject `IF NOT EXISTS` so retries are idempotent. See
+`makeIdempotent` in the runner.
+
+## 5. `CREATE INDEX … USING <method>` is rejected
+
+```
+USING not supported for CREATE INDEX
+```
+
+DSQL only ships one storage backend; naming `btree` explicitly is
+meaningless to its planner. drizzle-kit always emits `USING btree`.
+
+**Adaptation:** the migration runner's `stripUsingClause` rewrite
+removes the access-method clause.
+
+## 6. Partial indexes (`CREATE INDEX … WHERE …`) are rejected
+
+```
+WHERE not supported for CREATE INDEX
+```
+
+We used a partial unique on
+`(edition_slug, runner_slug, loop_index) WHERE voided_at IS NULL` to
+support the void-then-re-punch flow. DSQL refuses the WHERE; a
+non-partial unique on the same columns would block re-punch.
+
+**Adaptation:** a second table whose primary key is the triple the
+partial index covered, `loop_punch_claims` on `(edition_slug, runner_slug,
+loop_index)`. The claim is inserted in the same transaction as the punch and
+deleted in the same transaction as the void, which gives back both
+properties the partial index had: a voided punch no longer counts, and a
+second active punch is refused at write time. The first adaptation, from
+May 2026 to October 2026, moved the rule into `validatePunchTiming` instead,
+which held neither property; see
+[`docs/dantotsus/a-voided-punch-still-held-its-loop.md`](dantotsus-a-voided-punch-still-held-its-loop)
+and [`docs/dantotsus/five-monkeys-at-a-three-seat-table.md`](dantotsus-five-monkeys-at-a-three-seat-table).
+
+## 7. `pg_advisory_lock` is not in the supported subset
+
+```
+function pg_advisory_lock not supported
+```
+
+We wanted advisory locks around schema migrations to serialise concurrent
+custom-resource retries.
+
+**Adaptation:** rely on CFN's single-invocation contract for serialisation
+within one deploy, plus `INSERT ... ON CONFLICT (name) DO NOTHING` on
+the `_migrations` table for belt-and-suspenders.
+
+## 8. Only the `admin` user exists; only `dsql:DbConnectAdmin` works at runtime
+
+There is no path today to provision a non-admin Postgres user from the
+migration runner. The `DsqlSigner` exposes
+`getDbConnectAdminAuthToken()` (admin) and `getDbConnectAuthToken()`
+(regular), but the regular one needs a non-admin user that simply
+doesn't exist out of the box.
+
+**Adaptation:** `DsqlSchema.grantConnect()` attaches
+`dsql:DbConnectAdmin`. The Lambda authenticates as `admin` and isolates
+per-stage data via `search_path = pr_<n>`. See
+[`docs/dantotsus/dsql-grant-mismatched-runtime-auth.md`](dantotsus-dsql-grant-mismatched-runtime-auth).
+
+## 9. IAM is per-cluster, not per-schema
+
+`dsql:DbConnectAdmin` grants access to the entire cluster; we can't
+narrow IAM to a single Postgres schema. Logical isolation between
+stages depends entirely on the connection's `search_path` matching the
+right schema name.
+
+**Adaptation:** the per-stage schema (`pr_<n>` / `prod`) is set on the
+connection via `connection: { search_path: schemaName }` in
+`client.ts`. Application code never qualifies tables with a schema
+prefix, so the search_path is the only thing that decides which data
+the Lambda sees.
+
+## 10. `ALTER TABLE` only accepts a narrow subset of actions — no constraints, no DEFAULT, no SET/DROP NOT NULL
+
+```
+ALTER TABLE ADD COLUMN with constraint not supported
+unsupported ALTER TABLE ALTER COLUMN ... SET NOT NULL statement
+```
+
+The [AWS DSQL `ALTER TABLE` syntax doc](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/alter-table-syntax-support.html)
+lists exhaustively the actions allowed post-creation. Only these go
+through:
+
+```
+ADD [COLUMN] [IF NOT EXISTS] column_name data_type [STORAGE ...]
+ADD table_constraint_using_index           -- UNIQUE via an existing index, only
+ALTER [COLUMN] ... SET STORAGE ...
+ALTER [COLUMN] ... SET GENERATED ... | SET sequence_option | RESTART
+ALTER [COLUMN] ... DROP IDENTITY
+OWNER TO ...
+RENAME COLUMN / CONSTRAINT / TABLE
+SET SCHEMA
+```
+
+Everything else is rejected at runtime:
+- `ADD COLUMN <type> NOT NULL` / `... DEFAULT <value>` / `... CHECK (...)`
+  / `... UNIQUE` / `... PRIMARY KEY` / `... REFERENCES ...` — the
+  supported syntax for `ADD COLUMN` carries *no constraint clause*.
+- `ALTER COLUMN ... SET NOT NULL` / `... DROP NOT NULL`.
+- `ALTER COLUMN ... SET DEFAULT` / `... DROP DEFAULT`.
+- `ALTER COLUMN ... TYPE ...`.
+- `ADD CONSTRAINT ...` (anything other than `UNIQUE USING INDEX`).
+- `DROP COLUMN`.
+- `DROP CONSTRAINT`.
+
+The local Postgres under `pnpm dev` accepts all of the above without
+complaint, which is exactly the trap — the back-e2e suite passes,
+preview deploys fail. First observed on the preview deploy of PR #23
+(`last-loop-lepin-pr-23`) on 2026-05-15 while migrating `loop_punches`
+for the runner self-punch feature: the compact `ADD COLUMN source TEXT
+NOT NULL DEFAULT 'admin'` failed, the obvious fallback `ALTER COLUMN
+SET NOT NULL` failed too.
+
+**Adaptation: design the schema so post-creation constraints are never
+needed.** Constraints (NOT NULL, DEFAULT, CHECK, UNIQUE, PK) only live
+on `CREATE TABLE` statements. For a column added by a later migration:
+
+- The column stays nullable at the DB level forever; the app-level
+  invariant carries the contract (drizzle write-side always provides a
+  value; read-side narrows `string | null → 'admin' | 'self'` via a
+  small helper like `narrowPunchSource` in `punch.repository.ts`).
+- If a runtime default is needed on inserts that omit the column,
+  carry it in the *drizzle write-side* (the service or the repository),
+  not in the SQL schema. Drop `.notNull()` and `.default('x')` from the
+  drizzle column declaration — keeping them would (a) lie about the DB
+  state and (b) make every future `drizzle-kit generate` emit an
+  `ALTER COLUMN SET NOT NULL` that DSQL rejects.
+
+For the worked example see commits `20bbed6` (the §10 trap surfacing
+when the first fallback failed) and the follow-up that strips
+`.notNull().default()` from `loopPunchesTable.source` in
+`apps/last-loop-lepin/api/src/punch/punch.schema.ts`. The migration
+keeps the two statements `ADD COLUMN source text` and `UPDATE … SET
+source = 'admin'` so a re-deploy on an existing cluster doesn't leave
+old rows visibly NULL on the read side either.
+
+## 11. Non-primary indexes must use `CREATE INDEX ASYNC`
+
+```
+unsupported mode. please use CREATE INDEX ASYNC
+```
+
+Aurora DSQL refuses vanilla `CREATE INDEX` / `CREATE UNIQUE INDEX` and
+demands the `ASYNC` keyword. Non-primary indexes are built
+asynchronously to keep schema changes online: `CREATE INDEX ASYNC`
+returns a `job_id` immediately and the build runs in the background,
+tracked in the `sys.jobs` system view. The AWS grammar is
+`CREATE [UNIQUE] INDEX ASYNC [IF NOT EXISTS] name ...` — `ASYNC` slots
+between `INDEX` and `IF NOT EXISTS`. See the [AWS docs page on
+asynchronous indexes](https://docs.aws.amazon.com/aurora-dsql/latest/userguide/working-with-create-index-async.html).
+
+drizzle-kit emits standard `CREATE INDEX` with no awareness of DSQL's
+requirement, the same way it emits `USING btree` (§5) and lacks
+`IF NOT EXISTS` (§4).
+
+**Adaptation:** the migration runner's `asyncifyIndex` rewrite in
+`infra/cdk/src/internal/migration-runner/index.ts` injects `ASYNC` at
+the position the AWS grammar demands. It composes with `makeIdempotent`
+(§4) and `stripUsingClause` (§5) so a single drizzle-kit-emitted
+`CREATE INDEX "foo" ON "t" USING btree ("col")` arrives at DSQL as
+`CREATE INDEX ASYNC IF NOT EXISTS "foo" ON "t" ("col")`. First observed
+on the preview deploy of PR #26 (`pragma-pr-26`) on 2026-05-21: the
+`setlist_entry_setlist_id_position_idx` and
+`transition_comment_ordered_pair` indexes in pragma's `0000_initial.sql`
+migration triggered the CFN rollback.
+
+**A build can fail after the statement succeeds.** `CREATE UNIQUE INDEX ASYNC`
+over rows that already break it returns a `job_id`, and the job then ends
+`failed` with `Found duplicate key while validating index for UCVs`. DSQL
+leaves the index `INVALID` and, for a unique one, still enforces it on new
+writes. Since the PR #193 kaizen the migration runner (`index-build-wait.ts`)
+polls `SELECT status, details FROM sys.jobs WHERE job_id = $1` until the job
+is `completed` or `failed`, fails the deploy on `failed` or after 240 s, and
+checks `pg_index.indisvalid` when `IF NOT EXISTS` returns no job. The fix for a
+failed build is the one AWS gives: remove the duplicate rows, `DROP INDEX`,
+deploy again. `sys.jobs` drops finished jobs after 30 minutes, so read it
+promptly. AWS documents a `sys.wait_for_job(job_id)` procedure as well; the
+runner polls `sys.jobs` instead because the pages describe the procedure
+without an example of how it is called.
+
+## Symptoms quick-table
+
+If you see this error… | …it's this divergence
+
+- `datatype jsonb not supported` → §1
+- `unsupported ALTER TABLE ADD CONSTRAINT` → §2
+- `multiple ddl statements not supported in a transaction` → §3
+- `relation X already exists` on the second deploy → §4
+- `USING not supported for CREATE INDEX` → §5
+- `WHERE not supported for CREATE INDEX` → §6
+- `function pg_advisory_lock not supported` → §7
+- `not authorized to perform: dsql:DbConnectAdmin` → §8
+- `ALTER TABLE ADD COLUMN with constraint not supported` → §10
+- `unsupported ALTER TABLE ALTER COLUMN ... SET NOT NULL statement` → §10
+- `unsupported mode. please use CREATE INDEX ASYNC` → §11
+
+## See also
+
+- [`dsql-serverless-pricing-vs-aurora.md`](knowledge-dsql-serverless-pricing-vs-aurora)
+  — pay-per-DPU model; idle clusters cost ~nothing on compute.
+- [`docs/dantotsus/dsql-first-deploy-must-be-prod.md`](dantotsus-dsql-first-deploy-must-be-prod)
+  — historic ordering footgun; eradicated by `DsqlClusterStack`.
+- [`docs/dantotsus/dsql-grant-mismatched-runtime-auth.md`](dantotsus-dsql-grant-mismatched-runtime-auth)
+  — §8 in detail.

@@ -1,0 +1,128 @@
+# Local development
+
+## Toolchain
+
+| Need | Why |
+| --- | --- |
+| Node 22 (`.nvmrc`) | Lambda runtime parity. |
+| pnpm 10 (via `packageManager` + corepack) | Workspaces; `npm`/`yarn` will not work. |
+| `jq` | Required by the Claude Code hooks. Almost always already installed. |
+| PostgreSQL 16 | `pnpm dev` and the e2e tests of a full-stack app start a private local Postgres through `scripts/local-postgres.sh`. |
+
+## First clone
+
+```bash
+git clone git@github.com:hugoleborso/borso.fr.git
+cd borso.fr
+pnpm install
+```
+
+`pnpm install` runs husky's `prepare` script, which installs the git hooks under `.husky/`.
+
+## SessionStart hook
+
+Whenever a Claude Code session opens this repo, `.claude/hooks/session-start.sh` fires. It runs `scripts/install-repo-deps.sh`, which:
+
+1. Verifies `jq` is on PATH (fails fast if not).
+2. Runs `pnpm install --frozen-lockfile`.
+
+The hook also writes `export PATH="$HOME/.local/bin:$PATH"` to `$CLAUDE_ENV_FILE` so subsequent tool calls see the tools installed there. Idempotent — typically ~500 ms when everything's cached.
+
+If you're running Claude Code locally and want the same auto-install behavior outside the session hook, just run the script:
+
+```bash
+bash scripts/install-repo-deps.sh
+```
+
+## Common commands
+
+```bash
+# repo-wide
+pnpm -r typecheck            # tsc --noEmit in every workspace
+pnpm lint                    # oxlint with every rule, type-aware ones included
+pnpm exec knip               # dead-code detection
+pnpm -r test                 # run vitest in every workspace
+pnpm -r build                # build every workspace that has a build script
+
+# infra/cdk (the CDK constructs library)
+pnpm --filter @borso/infra test:full-suite # every test; CI adds --coverage
+pnpm --filter @borso/infra build           # tsc -p tsconfig.build.json + cp .code.js
+
+# infra/shared (the CDK app for account-level singletons)
+pnpm --filter @borso/shared-infra synth
+pnpm --filter @borso/shared-infra diff
+pnpm --filter @borso/shared-infra deploy
+pnpm --filter @borso/shared-infra destroy
+```
+
+## Husky hooks
+
+| Hook | When | What it does |
+| --- | --- | --- |
+| `commit-msg` | every commit | `commitlint` against the conventional-commit + scope-enum config |
+| `pre-commit` | every commit | The checks a single commit can break, each scoped to what the commit touches. |
+| `pre-push` | every push | Type checks, knip, oxlint and the tests the push affects, without coverage. CI collects coverage. |
+
+Never bypass a hook with `--no-verify`. Fix what it reports.
+
+## Granting Claude Code read access to AWS
+
+Two patterns, depending on where Claude is running.
+
+### Pattern A — Local Claude Code session (terminal)
+
+Use the `borso-claude` SSO profile (set up in `aws-setup.md` step 3). Before launching Claude:
+
+```bash
+aws sso login --profile borso-claude
+export AWS_PROFILE=borso-claude
+export AWS_REGION=eu-west-3
+claude            # or however you launch it
+```
+
+Claude inherits `AWS_PROFILE`/`AWS_REGION` and can run `aws` commands directly. Permissions are `ReadOnlyAccess + ViewOnlyAccess` minus the deny inline policy from the permission set — i.e. genuinely read-only, can't mutate IAM/CloudFormation/S3/Lambda/CloudFront/Route 53/DSQL even if it tries.
+
+Pros: temporary credentials (1 h TTL via SSO), tight scope, no long-lived secrets to leak.
+Cons: requires `aws sso login` before each Claude session that needs AWS — easy to forget.
+
+### Pattern B — Claude Code on the web
+
+SSO doesn't work in remote sessions (no browser). Use a dedicated IAM user with long-lived access keys, configured in claude.ai/code's environment configuration UI — full setup steps live in [`aws-setup.md` §12](aws-setup#12-optional-grant-claude-code-on-the-web-read-access-to-aws). Summary:
+
+**A session may arrive with placeholder credentials instead of keys**, in which case every call fails with `InvalidClientTokenId` — indistinguishable from a broken account, and unrelated to it. A real key id is 20 chars starting `AKIA`; the SessionStart banner says `AWS unavailable` when it isn't. Check that before touching IAM.
+
+- Dedicated IAM user `AI-Dev-ReadOnly` with `ReadOnlyAccess` + `job-function/ViewOnlyAccess` + the `Explicit-write-deny` inline policy (same JSON as the `ClaudeDev` permission set).
+- Long-lived access key, stored in claude.ai/code's per-project environment config (out of git, but visible to anyone with project-edit access — Anthropic does not yet offer encrypted-at-rest secrets).
+- `scripts/install-repo-deps.sh` installs AWS CLI v2 only when `AWS_ACCESS_KEY_ID` looks like a real key id (`AKIA…`/`ASIA…`); on a placeholder it prints an "AWS unavailable" line to the banner instead.
+- Access keys never expire — an auth failure means deleted, deactivated, or a wrong value in the environment. Diagnose before rotating; see [`aws-setup.md` §12.4](aws-setup#124-rotation--revocation).
+
+Long-lived keys can still leak; the deny policy limits blast radius but doesn't eliminate it. Move to a bootstrap-key + Secrets Manager pattern if compliance ever matters.
+
+### What "read state" looks like in practice
+
+```bash
+# State of an app's preview prefix in the shared bucket
+aws s3 ls s3://borso-previews-${ACCOUNT}-eu-west-3/borso-fr/pr-123/
+
+# Which CFN stacks exist
+aws cloudformation list-stacks --query "StackSummaries[?StackStatus!='DELETE_COMPLETE'].StackName"
+
+# Most recent Lambda errors
+aws logs filter-log-events --log-group-name /aws/lambda/borso-fr-prod-api --start-time $(date -d '1 hour ago' +%s%3N) --filter-pattern ERROR
+
+# Today's bill so far
+aws ce get-cost-and-usage \
+  --time-period Start=$(date -u +%Y-%m-01),End=$(date -u +%Y-%m-%d) \
+  --granularity MONTHLY --metrics UnblendedCost
+```
+
+The `ClaudeDev` permission set covers all of these.
+
+## Adding/updating root-level dependencies
+
+```bash
+pnpm add -wD <pkg>            # workspace-root devDep
+pnpm add --filter <ws> <pkg>  # specific workspace
+```
+
+The lockfile is committed. Renovate (Phase 4) keeps third-party deps moving automatically.
