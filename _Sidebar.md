@@ -22,3 +22,4 @@
 - [Knowledge](Knowledge)
 - [Quality](Quality)
 - [Features](Features)
+- [Reports](Reports)

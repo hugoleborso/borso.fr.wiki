@@ -86,7 +86,7 @@ resolves to, per file, in `docs/standards/blueprint-subjects.json`, and
 declares it**. That last clause is the whole rule: a detached claim leaves the
 old symbol standing and unclaimed, whereas a rename or a deletion takes the
 symbol with it, and only the first is a defect. `listDetachedClaims` in
-[`scripts/blueprints/subjects.core.ts`](https://github.com/hugoleborso/borso.fr/blob/666f6cc838ef1e5eaa17249608254397d4f8544c/scripts/blueprints/subjects.core.ts)
+[`scripts/blueprints/subjects.core.ts`](https://github.com/hugoleborso/borso.fr/blob/37c009aa0d38e4170321c9667824949f12cdafbf/scripts/blueprints/subjects.core.ts)
 is the comparison, tested at the coverage the repository gates `*.core.ts` at.
 
 A move now shows up as a named failure — file, blueprint id, and the symbol the

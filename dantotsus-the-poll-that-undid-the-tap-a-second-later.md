@@ -72,7 +72,7 @@ it the first time the merged branch ran there.
 write from concurrent reads*, actually *it protects it from reads that have
 already started*, and a `refetchInterval` is a machine for starting new ones.
 
-The [`query-optimistic-mutation`](https://github.com/hugoleborso/borso.fr/blob/666f6cc838ef1e5eaa17249608254397d4f8544c/.claude/skills/blueprint/blueprint-index.md)
+The [`query-optimistic-mutation`](claude-skills-blueprint-blueprint-index)
 blueprint is tagged in this entry's front matter for that reason: its shape
 opens with *"cancels the in flight reads for every key it is about to touch"*
 and says nothing about reads that have not started, because under an on-demand
@@ -132,7 +132,7 @@ interval is no longer a constant a caller may read past a pending write: there
 is one function that answers *should a poll run now*, it is pure, it takes the
 write count, and every mutant of its new branch is killed by a test.
 
-Expressed as [`utils-poll-that-yields-to-the-writer`](https://github.com/hugoleborso/borso.fr/blob/666f6cc838ef1e5eaa17249608254397d4f8544c/.claude/skills/blueprint/blueprint-index.md),
+Expressed as [`utils-poll-that-yields-to-the-writer`](claude-skills-blueprint-blueprint-index),
 so the next poll written beside an optimistic mutation copies a shape that
 already has the answer rather than rediscovering the race:
 
