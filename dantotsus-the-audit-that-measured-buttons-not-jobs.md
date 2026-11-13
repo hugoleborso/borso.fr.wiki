@@ -69,4 +69,4 @@ reviewer asks for it.
 
 ## See also
 
-- [`../features/pragma/task-speed/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/docs/features/pragma/task-speed/spec/spec.md)
+- [`../features/pragma/task-speed/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/8797c36978aa1596c16e20888acf8ef1fbeff619/docs/features/pragma/task-speed/spec/spec.md)

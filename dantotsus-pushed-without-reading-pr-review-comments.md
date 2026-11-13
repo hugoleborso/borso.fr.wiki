@@ -41,7 +41,7 @@ sanitiser claims, custom-script justification).
    review context was invisible.
 2. **Why isn't there such a step?**
    The repo's *outbound* PR-creation flow has the
-   [`/open-pr`](https://github.com/hugoleborso/borso.fr/blob/f7af31767a90d82ed65f6334f90730cb1b6b549e/.claude/skills/open-pr/SKILL.md) skill that
+   [`/open-pr`](https://github.com/hugoleborso/borso.fr/blob/8797c36978aa1596c16e20888acf8ef1fbeff619/.claude/skills/open-pr/SKILL.md) skill that
    walks the body before posting. The *follow-up* flow — pushing
    new commits to an *existing* PR — has no symmetric anchor.
    The agent's mental model treated the second push as "more of
