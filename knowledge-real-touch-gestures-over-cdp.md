@@ -35,7 +35,7 @@ cdp-url` prints `ws://127.0.0.1:<port>/…`; list the page targets at
 `http://127.0.0.1:<port>/json/list` and open the page's
 `webSocketDebuggerUrl`. Measured 2026-10-29: a raw CDP client and
 `agent-browser` drive the same page in turn without either one timing out.
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/8797c36978aa1596c16e20888acf8ef1fbeff619/scripts/browser/touch-tap.ts) is the
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/488128f8c65c34c7f1d03aa7e90425ecea09ad18/scripts/browser/touch-tap.ts) is the
 working client to copy.
 
 ```js
