@@ -147,5 +147,6 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Wikimedia rate-limits the session's egress](knowledge-wikimedia-rate-limits-the-session-egress)
 - [`workflow_dispatch` workflows only show in the UI once on the default branch](knowledge-workflow-dispatch-default-branch)
 - [Writing a small function the 100% gates accept](knowledge-writing-a-small-function-the-hundred-percent-gates-accept)
+- [YouTube refuses playback to the session egress](knowledge-youtube-refuses-playback-to-the-session-egress)
 - [Zod 4 changes what an API accepts and answers](knowledge-zod-4-changes-what-an-api-accepts-and-answers)
 - [`read -rsp "prompt: " var` works in bash, fails in zsh](knowledge-zsh-read-p-coprocess-quirk)

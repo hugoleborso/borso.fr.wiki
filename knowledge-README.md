@@ -50,9 +50,9 @@ triggers:
 - `output` are regular expressions searched in what a Bash or MCP call printed
   or failed with.
 
-[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cb076ea9bc1aa96103c685fbe348bb6121ce29e7/.claude/hooks/knowledge-triggers.sh)
+[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/731066132dd0d2fdc68ebee54a6e476e8710aa77/.claude/hooks/knowledge-triggers.sh)
 does the matching and prints the summary and the path, once per entry per
-session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cb076ea9bc1aa96103c685fbe348bb6121ce29e7/scripts/check-knowledge-triggers.sh)
+session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/731066132dd0d2fdc68ebee54a6e476e8710aa77/scripts/check-knowledge-triggers.sh)
 fails an entry with no summary or no trigger, in pre-commit and in CI. If you
 cannot name a path, a command or an output that recognises the moment an entry
 applies, the entry has no reader: merge it into one that has, or do not write
@@ -190,6 +190,7 @@ decision.
 - [`agent-browser-cdp-click-no-op-on-react-onclick.md`](knowledge-agent-browser-cdp-click-no-op-on-react-onclick) — CDP `click @ref` doesn't reliably fire React `onClick`; fall back to `element.click()` via `agent-browser eval`.
 - [`visual-validator-image-size-limit.md`](knowledge-visual-validator-image-size-limit) — past ~20 high-res screenshots, the validator's API session crashes on the per-image 2000 px ceiling; cap screenshots at 10 and prefer viewport over full-page.
 - [`a-validator-can-name-a-cause-it-never-probed.md`](knowledge-a-validator-can-name-a-cause-it-never-probed) — a validation report's rows carry evidence by construction and its Notes carry prose; a cause written there is a hypothesis until a probe is cited, and one `curl` settled a claim that would otherwise have become a gate protecting nothing.
+- [`youtube-refuses-playback-to-the-session-egress.md`](knowledge-youtube-refuses-playback-to-the-session-egress) — an embedded YouTube video never plays in a hosted session because YouTube's bot check refuses it for every id (measured with curl and Chromium); stub the iframe API to check "Set start here" and the player variables.
 - [`visual-validation-skill-vs-agent-browser-direct.md`](knowledge-visual-validation-skill-vs-agent-browser-direct) — `/visual-validation` is the feature-gate skill (full spec walk, separate agent, committed evidence); for single-fix iteration use `agent-browser` directly in the main session — minutes vs seconds.
 
 - [`pragma-calendar-fixtures-attach-only-on-a-preview.md`](knowledge-pragma-calendar-fixtures-attach-only-on-a-preview) — why `pnpm dev` seeds no calendar feed, and where calendar screens can be checked.
@@ -270,7 +271,7 @@ decision.
 
 Every entry needs the `summary:` and `triggers:` front matter described
 under *Every entry has a trigger* above, because
-[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cb076ea9bc1aa96103c685fbe348bb6121ce29e7/scripts/check-knowledge-triggers.sh)
+[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/731066132dd0d2fdc68ebee54a6e476e8710aa77/scripts/check-knowledge-triggers.sh)
 fails an entry without them in pre-commit and in CI. The body below the
 front matter has no fixed structure — write whatever helps the next
 reader. Keep it concrete and short (short enough to re-read every time you
