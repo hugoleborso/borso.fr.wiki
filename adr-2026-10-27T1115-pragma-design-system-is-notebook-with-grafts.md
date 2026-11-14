@@ -119,7 +119,7 @@ Scores are the critic's (`spec/design/comparison.md`), 1 to 5, with its evidence
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/docs/features/pragma/ux-redesign/spec/spec.md), sections *Design system* and *Slices* (slice 1)
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a5893533dab04b48ac40d2e653c2bce4c4f961b5/docs/features/pragma/ux-redesign/spec/spec.md), sections *Design system* and *Slices* (slice 1)
 - Directions and critique: `docs/features/pragma/ux-redesign/spec/design/notebook/`, `spec/design/grafts/`, `spec/design/comparison.md`
 - Plan: `docs/features/pragma/ux-redesign/plan/plan.md` (to be written by `/technical-conception`)
 - Commit: stamped by `/after-task-kaizen` on merge

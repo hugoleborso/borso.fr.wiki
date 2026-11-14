@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `7d7a496c`, from the last 400 commit(s) over 1864 tracked source file(s).
+Read at `a5893533`, from the last 400 commit(s) over 1865 tracked source file(s).
 
 ## The files
 
@@ -34,10 +34,11 @@ Read at `7d7a496c`, from the last 400 commit(s) over 1864 tracked source file(s)
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 6 | route | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 5 | service | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/pragma/domain/input-limits.core.ts` | 4 | core | follows no recorded pattern | 4 |
+| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 4 | organism | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
@@ -49,9 +50,8 @@ Read at `7d7a496c`, from the last 400 commit(s) over 1864 tracked source file(s)
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 | `apps/pragma/api/src/auth/auth.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 3 | client | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/instruments/instruments.schema.ts` | 3 | schema | follows no recorded pattern | 3 |
 
-139 more file(s) score above zero and are not shown.
+140 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,8 +61,8 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 34 | 58 |
-| core | 32 | 45 |
+| setup | 34 | 59 |
+| core | 33 | 47 |
 | service | 6 | 28 |
 | entrypoint | 4 | 25 |
 | route | 8 | 23 |
