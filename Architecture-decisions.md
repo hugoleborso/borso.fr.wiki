@@ -3,6 +3,13 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-13T1619: The personal deck is a log of immutable line events, merged by id like the reviews](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id)
+- [ADR-2026-11-13T0004: Decks and ideas are content files, and Lichess-derived data is a pinned snapshot](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned)
+- [ADR-2026-11-13T0003: Stockfish runs as two vendored, unmodified GPL-3.0 worker files](adr-2026-11-13T0003-stockfish-runs-as-two-vendored-unmodified-gpl-worker-files)
+- [ADR-2026-11-13T0002: The operator's credential is written by a script, and no route enrols anyone](adr-2026-11-13T0002-the-operator-credential-is-written-by-a-script-and-no-route-enrols)
+- [ADR-2026-11-13T0001: `ts-fsrs` schedules the cards, with fuzz off and a pinned configuration](adr-2026-11-13T0001-ts-fsrs-schedules-the-cards-with-fuzz-off)
+- [ADR-2026-11-13T0000: Progress is a log of immutable review events, local first, merged by id](adr-2026-11-13T0000-progress-is-a-log-of-immutable-review-events-merged-by-id)
+- [ADR-2026-11-12T2359: borsouvertures becomes a full-stack app that serves one account](adr-2026-11-12T2359-borsouvertures-becomes-a-full-stack-app-for-one-account)
 - [ADR-2026-11-12T1838: The monorepo runs on Node 24 locally, in CI and in every Lambda](adr-2026-11-12T1838-the-monorepo-runs-on-node-24)
 - [ADR-2026-11-12T1724: API Lambdas import the Hono adapter from `@hono/aws-lambda`](adr-2026-11-12T1724-api-lambdas-import-the-hono-adapter-from-hono-aws-lambda)
 - [ADR-2026-11-12T0008: API Lambdas bundle with Sentry's esbuild plugin](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin)

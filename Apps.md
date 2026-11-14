@@ -13,7 +13,10 @@ The README, vocabulary and contracts of each app under `apps/`.
 
 ## borsouvertures
 
+- [Design System: Borsouvertures](apps-borsouvertures-DESIGN)
+- [Product](apps-borsouvertures-PRODUCT)
 - [`apps/borsouvertures`](apps-borsouvertures-README)
+- [Third-party notices](apps-borsouvertures-THIRD_PARTY_NOTICES)
 - [Vocabulary — borsouvertures](apps-borsouvertures-VOCABULARY)
 
 ## last-loop-lepin

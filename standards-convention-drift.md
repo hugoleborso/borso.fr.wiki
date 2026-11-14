@@ -14,16 +14,16 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 1739 source file(s).
+Read from 1864 source file(s).
 
 ## How is the name of a atom.ts file written?
 
-`case-style:atom.ts` — 4 file(s) outside the majority spelling.
+`case-style:atom.ts` — 1 file(s) outside the majority spelling.
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 23 | `apps/last-loop-lepin/site/src/components/atoms/button-styles.ts`, `apps/last-loop-lepin/site/src/components/atoms/visibility.utils.ts`, `apps/pragma/site/src/components/atoms/album-cover.variants.ts` |
-| camel | 4 | `apps/borsouvertures/site/src/components/atoms/boardDrop.utils.ts`, `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts`, `apps/borsouvertures/site/src/components/atoms/loadMoreRow.types.ts` |
+| kebab | 30 | `apps/borsouvertures/site/src/components/atoms/board-gesture.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-interaction.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-mark.utils.ts` |
+| camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
 
@@ -31,17 +31,8 @@ Read from 1739 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 109 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
+| pascal | 117 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
-
-## How is the name of a core.ts file written?
-
-`case-style:core.ts` — 5 file(s) outside the majority spelling.
-
-| Spelling | Files | For example |
-| --- | --- | --- |
-| kebab | 244 | `apps/banana-rush/api/src/games/game-view.core.ts`, `apps/banana-rush/api/src/games/game.core.ts`, `apps/banana-rush/api/src/games/rematch.core.ts` |
-| camel | 5 | `apps/borsouvertures/site/src/openings/learnSession.core.ts`, `apps/borsouvertures/site/src/openings/openingFlow.core.ts`, `apps/borsouvertures/site/src/openings/playScope.core.ts` |
 
 ## How is the name of a entrypoint.tsx file written?
 
@@ -52,23 +43,14 @@ Read from 1739 source file(s).
 | kebab | 6 | `apps/banana-rush/site/src/main.tsx`, `apps/borso-fr/site/src/main.tsx`, `apps/borsouvertures/site/src/main.tsx` |
 | pascal | 4 | `apps/banana-rush/site/src/App.tsx`, `apps/last-loop-lepin/site/src/App.tsx`, `apps/pragma/site/src/App.tsx` |
 
-## How is the name of a molecule.ts file written?
-
-`case-style:molecule.ts` — 1 file(s) outside the majority spelling.
-
-| Spelling | Files | For example |
-| --- | --- | --- |
-| kebab | 30 | `apps/last-loop-lepin/site/src/components/molecules/correction-banner.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/countdown.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/leaderboard-chip.utils.ts` |
-| camel | 1 | `apps/borsouvertures/site/src/components/molecules/openingPanel.types.ts` |
-
 ## How is the name of a organism.ts file written?
 
-`case-style:organism.ts` — 3 file(s) outside the majority spelling.
+`case-style:organism.ts` — 2 file(s) outside the majority spelling.
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 80 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/session.types.ts` |
-| camel | 3 | `apps/borsouvertures/site/src/components/organisms/trainerScreen.core.ts`, `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
+| kebab | 80 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
 
@@ -81,12 +63,12 @@ Read from 1739 source file(s).
 
 ## How is the name of a utils.ts file written?
 
-`case-style:utils.ts` — 12 file(s) outside the majority spelling.
+`case-style:utils.ts` — 6 file(s) outside the majority spelling.
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 72 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
-| camel | 12 | `apps/borsouvertures/site/src/openings/bookArrows.utils.ts`, `apps/borsouvertures/site/src/openings/bookEngine.utils.ts`, `apps/borsouvertures/site/src/openings/bookTree.utils.ts` |
+| kebab | 82 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
+| camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
 
@@ -99,12 +81,12 @@ Read from 1739 source file(s).
 
 ## Does a file in borsouvertures say which layer it is in?
 
-`layer-marker:borsouvertures` — 9 file(s) outside `the suffix names the layer`, which is the answer the standards give.
+`layer-marker:borsouvertures` — 8 file(s) outside `the suffix names the layer`, which is the answer the standards give.
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 96 | `apps/borsouvertures/bin/app.ts`, `apps/borsouvertures/site/src/components/atoms/BoardView.tsx`, `apps/borsouvertures/site/src/components/atoms/Button.tsx` |
-| nothing in the name says | 9 | `apps/borsouvertures/scripts/build-openings.ts`, `apps/borsouvertures/site/src/config/openingsCacheVersion.ts`, `apps/borsouvertures/site/src/openings/loadOpenings.ts` |
+| the suffix names the layer | 222 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
+| nothing in the name says | 8 | `apps/borsouvertures/scripts/build-openings.ts`, `apps/borsouvertures/site/src/config/openingsCacheVersion.ts`, `apps/borsouvertures/site/src/openings/loadOpenings.ts` |
 
 ## Does a file in last-loop-lepin say which layer it is in?
 
@@ -121,7 +103,7 @@ Read from 1739 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 38 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 40 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -132,24 +114,24 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 375 |
-| `.utils.ts` | 138 |
-| `.service.ts` | 77 |
-| `.adapter.ts` | 72 |
-| `.controller.ts` | 68 |
-| `.schema.ts` | 51 |
-| `.queries.ts` | 47 |
-| `.repository.ts` | 43 |
-| `.hook.ts` | 39 |
-| `.setup.ts` | 38 |
-| `.types.ts` | 26 |
-| `.config.ts` | 24 |
-| `.environment.ts` | 21 |
-| `.middleware.ts` | 21 |
+| `.core.ts` | 410 |
+| `.utils.ts` | 148 |
+| `.adapter.ts` | 83 |
+| `.service.ts` | 81 |
+| `.controller.ts` | 72 |
+| `.schema.ts` | 54 |
+| `.setup.ts` | 51 |
+| `.queries.ts` | 49 |
+| `.repository.ts` | 47 |
+| `.hook.ts` | 41 |
+| `.config.ts` | 26 |
+| `.environment.ts` | 25 |
+| `.middleware.ts` | 25 |
+| `.types.ts` | 25 |
+| `.store.ts` | 16 |
 | `.variants.ts` | 15 |
-| `.store.ts` | 10 |
-| `.client.ts` | 7 |
-| `.dev.ts` | 4 |
+| `.client.ts` | 8 |
+| `.dev.ts` | 5 |
 | `.websocket.ts` | 2 — rare |
 | `.errors.ts` | 1 — rare |
 | `.export.ts` | 1 — rare |

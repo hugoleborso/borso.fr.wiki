@@ -33,7 +33,7 @@ onto serverless AWS that costs about a coffee a month while idle.
 | | App | What it is | Stack |
 | --- | --- | --- | --- |
 | 🌌 | [**borso.fr**](https://borso.fr) | The landing site: a starfield, a Mondrian generator, a family corner. | Static site |
-| ♟️ | [**Borsouvertures**](https://borsouvertures.borso.fr) | Learn and play chess openings. Works offline. | Static PWA |
+| ♟️ | [**Borsouvertures**](https://borsouvertures.borso.fr) | Learn and play chess openings. Works offline, and syncs the owner's reviews across his devices. | Full stack, PWA |
 | 🏃 | [**Last Loop Lépin**](https://last-loop-lepin.borso.fr) | Live race-day dashboard for a backyard ultra: hourly countdown, standings, course map, runners punching their own laps. | Full stack |
 | 🍌 | [**Banana Rush**](https://banana-rush.borso.fr) | A party game of secret bids, played from phones in the same room, live over WebSocket. | Full stack, real time |
 | 🎸 | [**Pragma**](https://pragma.borso.fr) | The band's private app: songs, setlists, practice sessions, takes, audience voting, and an MCP server so assistants can act on it. | Full stack, real time, PWA |
@@ -69,7 +69,7 @@ flowchart LR
 ```
 
 - **Serverless only.** Lambda, DSQL, S3 and CloudFront all scale to zero. No VPC, no NAT, no containers. The idle bill targets €0.50 to €2 a month ([cost targets](architecture#cost-targets)).
-- **Shared constructs.** [`infra/cdk`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/infra/cdk) (`@borso/infra`) holds the CDK constructs every app composes, held at 100% test coverage.
+- **Shared constructs.** [`infra/cdk`](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/infra/cdk) (`@borso/infra`) holds the CDK constructs every app composes, held at 100% test coverage.
 - **A preview per pull request.** Each PR deploys the apps it touches to `<app>-pr-<n>.preview.borso.fr`, with its own database schema cloned from prod. Closing the PR tears it down.
 - **Keyless deploys.** GitHub Actions assumes one AWS role per trigger through OIDC. No long-lived AWS key exists.
 
@@ -77,7 +77,7 @@ Read more in [Architecture](architecture) and [Deploy flows](flows).
 
 ## How it is built
 
-The operator says what to build. Agents do the rest, through a pipeline written as plain files in [`.claude/`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/.claude).
+The operator says what to build. Agents do the rest, through a pipeline written as plain files in [`.claude/`](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/.claude).
 
 ```mermaid
 flowchart LR
@@ -102,7 +102,7 @@ Counts measured on 2026-11-12. The full story is in [How it is built](how-it-is-
 
 ## Quick start
 
-You need Node 24 (see [`.nvmrc`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/.nvmrc)) and pnpm 10. With [corepack](https://nodejs.org/api/corepack.html) on, the `packageManager` field picks pnpm for you.
+You need Node 24 (see [`.nvmrc`](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/.nvmrc)) and pnpm 10. With [corepack](https://nodejs.org/api/corepack.html) on, the `packageManager` field picks pnpm for you.
 
 ```bash
 corepack enable
@@ -141,7 +141,7 @@ More in [Local development](local-dev).
 ```text
 apps/
   borso-fr/          static site
-  borsouvertures/    static PWA
+  borsouvertures/    site/ + api/ + domain/ + cdk/
   last-loop-lepin/   site/ + api/ + domain/ + cdk/
   banana-rush/       site/ + api/ + domain/ + cdk/
   pragma/            site/ + api/ + domain/ + cdk/
@@ -167,12 +167,12 @@ New app? Follow [Adding an app](adding-an-app) or [Adding a full-stack app](addi
 
 ## Documentation
 
-The [wiki](https://github.com/hugoleborso/borso.fr/wiki) is the easiest way to read the docs. It is generated from this repository on every merge to `main` by [`scripts/wiki/build-wiki.ts`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/scripts/wiki/build-wiki.ts), so edit the markdown here, never in the wiki. Its [Reports](https://github.com/hugoleborso/borso.fr/wiki/Reports) page holds the reports built from the code at that merge (hotspots, temporal coupling, convention drift, rule provenance, the blueprint index) and links the interactive [architecture maps](https://hugoleborso.github.io/borso.fr/), which the `architecture` workflow rebuilds on demand.
+The [wiki](https://github.com/hugoleborso/borso.fr/wiki) is the easiest way to read the docs. It is generated from this repository on every merge to `main` by [`scripts/wiki/build-wiki.ts`](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/scripts/wiki/build-wiki.ts), so edit the markdown here, never in the wiki. Its [Reports](https://github.com/hugoleborso/borso.fr/wiki/Reports) page holds the reports built from the code at that merge (hotspots, temporal coupling, convention drift, rule provenance, the blueprint index) and links the interactive [architecture maps](https://hugoleborso.github.io/borso.fr/), which the `architecture` workflow rebuilds on demand.
 
 | Start here | Then |
 | --- | --- |
 | [Architecture](architecture) | [Code standards](standards-README) |
 | [Deploy flows](flows) | [Architecture decisions](adr-README) |
-| [How it is built](how-it-is-built) | [Root-cause analyses](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/docs/dantotsus) |
+| [How it is built](how-it-is-built) | [Root-cause analyses](https://github.com/hugoleborso/borso.fr/blob/7d7a496ccbfa2fa825d0ea8dff1eb7b8cb20543e/docs/dantotsus) |
 | [Local development](local-dev) | [Knowledge](knowledge-README) |
 | [AWS setup](aws-setup) | [Agent instructions](CLAUDE) |
