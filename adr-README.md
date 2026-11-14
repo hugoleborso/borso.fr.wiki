@@ -10,9 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/a5893533dab04b48ac40d2e653c2bce4c4f961b5/.claude/skills/adr/standard.md).
+Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/1251ccca54ec01030392b4e98de430555e0353f3/.claude/skills/adr/standard.md).
 Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/a5893533dab04b48ac40d2e653c2bce4c4f961b5/.claude/skills/adr/SKILL.md)):
+[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/1251ccca54ec01030392b4e98de430555e0353f3/.claude/skills/adr/SKILL.md)):
 the interactive decision-support walk when a human invokes it, or a
 piloted mode that takes a pre-built payload when
 `/tech-lead-orchestrator` calls it.
@@ -119,13 +119,13 @@ No:
 | [2026-11-12T0008](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin) | API Lambdas bundle with Sentry's esbuild plugin, so the database shows in traces | accepted | 2026-11-12 |
 | [2026-11-12T1724](adr-2026-11-12T1724-api-lambdas-import-the-hono-adapter-from-hono-aws-lambda) | API Lambdas import the Hono adapter from `@hono/aws-lambda` | accepted | 2026-11-12 |
 | [2026-11-12T1838](adr-2026-11-12T1838-the-monorepo-runs-on-node-24) | The monorepo runs on Node 24 locally, in CI and in every Lambda | proposed | 2026-11-12 |
-| [2026-11-12T2359](adr-2026-11-12T2359-borsouvertures-becomes-a-full-stack-app-for-one-account) | borsouvertures becomes a full-stack app that serves one account | proposed | 2026-11-12 |
-| [2026-11-13T0000](adr-2026-11-13T0000-progress-is-a-log-of-immutable-review-events-merged-by-id) | Progress is a log of immutable review events, local first, merged by id | proposed | 2026-11-13 |
-| [2026-11-13T0001](adr-2026-11-13T0001-ts-fsrs-schedules-the-cards-with-fuzz-off) | `ts-fsrs` schedules the cards, with fuzz off and a pinned configuration | proposed | 2026-11-13 |
-| [2026-11-13T0002](adr-2026-11-13T0002-the-operator-credential-is-written-by-a-script-and-no-route-enrols) | The operator's credential is written by a script, and no route enrols anyone | proposed | 2026-11-13 |
-| [2026-11-13T0003](adr-2026-11-13T0003-stockfish-runs-as-two-vendored-unmodified-gpl-worker-files) | Stockfish runs as two vendored, unmodified GPL-3.0 worker files | proposed | 2026-11-13 |
-| [2026-11-13T0004](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned) | Decks and ideas are content files, and Lichess-derived data is a pinned snapshot | proposed | 2026-11-13 |
-| [2026-11-13T1619](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id) | The personal deck is a log of immutable line events, merged by id like the reviews | proposed | 2026-11-13 |
+| [2026-11-12T2359](adr-2026-11-12T2359-borsouvertures-becomes-a-full-stack-app-for-one-account) | borsouvertures becomes a full-stack app that serves one account | accepted | 2026-11-12 |
+| [2026-11-13T0000](adr-2026-11-13T0000-progress-is-a-log-of-immutable-review-events-merged-by-id) | Progress is a log of immutable review events, local first, merged by id | accepted | 2026-11-13 |
+| [2026-11-13T0001](adr-2026-11-13T0001-ts-fsrs-schedules-the-cards-with-fuzz-off) | `ts-fsrs` schedules the cards, with fuzz off and a pinned configuration | accepted | 2026-11-13 |
+| [2026-11-13T0002](adr-2026-11-13T0002-the-operator-credential-is-written-by-a-script-and-no-route-enrols) | The operator's credential is written by a script, and no route enrols anyone | accepted | 2026-11-13 |
+| [2026-11-13T0003](adr-2026-11-13T0003-stockfish-runs-as-two-vendored-unmodified-gpl-worker-files) | Stockfish runs as two vendored, unmodified GPL-3.0 worker files | accepted | 2026-11-13 |
+| [2026-11-13T0004](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned) | Decks and ideas are content files, and Lichess-derived data is a pinned snapshot | accepted | 2026-11-13 |
+| [2026-11-13T1619](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id) | The personal deck is a log of immutable line events, merged by id like the reviews | accepted | 2026-11-13 |
 
 ### Data layer
 
@@ -218,5 +218,5 @@ referenced in the diff. The ADR's *Decision* paragraph sits at level 1
 (always visible); its *Alternatives considered* + *Evaluation rubric*
 sit at level 2 (`<details>`); its *Implementation pointers* sit at
 level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/a5893533dab04b48ac40d2e653c2bce4c4f961b5/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/1251ccca54ec01030392b4e98de430555e0353f3/.claude/skills/open-pr/SKILL.md) carries the
 exact mapping.
