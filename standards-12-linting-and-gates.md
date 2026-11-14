@@ -104,6 +104,7 @@ There is no cache: the whole repository takes under a minute.
 | `borso/atomic-design-import-direction`                 | [05](standards-05-frontend-architecture)                        |
 | `borso/no-query-hooks-outside-organisms`               | [05](standards-05-frontend-architecture)                        |
 | `borso/no-direct-api-fetch-in-site`                    | [06](standards-06-data-fetching)                                |
+| `borso/no-direct-query-cache-write`                    | [06](standards-06-data-fetching)                                |
 | `borso/no-api-anchor-in-site`                          | [06](standards-06-data-fetching)                                |
 | `borso/no-vendor-sdk-outside-adapter`                  | [06](standards-06-data-fetching)                                |
 | `borso/no-adapter-import-in-pure-module`               | [02](standards-02-purity-and-core-files)                        |

@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 1691 source file(s).
+Read from 1739 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -40,7 +40,7 @@ Read from 1691 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 242 | `apps/banana-rush/api/src/games/game-view.core.ts`, `apps/banana-rush/api/src/games/game.core.ts`, `apps/banana-rush/api/src/games/rematch.core.ts` |
+| kebab | 244 | `apps/banana-rush/api/src/games/game-view.core.ts`, `apps/banana-rush/api/src/games/game.core.ts`, `apps/banana-rush/api/src/games/rematch.core.ts` |
 | camel | 5 | `apps/borsouvertures/site/src/openings/learnSession.core.ts`, `apps/borsouvertures/site/src/openings/openingFlow.core.ts`, `apps/borsouvertures/site/src/openings/playScope.core.ts` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -58,7 +58,7 @@ Read from 1691 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 31 | `apps/last-loop-lepin/site/src/components/molecules/correction-banner.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/countdown.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/leaderboard-chip.utils.ts` |
+| kebab | 30 | `apps/last-loop-lepin/site/src/components/molecules/correction-banner.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/countdown.utils.ts`, `apps/last-loop-lepin/site/src/components/molecules/leaderboard-chip.utils.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/molecules/openingPanel.types.ts` |
 
 ## How is the name of a organism.ts file written?
@@ -67,7 +67,7 @@ Read from 1691 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 79 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/session.types.ts` |
+| kebab | 80 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/session.types.ts` |
 | camel | 3 | `apps/borsouvertures/site/src/components/organisms/trainerScreen.core.ts`, `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -76,7 +76,7 @@ Read from 1691 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 19 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
+| kebab | 22 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/lib/componentTable.types.ts` |
 
 ## How is the name of a utils.ts file written?
@@ -121,7 +121,7 @@ Read from 1691 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 37 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 38 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -132,18 +132,18 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 367 |
+| `.core.ts` | 375 |
 | `.utils.ts` | 138 |
-| `.service.ts` | 74 |
-| `.adapter.ts` | 69 |
-| `.controller.ts` | 65 |
-| `.schema.ts` | 48 |
-| `.queries.ts` | 43 |
-| `.repository.ts` | 40 |
-| `.hook.ts` | 38 |
+| `.service.ts` | 77 |
+| `.adapter.ts` | 72 |
+| `.controller.ts` | 68 |
+| `.schema.ts` | 51 |
+| `.queries.ts` | 47 |
+| `.repository.ts` | 43 |
+| `.hook.ts` | 39 |
 | `.setup.ts` | 38 |
+| `.types.ts` | 26 |
 | `.config.ts` | 24 |
-| `.types.ts` | 23 |
 | `.environment.ts` | 21 |
 | `.middleware.ts` | 21 |
 | `.variants.ts` | 15 |

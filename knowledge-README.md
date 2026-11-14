@@ -50,9 +50,9 @@ triggers:
 - `output` are regular expressions searched in what a Bash or MCP call printed
   or failed with.
 
-[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/488128f8c65c34c7f1d03aa7e90425ecea09ad18/.claude/hooks/knowledge-triggers.sh)
+[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/.claude/hooks/knowledge-triggers.sh)
 does the matching and prints the summary and the path, once per entry per
-session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/488128f8c65c34c7f1d03aa7e90425ecea09ad18/scripts/check-knowledge-triggers.sh)
+session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/scripts/check-knowledge-triggers.sh)
 fails an entry with no summary or no trigger, in pre-commit and in CI. If you
 cannot name a path, a command or an output that recognises the moment an entry
 applies, the entry has no reader: merge it into one that has, or do not write
@@ -69,6 +69,7 @@ decision.
 - [`cloudfront-resources-in-us-east-1.md`](knowledge-cloudfront-resources-in-us-east-1) — control plane is region-pinned regardless of the distribution's data-plane region.
 - [`cloudfront-get-function-binary-output.md`](knowledge-cloudfront-get-function-binary-output) — `aws cloudfront get-function` writes the source to a positional outfile, not stdout.
 - [`cloudfront-cname-uniqueness.md`](knowledge-cloudfront-cname-uniqueness) — aliases (CNAMEs) are single-distribution; release from the old distribution before redeploying the new one.
+- [`wikimedia-rate-limits-the-session-egress.md`](knowledge-wikimedia-rate-limits-the-session-egress) — Wikimedia answers 429 to the session's shared egress for most Commons files while a small cached file answers 200; a 429 saves HTML under the image's name.
 - [`curl-and-chromium-disagree-about-an-asset-url.md`](knowledge-curl-and-chromium-disagree-about-an-asset-url) — a Deezer cover answers 403 to `curl` (Akamai) and renders fine in Chromium, so the command line is the unreliable witness there; also retracts the unreproducible claim that the sandbox rejects the proxy CA for every external https.
 - [`a-preview-host-answers-after-its-stack-is-gone.md`](knowledge-a-preview-host-answers-after-its-stack-is-gone) — a merged PR's preview URL still returns 200 with the stale SPA and no API: the wildcard falls back to the shared previews CDN, which is S3-only. A 403 there says *supports only cachable requests*, not *forbidden*; read `server:` and `x-cache:` before blaming auth.
 - [`oxlint-without-type-aware-reads-type-aware-directives-as-unused.md`](knowledge-oxlint-without-type-aware-reads-type-aware-directives-as-unused) — without `--type-aware`, oxlint reports a directive for a type-aware rule as unused, and a rule run through a JavaScript-plugin alias is named by the alias.
@@ -269,7 +270,7 @@ decision.
 
 Every entry needs the `summary:` and `triggers:` front matter described
 under *Every entry has a trigger* above, because
-[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/488128f8c65c34c7f1d03aa7e90425ecea09ad18/scripts/check-knowledge-triggers.sh)
+[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/f9eda3e6dbf8ccb02b838bed6f408eccb86fa33d/scripts/check-knowledge-triggers.sh)
 fails an entry without them in pre-commit and in CI. The body below the
 front matter has no fixed structure — write whatever helps the next
 reader. Keep it concrete and short (short enough to re-read every time you

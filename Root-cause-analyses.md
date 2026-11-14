@@ -258,6 +258,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The shell that scrolled inside a window that still could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could)
 - [The site host that said 200 to an API call](dantotsus-the-site-host-that-said-200-to-an-api-call)
 - [The skill that named the linter the repository had deleted](dantotsus-the-skill-that-named-the-linter-the-repository-deleted)
+- [The subject baseline that forgot nothing](dantotsus-the-subject-baseline-that-forgot-nothing)
 - [The sweep handed a log it had already read](dantotsus-the-sweep-handed-a-log-it-had-already-read)
 - [The sweep that decided how the operator works](dantotsus-the-sweep-that-decided-how-the-operator-works)
 - [The sweep that overwrote the log it exists to read](dantotsus-the-sweep-that-overwrote-the-log-it-exists-to-read)

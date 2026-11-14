@@ -13,22 +13,22 @@ of them, and is the first place to look when the same bug appears twice.
 A dantotsu opts in by naming the pattern in its front matter, as
 `blueprints: [some-id]`. Most defects implicate no pattern and name none.
 
-Read from 296 dantotsu(s).
+Read from 297 dantotsu(s).
 
 Ordered by exposure, which is followers times defects.
 
 | Blueprint | Followers | Defects | Recorded in |
 | --- | --- | --- | --- |
-| `query-optimistic-mutation` — Optimistic Mutation | 45 | 5 | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
-| `core-decision` — Core Decision Function | 123 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
-| `test-lint-rule` — Lint Rule Tester Suite | 47 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
-| `service-orchestration` — Service Orchestration | 41 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
+| `query-optimistic-mutation` — Optimistic Mutation | 55 | 5 | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
+| `core-decision` — Core Decision Function | 127 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
+| `test-lint-rule` — Lint Rule Tester Suite | 48 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
+| `service-orchestration` — Service Orchestration | 44 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `repository-query` — Repository Query | 33 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
 | `test-cdk-synth` — Construct Synthesis Test | 21 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 10 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `core-lookup-table` — Core Lookup Table | 14 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
-| `core-form-schema` — Core Form Schema And Payload | 10 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
-| `repository-idempotent-upsert` — Repository Idempotent Upsert | 6 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `repository-idempotent-upsert` — Repository Idempotent Upsert | 10 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `core-form-schema` — Core Form Schema And Payload | 9 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `cloudfront-function-source` — CloudFront Function Source | 2 | 2 | [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [cloudfront-function-runtime-es5](dantotsus-cloudfront-function-runtime-es5) |
 | `test-artifact-audit` — Test Artifact Audit | 4 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
 | `middleware-public-rate-limit` — Middleware Rate Limiting A Public Route | 1 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |

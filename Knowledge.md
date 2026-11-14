@@ -144,6 +144,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`vitest list` ignores `--shard`](knowledge-vitest-list-ignores-shard)
 - [What a hosted session cannot do on GitHub](knowledge-what-a-hosted-session-cannot-do-on-github)
 - [What Deezer, MusicBrainz and Spotify each carry](knowledge-what-deezer-musicbrainz-and-spotify-each-carry)
+- [Wikimedia rate-limits the session's egress](knowledge-wikimedia-rate-limits-the-session-egress)
 - [`workflow_dispatch` workflows only show in the UI once on the default branch](knowledge-workflow-dispatch-default-branch)
 - [Writing a small function the 100% gates accept](knowledge-writing-a-small-function-the-hundred-percent-gates-accept)
 - [Zod 4 changes what an API accepts and answers](knowledge-zod-4-changes-what-an-api-accepts-and-answers)
