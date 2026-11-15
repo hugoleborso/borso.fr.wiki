@@ -85,7 +85,7 @@ Aurora DSQL has no foreign keys, so every link in pragma is held by the code: a 
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/1e2a1d5241b1df955b534c8cc9fdb60f57ec6cbb/docs/features/pragma/ux-redesign/spec/spec.md), *Types / domain model*, *Database changes*, *Slices* (slice 5), edge case "a task linked to a session that is then deleted"
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/cdc5437258c3a215b37770187ef0f1b1145414a6/docs/features/pragma/ux-redesign/spec/spec.md), *Types / domain model*, *Database changes*, *Slices* (slice 5), edge case "a task linked to a session that is then deleted"
 - Plan: `docs/features/pragma/ux-redesign/plan/plan.md` (to be written by `/technical-conception`)
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/pragma/api/src/tasks/tasks.schema.ts`, `apps/pragma/api/src/tasks/tasks.service.ts` (`findLinkRefusalWithin`), `apps/pragma/api/src/tasks/tasks.repository.ts` (a `detachDeletedSessionFromTasks` beside `detachDeletedSongFromTasks`), `apps/pragma/api/src/sessions/sessions.repository.ts` (`deleteSessionWithCascade`), a new migration under `apps/pragma/api/src/database/migrations/`, `apps/pragma/site/src/routes/tasks/TasksPage.tsx` (song options), `apps/pragma/VOCABULARY.md` › Task
