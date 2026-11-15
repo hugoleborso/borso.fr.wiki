@@ -124,7 +124,7 @@ rule fires on any literal arrow or function expression in that position.
 Shipped as the Biome Grit plugin
 `no-inline-subscribe-in-use-sync-external-store.grit`, registered in
 `apps/last-loop-lepin/biome.jsonc`, and now
-[`eslint-rules/no-inline-subscribe-in-use-sync-external-store.js`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/eslint-rules/no-inline-subscribe-in-use-sync-external-store.js). The current three
+[`eslint-rules/no-inline-subscribe-in-use-sync-external-store.js`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/eslint-rules/no-inline-subscribe-in-use-sync-external-store.js). The current three
 direct call sites (`Countdown.tsx`, `CorrectionBanner.tsx`,
 `App.tsx`) all pass module-scope identifiers and survive the rule.
 

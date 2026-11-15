@@ -62,7 +62,7 @@ adds*, actually *a merge commit makes those two sets differ by the whole of the
 base branch, which was already gated when it landed there*.
 
 The backstop the hook's own header names —
-[`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/.github/workflows/full-suite.yml), unscoped, on `main`
+[`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/.github/workflows/full-suite.yml), unscoped, on `main`
 — is the proof that main's commits need no second gate. The header states the
 principle and the code did not apply it.
 

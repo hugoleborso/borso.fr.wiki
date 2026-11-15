@@ -51,7 +51,7 @@ side by side with what the user sees and what each costs.>
 
 **Type:** <structural impossibility · DevX check · vendor patch · detection · knowledge> (level <N>)
 
-**Reference:** [PR #<n>](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/docs/dantotsus/url) · commit [`<sha>`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/docs/dantotsus/url)
+**Reference:** [PR #<n>](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/docs/dantotsus/url) · commit [`<sha>`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/docs/dantotsus/url)
 
 ```diff
 - <removed>

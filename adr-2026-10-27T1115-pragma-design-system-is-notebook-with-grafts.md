@@ -119,9 +119,17 @@ Scores are the critic's (`spec/design/comparison.md`), 1 to 5, with its evidence
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/docs/features/pragma/ux-redesign/spec/spec.md), sections *Design system* and *Slices* (slice 1)
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/docs/features/pragma/ux-redesign/spec/spec.md), sections *Design system* and *Slices* (slice 1)
 - Directions and critique: `docs/features/pragma/ux-redesign/spec/design/notebook/`, `spec/design/grafts/`, `spec/design/comparison.md`
 - Plan: `docs/features/pragma/ux-redesign/plan/plan.md` (to be written by `/technical-conception`)
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/pragma/site/src/styles/tokens.css`, `apps/pragma/site/src/components/atoms/button.variants.ts`, `apps/pragma/site/src/components/atoms/Icon.tsx`, `apps/pragma/site/src/components/molecules/Sheet.tsx` (new), `apps/pragma/site/src/components/molecules/BottomActions.tsx` (new), `eslint-rules/` (new rules for arbitrary values and raw `<button>` and `<dialog>`), `apps/pragma/site/src/components/atoms/Avatar.tsx`, `apps/pragma/site/src/components/atoms/MemberMark.tsx` (new) and `apps/pragma/site/src/lib/member-color.utils.ts` (the ink on a member colour chosen by contrast ratio)
 - Related ADRs: [ADR-2026-10-27T1116](adr-2026-10-27T1116-newsreader-replaces-instrument-serif) (the font), [ADR-2026-10-12T0032](adr-2026-10-12T0032-tailwind-merge-resolves-class-conflicts) (`composeClassName`, which the new button variants go through)
+
+## Revisions
+
+### Revision 2026-11-15 — the lineup grid marks a change by fill strength
+
+What changed: [ADR-2026-11-15T0627](adr-2026-11-15T0627-pragma-lineup-grid-marks-a-change-by-fill-intensity) replaces three grid rules. The column no longer carries a tint behind sit-out cells, a changed cell is marked by the member colour at full strength over a pale lane, and the title moves to a left column.
+Why: the operator found the highlighter bar and ink tick hard to see, and chose that variant on 2026-11-15.
+Implication for the original decision: still valid. Colour still means the member only, and the rest of the design system stands.

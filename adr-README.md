@@ -10,9 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/.claude/skills/adr/standard.md).
+Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/.claude/skills/adr/standard.md).
 Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/.claude/skills/adr/SKILL.md)):
+[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/.claude/skills/adr/SKILL.md)):
 the interactive decision-support walk when a human invokes it, or a
 piloted mode that takes a pre-built payload when
 `/tech-lead-orchestrator` calls it.
@@ -125,6 +125,7 @@ Each record carries its own title and status in its first lines:
 | [2026-11-13T0003](adr-2026-11-13T0003-stockfish-runs-as-two-vendored-unmodified-gpl-worker-files) | Stockfish runs as two vendored, unmodified GPL-3.0 worker files | accepted | 2026-11-13 |
 | [2026-11-13T0004](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned) | Decks and ideas are content files, and Lichess-derived data is a pinned snapshot | accepted | 2026-11-13 |
 | [2026-11-13T1619](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id) | The personal deck is a log of immutable line events, merged by id like the reviews | accepted | 2026-11-13 |
+| [2026-11-15T0627](adr-2026-11-15T0627-pragma-lineup-grid-marks-a-change-by-fill-intensity) | pragma's lineup grid marks a change by the member colour at full strength over a pale lane | proposed | 2026-11-15 |
 | [2026-11-15T0628](adr-2026-11-15T0628-glossary-and-invariants-are-two-files) | The glossary stays in VOCABULARY.md and each term's rules move to an INVARIANTS.md in its folder | proposed | 2026-11-15 |
 
 ### Data layer
@@ -160,6 +161,7 @@ Each record carries its own title and status in its first lines:
 - 2026-10-23T0932. pragma sends Web Push with `web-push` inline from the API Lambda, as talos does, with one VAPID pair per stage, generated on first use and kept in the database since its 2026-10-24 revision, and push subscriptions kept out of preview clones.
 - 2026-10-23T0227. pragma serves MCP at `/mcp` on its API Lambda, stateless, with `@modelcontextprotocol/sdk` behind `@hono/mcp`; every tool is a schema plus one service call.
 - 2026-10-23T0228. pragma is its own OAuth 2.1 authorization server for assistants (discovery, dynamic registration, PKCE S256, rotating refresh tokens), signing members in through their existing session rather than a hosted provider.
+- 2026-11-15T0627. pragma's lineup grid shows a member's change of hand instruments as their colour at full strength over a pale lane; voice never counts; amends three grid rules of 2026-10-27T1115.
 - 2026-10-27T1115. pragma's design system is Notebook (paper, one blue ink for actions, pencil and highlighter) with Backstage's pill buttons and six other grafts; the only direction keeping every operator rule and every text pair at AA in both schemes. Members keep their own stored colours, shown as filled lanes in the Lineup grid, with the ink on them chosen by contrast and names in a text token.
 - 2026-10-27T1116. Newsreader replaces Instrument Serif with its optical size axis, 278,872 bytes against 43,160, because the ratified screens were drawn with it and notes sit at 14 px.
 - 2026-10-27T1118. chord text comes from pasted text and from a PDF's text layer read in the browser by `pdfjs-dist`, loaded on the chord editor only; a photo stays an image because OCR lost the chord columns on the measured sample.
@@ -222,5 +224,5 @@ referenced in the diff. The ADR's *Decision* paragraph sits at level 1
 (always visible); its *Alternatives considered* + *Evaluation rubric*
 sit at level 2 (`<details>`); its *Implementation pointers* sit at
 level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/7a1b75e1fa8c2cbee1a16c1cb51794aeb3598be6/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/.claude/skills/open-pr/SKILL.md) carries the
 exact mapping.

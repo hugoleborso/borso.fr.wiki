@@ -27,6 +27,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [API Gateway HTTP API has no end-to-end response streaming](knowledge-apigw-http-api-has-no-response-streaming)
 - [Audit imported deps and patterns when planning](knowledge-audit-imported-deps-and-patterns-when-planning)
 - [Editing the architecture page's runtime script](knowledge-authoring-the-architecture-page-runtime-script)
+- [`awk -v` eats the backslashes of a regex](knowledge-awk-v-eats-the-backslashes-of-a-regex)
 - [AWS Backup covers Aurora DSQL](knowledge-aws-backup-covers-aurora-dsql)
 - [`aws dsql generate-db-connect-admin-auth-token` wants `--hostname`, not `--identifier`](knowledge-aws-dsql-cli-token-flag-name)
 - [borso.fr attached to another repository's session](knowledge-borso-fr-attached-to-another-repositorys-session)
