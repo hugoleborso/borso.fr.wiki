@@ -10,9 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/.claude/skills/adr/standard.md).
+Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.claude/skills/adr/standard.md).
 Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/.claude/skills/adr/SKILL.md)):
+[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.claude/skills/adr/SKILL.md)):
 the interactive decision-support walk when a human invokes it, or a
 piloted mode that takes a pre-built payload when
 `/tech-lead-orchestrator` calls it.
@@ -114,7 +114,6 @@ No:
 | [2026-11-11T1306](adr-2026-11-11T1306-talos-keeps-the-conversation-of-each-routine-run) | Talos keeps the conversation of each routine run in a table of its own database | accepted | 2026-11-11 |
 | [2026-11-11T1318](adr-2026-11-11T1318-pragma-api-emits-one-wide-event-per-request) | the pragma API emits one wide event per request, to stdout and onto its Sentry span | accepted | 2026-11-11 |
 | [2026-11-11T1658](adr-2026-11-11T1658-lambda-source-maps-go-to-sentry-not-into-the-bundle) | Lambda source maps go to Sentry, not into the bundle | accepted | 2026-11-11 |
-| [2026-11-11T1903](adr-2026-11-11T1903-every-app-traces-to-sentry-at-full-rate) | every app traces to Sentry at sample rate 1.0, and each API's wide event lands on its request span | proposed | 2026-11-11 |
 | [2026-11-11T1903](adr-2026-11-11T1903-every-app-traces-to-sentry-at-full-rate) | every app traces to Sentry at sample rate 1.0, and each API's wide event lands on its request span | accepted | 2026-11-11 |
 | [2026-11-12T0008](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin) | API Lambdas bundle with Sentry's esbuild plugin, so the database shows in traces | accepted | 2026-11-12 |
 | [2026-11-12T1724](adr-2026-11-12T1724-api-lambdas-import-the-hono-adapter-from-hono-aws-lambda) | API Lambdas import the Hono adapter from `@hono/aws-lambda` | accepted | 2026-11-12 |
@@ -126,6 +125,7 @@ No:
 | [2026-11-13T0003](adr-2026-11-13T0003-stockfish-runs-as-two-vendored-unmodified-gpl-worker-files) | Stockfish runs as two vendored, unmodified GPL-3.0 worker files | accepted | 2026-11-13 |
 | [2026-11-13T0004](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned) | Decks and ideas are content files, and Lichess-derived data is a pinned snapshot | accepted | 2026-11-13 |
 | [2026-11-13T1619](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id) | The personal deck is a log of immutable line events, merged by id like the reviews | accepted | 2026-11-13 |
+| [2026-11-15T0620](adr-2026-11-15T0620-sites-send-the-user-agent-to-sentry) | every site sends its User-Agent to Sentry, and installed apps tag their display mode | proposed | 2026-11-15 |
 
 ### Data layer
 
@@ -196,6 +196,7 @@ No:
 - 2026-11-11T1318. the pragma API emits one wide event per request, built by a Hono middleware over `AsyncLocalStorage`, written as one JSON line to stdout and as attributes on the Sentry request span, with `member.id`, no sampling and `console.*` banned by lint.
 
 - 2026-11-11T1903. every app traces to Sentry at sample rate 1.0 with pragma's request span and browser tracing, and each API's wide event lands on its span, because the measured worst case is 2.8M spans a month against the free plan's 5M.
+- 2026-11-15T0620. every site sends its User-Agent to Sentry, and pragma, talos and banana-rush tag `display.mode`.
 - [`2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin.md`](adr-2026-11-12T0008-api-lambdas-bundle-with-sentrys-esbuild-plugin) — `LambdaApi` bundles with esbuild's JS API and Sentry's Orchestrion plugin, because the inlined `postgres` driver yields database spans only when rewritten at bundle time.
 
 ### Tooling / DevX
@@ -218,5 +219,5 @@ referenced in the diff. The ADR's *Decision* paragraph sits at level 1
 (always visible); its *Alternatives considered* + *Evaluation rubric*
 sit at level 2 (`<details>`); its *Implementation pointers* sit at
 level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.claude/skills/open-pr/SKILL.md) carries the
 exact mapping.
