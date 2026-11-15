@@ -180,6 +180,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The dark theme written twice drifted](dantotsus-the-dark-theme-written-twice-drifted)
 - [The database shell that opened the other app](dantotsus-the-database-shell-that-opened-the-other-app)
 - [The database span the bundle could not emit](dantotsus-the-database-span-the-bundle-could-not-emit)
+- [The deck text the preview called documentation](dantotsus-the-deck-text-the-preview-called-documentation)
 - [The dev database that opened no screen](dantotsus-the-dev-database-that-opened-no-screen)
 - [The one dev seed written as JavaScript inside a bash string](dantotsus-the-dev-seed-that-lived-in-a-bash-string)
 - [The edge case two validators graded PASS](dantotsus-the-edge-case-two-validators-graded-pass)
