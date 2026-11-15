@@ -50,9 +50,9 @@ triggers:
 - `output` are regular expressions searched in what a Bash or MCP call printed
   or failed with.
 
-[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cdc5437258c3a215b37770187ef0f1b1145414a6/.claude/hooks/knowledge-triggers.sh)
+[`knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/.claude/hooks/knowledge-triggers.sh)
 does the matching and prints the summary and the path, once per entry per
-session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cdc5437258c3a215b37770187ef0f1b1145414a6/scripts/check-knowledge-triggers.sh)
+session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/scripts/check-knowledge-triggers.sh)
 fails an entry with no summary or no trigger, in pre-commit and in CI. If you
 cannot name a path, a command or an output that recognises the moment an entry
 applies, the entry has no reader: merge it into one that has, or do not write
@@ -69,6 +69,7 @@ decision.
 - [`cloudfront-resources-in-us-east-1.md`](knowledge-cloudfront-resources-in-us-east-1) — control plane is region-pinned regardless of the distribution's data-plane region.
 - [`cloudfront-get-function-binary-output.md`](knowledge-cloudfront-get-function-binary-output) — `aws cloudfront get-function` writes the source to a positional outfile, not stdout.
 - [`cloudfront-cname-uniqueness.md`](knowledge-cloudfront-cname-uniqueness) — aliases (CNAMEs) are single-distribution; release from the old distribution before redeploying the new one.
+- [`a-connect-403-is-the-environments-network-policy.md`](knowledge-a-connect-403-is-the-environments-network-policy) — `CONNECT tunnel failed, response 403` is the environment's network policy, not auto mode; read it with `get_environment`. "Borso Admin" refused every extra host until 2026-11-15.
 - [`wikimedia-rate-limits-the-session-egress.md`](knowledge-wikimedia-rate-limits-the-session-egress) — Wikimedia answers 429 to the session's shared egress for most Commons files while a small cached file answers 200; a 429 saves HTML under the image's name.
 - [`curl-and-chromium-disagree-about-an-asset-url.md`](knowledge-curl-and-chromium-disagree-about-an-asset-url) — a Deezer cover answers 403 to `curl` (Akamai) and renders fine in Chromium, so the command line is the unreliable witness there; also retracts the unreproducible claim that the sandbox rejects the proxy CA for every external https.
 - [`a-preview-host-answers-after-its-stack-is-gone.md`](knowledge-a-preview-host-answers-after-its-stack-is-gone) — a merged PR's preview URL still returns 200 with the stale SPA and no API: the wildcard falls back to the shared previews CDN, which is S3-only. A 403 there says *supports only cachable requests*, not *forbidden*; read `server:` and `x-cache:` before blaming auth.
@@ -258,7 +259,7 @@ decision.
 - [`chessjs-v1-throws-on-illegal-move.md`](knowledge-chessjs-v1-throws-on-illegal-move) — `chess.js` v1 throws on illegal moves; v0 returned `null`. Wrap every `chess.move` in `try`/`catch`.
 - [`react-chessboard-l-arrows-v5.md`](knowledge-react-chessboard-l-arrows-v5) — v5 detects knight moves and draws native L-shaped arrows; consolidated `options` prop; React-19 peer requirement.
 - [`pwa-third-party-cdn-breaks-offline.md`](knowledge-pwa-third-party-cdn-breaks-offline) — third-party image CDNs break PWAs offline (and often online via hotlink-blocking 403s); bundle assets or use library-bundled SVGs.
-- [`the-auto-mode-classifier-refuses-guard-probes.md`](knowledge-the-auto-mode-classifier-refuses-guard-probes) — auto mode reads the whole Bash command as text, so a probe proving a guard refuses a dangerous query is refused as that query; split the probe, prove it from the deployed template, or ask the operator for a permission rule.
+- [`the-auto-mode-classifier-refuses-guard-probes.md`](knowledge-the-auto-mode-classifier-refuses-guard-probes) — auto mode reads the whole Bash command as text, so a probe proving a guard refuses a dangerous query is refused as that query; split the probe, prove it from the deployed template, or ask the operator for a permission rule. _2026-11-14_: a broad go-ahead does not cover an IAM write; have the operator name the change.
 - [`iam-inline-user-policies-share-one-2048-character-budget.md`](knowledge-iam-inline-user-policies-share-one-2048-character-budget) — the 2048-character cap is an aggregate across a user's inline policies, not per policy, and `LimitExceeded` names only the document just sent; compact with `jq -c`, measure the whole budget, and move to a customer-managed policy rather than golfing Sids.
 - [`an-exit-status-read-through-a-pipe-is-the-pipes.md`](knowledge-an-exit-status-read-through-a-pipe-is-the-pipes) — `$?` after `cmd | tail` is tail's status, so a guard that refuses at exit 3 reads as 0 and a fail-open looks identical to a pass; redirect instead of piping, or use `pipefail` / `PIPESTATUS`.
 - [`generated-reports-are-rebuilt-not-committed.md`](knowledge-generated-reports-are-rebuilt-not-committed) — a generated report is gitignored and rebuilt with `scripts/reports.sh` before it is read; only inputs a person accepted are committed (ADR-2026-08-20T1031).
@@ -271,7 +272,7 @@ decision.
 
 Every entry needs the `summary:` and `triggers:` front matter described
 under *Every entry has a trigger* above, because
-[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/cdc5437258c3a215b37770187ef0f1b1145414a6/scripts/check-knowledge-triggers.sh)
+[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/scripts/check-knowledge-triggers.sh)
 fails an entry without them in pre-commit and in CI. The body below the
 front matter has no fixed structure — write whatever helps the next
 reader. Keep it concrete and short (short enough to re-read every time you

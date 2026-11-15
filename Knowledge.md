@@ -4,6 +4,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 
 - [A committed generator output needs a machine-read marker](knowledge-a-committed-generator-output-needs-a-machine-read-marker)
 - [A pull request with no checks at all is telling you it conflicts](knowledge-a-conflicted-pull-request-gets-no-checks)
+- [A CONNECT 403 is the environment's network policy](knowledge-a-connect-403-is-the-environments-network-policy)
 - [A debounce that outlives its test file](knowledge-a-debounce-that-outlives-its-test-file)
 - [A file of constant tables passes mutation with no mutant](knowledge-a-file-of-constant-tables-passes-mutation-with-no-mutant)
 - [A generated label that reuses an internal id names the mechanism, not the thing](knowledge-a-generated-label-should-name-the-thing)
