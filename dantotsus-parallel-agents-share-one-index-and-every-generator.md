@@ -80,7 +80,7 @@ Rung 2, a DevX check in the instructions the agents actually read, because the
 thing to prevent is an instruction being written rather than a line of code
 being wrong.
 
-- [`.claude/skills/route/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/c373c02a547041dd4307e5cb9f885210ea89bba4/.claude/skills/route/SKILL.md) gains a
+- [`.claude/skills/route/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/e80eb9cebe210d90992db3b378d4bb700d4b4eaf/.claude/skills/route/SKILL.md) gains a
   *Parallel agents* section naming both traps, and its Tier 3 requires a
   disjoint file ownership list and a no-commit instruction per agent.
 - [`CLAUDE.md`](CLAUDE) carries the same two traps under *Sizing a task

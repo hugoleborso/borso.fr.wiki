@@ -12,7 +12,7 @@ Operator runbook for `/feature-pipeline` — the Claude Code Dynamic Workflow
 that drives `plan → ship` for a ratified feature spec. The substrate
 choice is in [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration);
 the stage-by-stage contract is in
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/c373c02a547041dd4307e5cb9f885210ea89bba4/.claude/commands/feature-pipeline.md).
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/e80eb9cebe210d90992db3b378d4bb700d4b4eaf/.claude/commands/feature-pipeline.md).
 
 ## TL;DR
 
@@ -52,7 +52,7 @@ state file accumulates non-canonical entries.
 ## Possible exit outcomes
 
 The workflow surfaces a structured outcome at end-of-run. They map to
-the actions in [`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/c373c02a547041dd4307e5cb9f885210ea89bba4/.claude/commands/feature-pipeline.md)
+the actions in [`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/e80eb9cebe210d90992db3b378d4bb700d4b4eaf/.claude/commands/feature-pipeline.md)
 § "Possible exit outcomes" (the full table is the source of truth).
 
 - `pr-opened` — happy path. PR URL is in the outcome. PR is draft if any
@@ -127,7 +127,7 @@ regenerated script honours.
 ## See also
 
 - [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration)
-- [`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/c373c02a547041dd4307e5cb9f885210ea89bba4/.claude/commands/feature-pipeline.md)
-- [`.claude/skills/tech-lead-orchestrator/standard.md`](https://github.com/hugoleborso/borso.fr/blob/c373c02a547041dd4307e5cb9f885210ea89bba4/.claude/skills/tech-lead-orchestrator/standard.md)
+- [`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/e80eb9cebe210d90992db3b378d4bb700d4b4eaf/.claude/commands/feature-pipeline.md)
+- [`.claude/skills/tech-lead-orchestrator/standard.md`](https://github.com/hugoleborso/borso.fr/blob/e80eb9cebe210d90992db3b378d4bb700d4b4eaf/.claude/skills/tech-lead-orchestrator/standard.md)
 - [`docs/knowledge/orchestrator-dispatch-hygiene.md`](knowledge-orchestrator-dispatch-hygiene)
 - [Anthropic — Orchestrate subagents at scale with dynamic workflows](https://code.claude.com/docs/en/workflows)
