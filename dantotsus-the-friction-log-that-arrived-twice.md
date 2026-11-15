@@ -117,5 +117,5 @@ log.
 ## See also
 
 - [`the-friction-log-that-never-left-the-container.md`](dantotsus-the-friction-log-that-never-left-the-container) — the first half of this: the log that never arrived. This is the log that arrived too much.
-- [`docs/features/meta/lessons-from-pr-218/inventory.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/meta/lessons-from-pr-218/inventory.md) — the six rows this caused.
+- [`docs/features/meta/lessons-from-pr-218/inventory.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/docs/features/meta/lessons-from-pr-218/inventory.md) — the six rows this caused.
 - [`docs/quality/weak-points.md`](quality-weak-points) — `gate-measures-nothing`.

@@ -99,7 +99,7 @@ It would be worth reversing the "never stored" half if replaying the log at star
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/borsouvertures/opening-trainer/spec/spec.md), "Types / domain model" and "Database changes"
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/docs/features/borsouvertures/opening-trainer/spec/spec.md), "Types / domain model" and "Database changes"
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/domain/review-event.core.ts`, `apps/borsouvertures/site/src/review/review-event-store.adapter.ts`, `sync.core.ts`, `sync.adapter.ts`, `apps/borsouvertures/api/src/review-events/` (all new)

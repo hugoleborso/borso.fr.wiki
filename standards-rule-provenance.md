@@ -20,7 +20,7 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-50 rule(s), read against 315 dantotsu(s).
+50 rule(s), read against 316 dantotsu(s).
 
 - 23 came from a defect that actually happened.
 - 27 were written from principle.
@@ -31,6 +31,7 @@ page puts it in the lower half.
 | --- | --- | --- |
 | `borso/no-api-anchor-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `borso/no-direct-api-fetch-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [frontend-fetch-must-go-through-api-client](dantotsus-frontend-fetch-must-go-through-api-client) |
+| `borso/no-scroll-container-on-main` | a defect | [the-rule-that-spoke-only-at-the-commit](dantotsus-the-rule-that-spoke-only-at-the-commit), [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
 | `borso/atomic-design-composition` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
 | `borso/atomic-design-import-direction` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
 | `borso/no-api-declaration-repeated-in-site` | a defect | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
@@ -49,7 +50,6 @@ page puts it in the lower half.
 | `borso/no-raw-interactive-element` | a defect | [the-menu-written-three-times](dantotsus-the-menu-written-three-times) |
 | `borso/no-refetch-of-optimistically-written-query` | a defect | [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it) |
 | `borso/no-request-fan-out-in-site` | a defect | [forty-requests-at-a-ten-seat-function](dantotsus-forty-requests-at-a-ten-seat-function) |
-| `borso/no-scroll-container-on-main` | a defect | [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
 | `borso/no-vendor-sdk-outside-adapter` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
 | `borso/optimistic-mutation-declares-scope` | a defect | [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online) |
 | `borso/conditions-live-in-pure-functions` | principle | — |

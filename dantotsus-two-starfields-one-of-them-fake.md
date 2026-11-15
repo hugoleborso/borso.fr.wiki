@@ -119,7 +119,7 @@ Added to the `## Enforced by` block of
 decoration: `scripts/standards/enforcement-ledger.ts` collects every `reviewer`
 bullet into the *What only a reviewer can check* section of
 `enforcement-ledger.md` (removed on 2026-10-29; the validator now reads the `reviewer` bullets from the standards directly), and that section
-is the entire scope of the [`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/.claude/skills/technical-validation/SKILL.md)
+is the entire scope of the [`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/.claude/skills/technical-validation/SKILL.md)
 agent. Adding the bullet adds the question to every future review of a
 front-end change, and the seal records the answer.
 

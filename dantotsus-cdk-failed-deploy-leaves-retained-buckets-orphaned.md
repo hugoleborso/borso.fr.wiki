@@ -30,7 +30,7 @@ prior-eradication-level: 5
 > rebuildable build output from `dist/` — there is no user data to
 > protect, so the entire "RETAIN protects user data" reflex doesn't
 > apply. The defect class is now **structurally impossible**
-> (commit [`a1bcefe`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/commit/a1bcefe3856143b12eb0ae4ad494073fba0f3a59)):
+> (commit [`a1bcefe`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/commit/a1bcefe3856143b12eb0ae4ad494073fba0f3a59)):
 > `StaticSite` builds prod buckets with `RemovalPolicy.DESTROY` +
 > `autoDeleteObjects: true`, and an eradication-check test refuses to
 > let `RemovalPolicy.RETAIN` reappear in the construct file. Failed
@@ -141,7 +141,7 @@ aws s3 rb s3://borso-fr-prod                        # delete
 **Type:** code diff + synth-time guard (level 1 — structural impossibility)
 
 **Reference:** commit
-[`a1bcefe`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/commit/a1bcefe3856143b12eb0ae4ad494073fba0f3a59)
+[`a1bcefe`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/commit/a1bcefe3856143b12eb0ae4ad494073fba0f3a59)
 
 **The actual fix** — `infra/cdk/src/constructs/static-site.ts`:
 

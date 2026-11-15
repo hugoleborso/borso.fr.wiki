@@ -7,13 +7,13 @@
 
 ## Context
 
-The [takes and push spec](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/pragma/song-takes-and-push/spec/spec.md) adds web push to pragma. Members are told about new takes, comments on takes, session changes, and setlist, lineup and transition changes. Each message has to be encrypted for the device (RFC 8291) and signed with a VAPID key (RFC 8292). That needs either a dependency or cryptography code we would own, plus a key pair kept somewhere secret. The band has about six members, so one event fans out to a handful of devices.
+The [takes and push spec](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/docs/features/pragma/song-takes-and-push/spec/spec.md) adds web push to pragma. Members are told about new takes, comments on takes, session changes, and setlist, lineup and transition changes. Each message has to be encrypted for the device (RFC 8291) and signed with a VAPID key (RFC 8292). That needs either a dependency or cryptography code we would own, plus a key pair kept somewhere secret. The band has about six members, so one event fans out to a handful of devices.
 
 pragma previews clone the production schema ([ADR-2026-08-09T1654](adr-2026-08-09T1654-pragma-previews-clone-production)). Without care, a preview would hold the band's real subscriptions and could push to their phones. The talos app already sends web push in production, and the operator asked for pragma to do it the same way if possible.
 
 ## Decision
 
-**Copy the talos shape.** `web-push` 3.6.7, the version talos pins, moves into the pnpm catalog so both applications read one version. It is imported by one file, `api/src/notifications/web-push.adapter.ts`, modelled on [`apps/talos/api/src/push/web-push.adapter.ts`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/apps/talos/api/src/push/web-push.adapter.ts), which returns a delivery outcome instead of throwing. The API Lambda sends inline after the triggering write commits. Every send is bounded by a timeout, and a failed send never fails the write. The key pair is two SSM SecureStrings per stage, `/pragma/<stage>/vapid-public` and `/pragma/<stage>/vapid-private`, read the way `SPOTIFY_CREDENTIALS_PARAMETER` is. `push_subscription` joins the preview clone's `tableBlocklist`.
+**Copy the talos shape.** `web-push` 3.6.7, the version talos pins, moves into the pnpm catalog so both applications read one version. It is imported by one file, `api/src/notifications/web-push.adapter.ts`, modelled on [`apps/talos/api/src/push/web-push.adapter.ts`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/apps/talos/api/src/push/web-push.adapter.ts), which returns a delivery outcome instead of throwing. The API Lambda sends inline after the triggering write commits. Every send is bounded by a timeout, and a failed send never fails the write. The key pair is two SSM SecureStrings per stage, `/pragma/<stage>/vapid-public` and `/pragma/<stage>/vapid-private`, read the way `SPOTIFY_CREDENTIALS_PARAMETER` is. `push_subscription` joins the preview clone's `tableBlocklist`.
 
 ## Consequences
 
@@ -77,7 +77,7 @@ pragma previews clone the production schema ([ADR-2026-08-09T1654](adr-2026-08-0
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/song-takes-and-push/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/pragma/song-takes-and-push/spec/spec.md), *Architectural choices*
+- Spec: [`docs/features/pragma/song-takes-and-push/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/98834cadd81f3b103f98fc4d36b9755e225073a8/docs/features/pragma/song-takes-and-push/spec/spec.md), *Architectural choices*
 - Plan: to be written by `/technical-conception`
 - Commit: [`d117a320`](https://github.com/hugoleborso/borso.fr/commit/d117a320bc674195391e50c3e739654441d5f177) (PR #193, squashed)
 - Files: `apps/talos/api/src/push/web-push.adapter.ts`, `apps/talos/api/src/push/push.service.ts` (precedent); `apps/pragma/cdk/lib/stack.ts` (parameters, blocklist); `pnpm-workspace.yaml` (catalog)

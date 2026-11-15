@@ -262,6 +262,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The rewrite that hid git from the guard](dantotsus-the-rewrite-that-hid-git-from-the-guard)
 - [The rule against staging met the tools that assumed it](dantotsus-the-rule-against-staging-met-the-tools-that-assumed-it)
 - [The naming standard's own example failed the rule the naming standard cites](dantotsus-the-rule-that-made-the-repository-name-the-calendar)
+- [The rule that knew the answer and waited for the commit to say it](dantotsus-the-rule-that-spoke-only-at-the-commit)
 - [The runner called a script main had deleted](dantotsus-the-runner-called-a-script-main-had-deleted)
 - [The scoped gate that charged me for all of main](dantotsus-the-scoped-gate-that-charged-for-all-of-main)
 - [The score that changed under another name](dantotsus-the-score-that-changed-under-another-name)

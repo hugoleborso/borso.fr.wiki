@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `bb976ec3`, from the last 400 commit(s) over 1866 tracked source file(s).
+Read at `98834cad`, from the last 400 commit(s) over 1866 tracked source file(s).
 
 ## The files
 
@@ -27,7 +27,7 @@ Read at `bb976ec3`, from the last 400 commit(s) over 1866 tracked source file(s)
 | --- | --- | --- | --- | --- |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 16 | service | follows no recorded pattern | 16 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
-| `apps/pragma/site/src/App.tsx` | 13 | entrypoint | follows no recorded pattern | 13 |
+| `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 12 | route | follows no recorded pattern | 12 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 7 | setup | follows no recorded pattern | 7 |
@@ -64,7 +64,7 @@ one.
 | setup | 34 | 59 |
 | core | 33 | 46 |
 | service | 6 | 27 |
-| entrypoint | 4 | 24 |
+| entrypoint | 4 | 23 |
 | route | 8 | 23 |
 | unknown | 16 | 19 |
 | types | 12 | 18 |
