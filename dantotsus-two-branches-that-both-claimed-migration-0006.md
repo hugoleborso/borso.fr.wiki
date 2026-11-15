@@ -74,7 +74,7 @@ during the merge, and the merge commit records why.
 **Type:** DevX check (level 2 — pre-commit gate)
 
 > **Superseded mechanism.** The script this entry shipped was merged into
-> [`scripts/check-numbered-sequences.sh`](https://github.com/hugoleborso/borso.fr/blob/4b7b3e6ad980a779a2b3bc8bed5490dbad2a2c21/scripts/check-numbered-sequences.sh),
+> [`scripts/check-numbered-sequences.sh`](https://github.com/hugoleborso/borso.fr/blob/9f6f153f0d8c50de8b5046d18ad02a26c77a11ee/scripts/check-numbered-sequences.sh),
 > which covers every folder where the leading number is the order rather than
 > migrations alone. Two gates existed for this one subject for a day; see
 > [`the-loop-shipped-the-same-gate-twice.md`](dantotsus-the-loop-shipped-the-same-gate-twice).

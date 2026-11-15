@@ -254,6 +254,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The preview address that named the site host](dantotsus-the-preview-address-that-named-the-site-host)
 - [The preview that could not prove tracing](dantotsus-the-preview-that-could-not-prove-tracing)
 - [The projection nobody rendered](dantotsus-the-projection-nobody-rendered)
+- [The prompt that outranked CLAUDE.md](dantotsus-the-prompt-that-outranked-claude-md)
 - [The pull-request hooks read the checkout](dantotsus-the-pull-request-hooks-read-the-checkout)
 - [The push that waited for another agent's probe](dantotsus-the-push-that-waited-for-another-agents-probe)
 - [The question I answered instead of obeyed](dantotsus-the-question-i-answered-instead-of-obeyed)

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `4b7b3e6a`, from the last 400 commit(s) over 1877 tracked source file(s).
+Read at `9f6f153f`, from the last 400 commit(s) over 1877 tracked source file(s).
 
 ## The files
 
@@ -40,10 +40,10 @@ Read at `4b7b3e6a`, from the last 400 commit(s) over 1877 tracked source file(s)
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 4 | schema | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
@@ -68,6 +68,6 @@ one.
 | entrypoint | 4 | 23 |
 | types | 12 | 19 |
 | unknown | 16 | 19 |
-| schema | 7 | 15 |
+| schema | 7 | 16 |
 | atom | 11 | 13 |
 | config | 17 | 13 |
