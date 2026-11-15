@@ -191,13 +191,13 @@ it by construction.
 ## Countermeasure
 
 - **Primary code fix:** commit
-  [`6632679`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/commit/663267998ba86c91d5e91817831547e85090fcf5) —
+  [`6632679`](https://github.com/hugoleborso/borso.fr/blob/13670458a83035fb46f774c2cec60d83548bcbd1/commit/663267998ba86c91d5e91817831547e85090fcf5) —
   `apps/borso-fr/package.json` chains `pnpm --filter @borso/infra
   run build && pnpm build` ahead of `cdk destroy --all --force`,
   mirroring the existing `deploy` chain. Synth now always has its
   asset prerequisites met when invoked via the workspace script.
 - **Detection backstop:** commit
-  [`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e) —
+  [`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/13670458a83035fb46f774c2cec60d83548bcbd1/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e) —
   both workflows distinguish "stack does not exist" (probe with
   `describe-stacks` or via the gh-pr-state switch) from "destroy
   failed for some other reason" (collected and surfaced via
@@ -213,9 +213,9 @@ it by construction.
 convention) + sibling detection layer (level 4)
 
 **Reference:** primary fix in commit
-[`6632679`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/commit/663267998ba86c91d5e91817831547e85090fcf5);
+[`6632679`](https://github.com/hugoleborso/borso.fr/blob/13670458a83035fb46f774c2cec60d83548bcbd1/commit/663267998ba86c91d5e91817831547e85090fcf5);
 detection backstop in commit
-[`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e)
+[`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/13670458a83035fb46f774c2cec60d83548bcbd1/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e)
 
 **Primary fix** — `apps/borso-fr/package.json`:
 

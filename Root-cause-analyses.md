@@ -230,6 +230,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The marker that moved to the function below it](dantotsus-the-marker-that-moved-to-the-function-below-it)
 - [The menu that only its own button could close](dantotsus-the-menu-that-only-its-own-button-could-close)
 - [The menu written three times](dantotsus-the-menu-written-three-times)
+- [The operator said merge, and the session that heard him passed it on](dantotsus-the-merge-clearance-that-travelled-as-a-peer-message)
 - [The merge guard that a `cd` switched off](dantotsus-the-merge-guard-that-a-cd-switched-off)
 - [The merge hook asked the one API the proxy refuses](dantotsus-the-merge-hook-asked-the-one-api-the-proxy-refuses)
 - [The merge that linted against dependencies it never installed](dantotsus-the-merge-that-linted-against-dependencies-it-never-installed)
