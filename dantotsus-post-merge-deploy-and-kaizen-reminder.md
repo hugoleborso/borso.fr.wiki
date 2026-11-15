@@ -4,7 +4,6 @@ introduced-at: conception
 detected-at: review
 severity: low
 related-pr: '#24'
-fix-pr: '#28'
 fix-commits: [9199b11e70]
 eradication-level: 5
 eradication-paths: []
@@ -40,7 +39,7 @@ the failure mode the *Self-improvement loop* rule exists to
 prevent.
 
 The matching gap is the *library-search* habit codified in
-[`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/.claude/skills/after-task-kaizen/SKILL.md)
+[`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/.claude/skills/after-task-kaizen/SKILL.md)
 step 2c (added in commit `a0b7f27`): the rule exists, but the
 kaizen skill itself only fires when the operator invokes it.
 The "next layer" of automation — *the harness proposes the right

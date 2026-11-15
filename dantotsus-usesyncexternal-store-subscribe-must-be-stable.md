@@ -4,7 +4,6 @@ introduced-at: implementation
 detected-at: operator-deploy
 severity: high
 related-pr: '#23'
-fix-pr: '#24'
 fix-commits: [c5eb3e0b3d]
 eradication-level: 1
 eradication-paths: [eslint-rules/no-inline-subscribe-in-use-sync-external-store.js]
@@ -124,7 +123,7 @@ rule fires on any literal arrow or function expression in that position.
 Shipped as the Biome Grit plugin
 `no-inline-subscribe-in-use-sync-external-store.grit`, registered in
 `apps/last-loop-lepin/biome.jsonc`, and now
-[`eslint-rules/no-inline-subscribe-in-use-sync-external-store.js`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/eslint-rules/no-inline-subscribe-in-use-sync-external-store.js). The current three
+[`eslint-rules/no-inline-subscribe-in-use-sync-external-store.js`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/eslint-rules/no-inline-subscribe-in-use-sync-external-store.js). The current three
 direct call sites (`Countdown.tsx`, `CorrectionBanner.tsx`,
 `App.tsx`) all pass module-scope identifiers and survive the rule.
 

@@ -38,6 +38,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A preview stack lost its logs to the script meant to protect it](dantotsus-a-preview-stack-lost-its-logs-to-its-own-preflight)
 - [A prototype in the tree the merge was using](dantotsus-a-prototype-in-the-tree-the-merge-was-using)
 - [A pull request body the server quietly emptied](dantotsus-a-pull-request-body-the-server-quietly-emptied)
+- [A pull request number written before it existed](dantotsus-a-pull-request-number-written-before-it-existed)
 - [A push rejected by the pre-push gate read as a successful one for two hours](dantotsus-a-push-that-failed-and-reported-success)
 - [A red pull request only luck kept off main](dantotsus-a-red-pull-request-only-luck-kept-off-main)
 - [A rename that staged itself](dantotsus-a-rename-that-staged-itself)

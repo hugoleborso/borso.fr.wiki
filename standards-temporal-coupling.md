@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `c5c3c2e5`, from the last 400 commit(s).
+Read at `f7e0e4be`, from the last 400 commit(s).
 
 5 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -36,7 +36,7 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/VotingRoundPanel.tsx` | `apps/pragma/site/src/components/organisms/voting-round-panel.core.ts` | 40% | 4 | 8 / 6 |
+| `apps/pragma/site/src/components/organisms/VotingRoundPanel.tsx` | `apps/pragma/site/src/components/organisms/voting-round-panel.core.ts` | 44% | 4 | 8 / 5 |
 | `apps/pragma/site/src/routes/setlists/SetlistVotePage.tsx` | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 32% | 6 | 14 / 11 |
 | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 25% | 4 | 9 / 11 |
 | `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 23% | 5 | 11 / 16 |

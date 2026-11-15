@@ -4,7 +4,6 @@ introduced-at: implementation
 detected-at: operator-deploy
 severity: medium
 related-pr: '#2'
-fix-pr: '#9'
 fix-commits: [8b581dc9eb, 663267998b]
 eradication-level: 2
 eradication-paths: [apps/borso-fr/package.json, infra/cdk/test/unit/eradication-checks.test.ts]
@@ -191,13 +190,13 @@ it by construction.
 ## Countermeasure
 
 - **Primary code fix:** commit
-  [`6632679`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/commit/663267998ba86c91d5e91817831547e85090fcf5) —
+  [`6632679`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/commit/663267998ba86c91d5e91817831547e85090fcf5) —
   `apps/borso-fr/package.json` chains `pnpm --filter @borso/infra
   run build && pnpm build` ahead of `cdk destroy --all --force`,
   mirroring the existing `deploy` chain. Synth now always has its
   asset prerequisites met when invoked via the workspace script.
 - **Detection backstop:** commit
-  [`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e) —
+  [`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e) —
   both workflows distinguish "stack does not exist" (probe with
   `describe-stacks` or via the gh-pr-state switch) from "destroy
   failed for some other reason" (collected and surfaced via
@@ -213,9 +212,9 @@ it by construction.
 convention) + sibling detection layer (level 4)
 
 **Reference:** primary fix in commit
-[`6632679`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/commit/663267998ba86c91d5e91817831547e85090fcf5);
+[`6632679`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/commit/663267998ba86c91d5e91817831547e85090fcf5);
 detection backstop in commit
-[`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e)
+[`8b581dc`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/commit/8b581dc9eb390c3b62dadc8dd0036576f1ddd19e)
 
 **Primary fix** — `apps/borso-fr/package.json`:
 

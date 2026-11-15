@@ -4,7 +4,6 @@ introduced-at: self-validation
 detected-at: review
 severity: medium
 related-pr: '#151'
-fix-pr: '#151'
 fix-commits: [67bab828]
 eradication-level: 4
 time-to-detect: days
@@ -69,4 +68,4 @@ reviewer asks for it.
 
 ## See also
 
-- [`../features/pragma/task-speed/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/c5c3c2e5496755d0def0ff4d8b5a62d4a18b2df5/docs/features/pragma/task-speed/spec/spec.md)
+- [`../features/pragma/task-speed/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/f7e0e4bebd830bc5467f4af14af01fac70696ab2/docs/features/pragma/task-speed/spec/spec.md)
