@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 1868 source file(s).
+Read from 1877 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -103,7 +103,7 @@ Read from 1868 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 40 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 41 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,16 +114,16 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 412 |
-| `.utils.ts` | 148 |
+| `.core.ts` | 417 |
+| `.utils.ts` | 146 |
 | `.adapter.ts` | 85 |
-| `.service.ts` | 81 |
-| `.controller.ts` | 72 |
-| `.schema.ts` | 54 |
+| `.service.ts` | 84 |
+| `.controller.ts` | 73 |
+| `.schema.ts` | 55 |
 | `.setup.ts` | 51 |
-| `.queries.ts` | 49 |
-| `.repository.ts` | 47 |
-| `.hook.ts` | 41 |
+| `.queries.ts` | 50 |
+| `.repository.ts` | 48 |
+| `.hook.ts` | 42 |
 | `.config.ts` | 26 |
 | `.environment.ts` | 25 |
 | `.middleware.ts` | 25 |

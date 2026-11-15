@@ -19,27 +19,29 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `f7e0e4be`, from the last 400 commit(s) over 1868 tracked source file(s).
+Read at `e42eda8f`, from the last 400 commit(s) over 1877 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 16 | service | follows no recorded pattern | 16 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 17 | service | follows no recorded pattern | 17 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
 | `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 12 | route | follows no recorded pattern | 12 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 7 | setup | follows no recorded pattern | 7 |
+| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
-| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 6 | route | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 5 | service | follows no recorded pattern | 5 |
+| `apps/pragma/domain/input-limits.core.ts` | 5 | core | follows no recorded pattern | 5 |
+| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
+| `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 4 | core | follows no recorded pattern | 4 |
-| `apps/pragma/domain/input-limits.core.ts` | 4 | core | follows no recorded pattern | 4 |
-| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
-| `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
+| `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
@@ -48,10 +50,8 @@ Read at `f7e0e4be`, from the last 400 commit(s) over 1868 tracked source file(s)
 | `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/site/src/observability/sentry.ts` | 3 | unknown | the path does not say what the file is | 3 |
-| `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 3 | client | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/instruments/instruments.schema.ts` | 3 | schema | follows no recorded pattern | 3 |
 
-140 more file(s) score above zero and are not shown.
+141 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 34 | 61 |
-| core | 33 | 46 |
-| service | 6 | 26 |
+| setup | 34 | 64 |
+| core | 33 | 48 |
+| service | 6 | 27 |
+| route | 8 | 24 |
 | entrypoint | 4 | 23 |
-| route | 8 | 23 |
+| types | 12 | 19 |
 | unknown | 16 | 19 |
-| types | 12 | 18 |
 | schema | 7 | 14 |
+| atom | 11 | 13 |
 | config | 17 | 13 |
-| utils | 6 | 13 |
