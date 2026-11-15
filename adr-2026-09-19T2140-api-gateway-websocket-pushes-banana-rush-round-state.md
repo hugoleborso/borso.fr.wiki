@@ -86,6 +86,6 @@ The operator set one condition on the choice: a persistent connection service is
 
 ## Implementation pointers
 
-- Spec: [`docs/features/banana-rush/lobby-and-game/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/docs/features/banana-rush/lobby-and-game/spec/spec.md)
+- Spec: [`docs/features/banana-rush/lobby-and-game/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/banana-rush/lobby-and-game/spec/spec.md)
 - Files: `infra/cdk/src/constructs/web-socket-channel.ts`, `apps/banana-rush/api/src/realtime/`, `apps/banana-rush/cdk/lib/stack.ts`
 - Related ADRs: builds on ADR-2026-08-15T0234, because the post to a connection is an outbound call and lives in an adapter file.

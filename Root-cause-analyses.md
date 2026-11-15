@@ -303,6 +303,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [Three green gates on fifty-eight lines that ran nowhere](dantotsus-three-green-gates-on-code-that-ran-nowhere)
 - [Three hundred and ninety-eight preview environments](dantotsus-three-hundred-and-ninety-eight-preview-environments)
 - [Three pull requests for one afternoon of talos](dantotsus-three-pull-requests-for-one-afternoon-of-talos)
+- [Tier 1 ended on a review that needs a spec it never wrote](dantotsus-tier-one-ended-on-a-review-that-needs-a-spec-it-never-wrote)
 - [Two phone audits, six rounds, zero touch events](dantotsus-two-audits-that-sent-no-touch-events)
 - [Two branches that both claimed migration 0006](dantotsus-two-branches-that-both-claimed-migration-0006)
 - [Two branches took the same migration number, and git had no objection](dantotsus-two-branches-took-the-same-migration-number)

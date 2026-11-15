@@ -161,8 +161,8 @@ the entry rather than derived from its fix commits.
 
 ## Implementation pointers
 
-- Spec: [`docs/features/meta/weak-point-management/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/docs/features/meta/weak-point-management/spec/spec.md)
-- Plan: [`docs/features/meta/weak-point-management/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/4ef620ab088eafb1e101a3a36ecec8d77505631c/docs/features/meta/weak-point-management/plan/plan.md)
+- Spec: [`docs/features/meta/weak-point-management/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/meta/weak-point-management/spec/spec.md)
+- Plan: [`docs/features/meta/weak-point-management/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/bb976ec3312f92f94c9ac6d91093685d7555e1e7/docs/features/meta/weak-point-management/plan/plan.md)
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `scripts/quality/dantotsu-schema.core.ts`,
   `scripts/quality/check-dantotsu-front-matter.ts`,
