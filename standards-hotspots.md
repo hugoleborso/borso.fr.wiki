@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `d4f37f94`, from the last 400 commit(s) over 1877 tracked source file(s).
+Read at `9b8d380e`, from the last 400 commit(s) over 1877 tracked source file(s).
 
 ## The files
 
@@ -34,12 +34,12 @@ Read at `d4f37f94`, from the last 400 commit(s) over 1877 tracked source file(s)
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 5 | service | follows no recorded pattern | 5 |
 | `apps/pragma/domain/input-limits.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
@@ -62,7 +62,7 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 34 | 64 |
-| core | 33 | 48 |
+| core | 33 | 49 |
 | service | 6 | 27 |
 | route | 8 | 24 |
 | entrypoint | 4 | 23 |

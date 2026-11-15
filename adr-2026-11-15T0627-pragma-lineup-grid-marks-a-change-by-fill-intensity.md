@@ -1,6 +1,6 @@
 # ADR-2026-11-15T0627: pragma's lineup grid marks a change by the member colour at full strength over a pale lane
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-11-15
 - **Ratified:** by the operator in chat on 2026-11-15, on variant I of a mockup canvas, with icons rather than instrument names
 - **Deciders:** Hugo Borsoni
@@ -9,7 +9,7 @@
 
 ## Context
 
-The Lineup grid marked every member whose instrument set differed from the song before. Adding or dropping the chœurs counted, so Marcia baila after La goffa Lolita showed five marks on the Alliance 3 setlist when nobody moved (measured on 2026-11-14). The mark was an ink corner tick and a highlighter bar on a fully filled cell, and the operator found it neither visible nor easy to read. ADR-2026-10-27T1115 fixes three constraints on the grid: colour means the member and nothing else, the column carries a tint of the member colour, and a change is marked by the highlighter or an ink ring, never by another fill. Members all have a mic in front of them, so a voice change is not a move (operator, 2026-11-15). Spec: [`lineup-grid-transitions`](https://github.com/hugoleborso/borso.fr/blob/d4f37f942f435d56de8c209df436d5d49c257a2b/docs/features/pragma/lineup-grid-transitions/spec/spec.md).
+The Lineup grid marked every member whose instrument set differed from the song before. Adding or dropping the chœurs counted, so Marcia baila after La goffa Lolita showed five marks on the Alliance 3 setlist when nobody moved (measured on 2026-11-14). The mark was an ink corner tick and a highlighter bar on a fully filled cell, and the operator found it neither visible nor easy to read. ADR-2026-10-27T1115 fixes three constraints on the grid: colour means the member and nothing else, the column carries a tint of the member colour, and a change is marked by the highlighter or an ink ring, never by another fill. Members all have a mic in front of them, so a voice change is not a move (operator, 2026-11-15). Spec: [`lineup-grid-transitions`](https://github.com/hugoleborso/borso.fr/blob/9b8d380edad0b34fe301a33a097dfde3c354256d/docs/features/pragma/lineup-grid-transitions/spec/spec.md).
 
 ## Criteria
 
@@ -87,7 +87,7 @@ The Lineup grid marked every member whose instrument set differed from the song 
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/lineup-grid-transitions/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/d4f37f942f435d56de8c209df436d5d49c257a2b/docs/features/pragma/lineup-grid-transitions/spec/spec.md)
+- Spec: [`docs/features/pragma/lineup-grid-transitions/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/9b8d380edad0b34fe301a33a097dfde3c354256d/docs/features/pragma/lineup-grid-transitions/spec/spec.md)
 - Plan: none (Tier 1 change, the spec carries the data shape)
 - Mockups: https://claude.ai/artifact/6em3tCi9pZHXdDF2BApVUF, boards A to I
 - Commit: stamped by `/after-task-kaizen` on merge

@@ -295,6 +295,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The touch probe that left with the page](dantotsus-the-touch-probe-that-left-with-the-page)
 - [The trace that carried the secret in its path](dantotsus-the-trace-that-carried-the-secret-in-its-path)
 - [The warning about `test:e2e --` could not match `test:e2e`](dantotsus-the-trigger-that-could-not-match-test-e2e)
+- [The union merge only this checkout could see](dantotsus-the-union-merge-only-this-checkout-could-see)
 - [The validator opened a checkout holding only the plan](dantotsus-the-validator-opened-a-checkout-holding-only-the-plan)
 - [The variable the workflow set to nothing](dantotsus-the-variable-the-workflow-set-to-nothing)
 - [The workspace name that was never checked](dantotsus-the-workspace-name-that-was-never-checked)
