@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-15T0636: Talos decides multi-choice proposals on the PWA card, not in the notification](adr-2026-11-15T0636-talos-decides-multi-choice-proposals-on-the-pwa-card)
 - [ADR-2026-11-15T0628: The glossary stays in VOCABULARY.md and each term's rules move to an INVARIANTS.md in its folder](adr-2026-11-15T0628-glossary-and-invariants-are-two-files)
 - [ADR-2026-11-15T0627: pragma's lineup grid marks a change by the member colour at full strength over a pale lane](adr-2026-11-15T0627-pragma-lineup-grid-marks-a-change-by-fill-intensity)
 - [ADR-2026-11-15T0620: every site sends its User-Agent to Sentry, and installed apps tag their display mode](adr-2026-11-15T0620-sites-send-the-user-agent-to-sentry)

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `e42eda8f`, from the last 400 commit(s) over 1877 tracked source file(s).
+Read at `d4f37f94`, from the last 400 commit(s) over 1877 tracked source file(s).
 
 ## The files
 
@@ -43,13 +43,13 @@ Read at `e42eda8f`, from the last 400 commit(s) over 1877 tracked source file(s)
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 4 | schema | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/banana-rush/api/src/games/games.types.ts` | 3 | types | follows no recorded pattern | 3 |
 | `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
-| `apps/last-loop-lepin/site/src/observability/sentry.ts` | 3 | unknown | the path does not say what the file is | 3 |
 
 141 more file(s) score above zero and are not shown.
 
@@ -68,6 +68,6 @@ one.
 | entrypoint | 4 | 23 |
 | types | 12 | 19 |
 | unknown | 16 | 19 |
-| schema | 7 | 14 |
+| schema | 7 | 15 |
 | atom | 11 | 13 |
 | config | 17 | 13 |

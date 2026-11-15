@@ -10,9 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/e42eda8fdcfe0b10cca1a0da7d4b39c2d3813a9e/.claude/skills/adr/standard.md).
+Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/d4f37f942f435d56de8c209df436d5d49c257a2b/.claude/skills/adr/standard.md).
 Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/e42eda8fdcfe0b10cca1a0da7d4b39c2d3813a9e/.claude/skills/adr/SKILL.md)):
+[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/d4f37f942f435d56de8c209df436d5d49c257a2b/.claude/skills/adr/SKILL.md)):
 the interactive decision-support walk when a human invokes it, or a
 piloted mode that takes a pre-built payload when
 `/tech-lead-orchestrator` calls it.
@@ -127,6 +127,7 @@ Each record carries its own title and status in its first lines:
 | [2026-11-13T1619](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id) | The personal deck is a log of immutable line events, merged by id like the reviews | accepted | 2026-11-13 |
 | [2026-11-15T0627](adr-2026-11-15T0627-pragma-lineup-grid-marks-a-change-by-fill-intensity) | pragma's lineup grid marks a change by the member colour at full strength over a pale lane | proposed | 2026-11-15 |
 | [2026-11-15T0628](adr-2026-11-15T0628-glossary-and-invariants-are-two-files) | The glossary stays in VOCABULARY.md and each term's rules move to an INVARIANTS.md in its folder | proposed | 2026-11-15 |
+| [2026-11-15T0636](adr-2026-11-15T0636-talos-decides-multi-choice-proposals-on-the-pwa-card) | Talos decides multi-choice proposals on the PWA card, not in the notification | proposed | 2026-11-15 |
 
 ### Data layer
 
@@ -172,6 +173,7 @@ Each record carries its own title and status in its first lines:
 - 2026-11-13T0001. `ts-fsrs` 6.0.0 schedules the borsouvertures cards with fuzz off and every option pinned, about 17 kB gzipped with its one dependency; a golden replay test holds its output across upgrades.
 - 2026-11-13T0002. the borsouvertures operator signs in with pragma's credential and cookie slice, copied; no route enrols anyone, a script the operator runs writes the one row on prod, and the fixture seed writes it on a preview, which clones nothing from prod, so a stranger cannot take the account and an agent signs in with no secret.
 - 2026-11-13T0003. the lite single-threaded Stockfish 19.0.1 is committed as two unmodified GPL-3.0 files, 1,874,201 bytes, and started as a Web Worker on demand; it needs no cross-origin isolation, and vendoring avoids a 161 MB npm tarball on every install.
+- 2026-11-15T0636 (proposed). Talos keeps its PWA and web push, and a proposal may list 2 to 4 choices that the card shows as buttons; a decision stays two taps, because Safari iOS ignores web push `actions`, a paid Apple licence costs 99 USD a year, and a free-signed app cannot receive pushes and has an undocumented background schedule.
 
 ### CDK / infra
 
@@ -224,5 +226,5 @@ referenced in the diff. The ADR's *Decision* paragraph sits at level 1
 (always visible); its *Alternatives considered* + *Evaluation rubric*
 sit at level 2 (`<details>`); its *Implementation pointers* sit at
 level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/e42eda8fdcfe0b10cca1a0da7d4b39c2d3813a9e/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/d4f37f942f435d56de8c209df436d5d49c257a2b/.claude/skills/open-pr/SKILL.md) carries the
 exact mapping.
