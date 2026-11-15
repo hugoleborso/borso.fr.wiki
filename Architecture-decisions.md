@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-15T0628: The glossary stays in VOCABULARY.md and each term's rules move to an INVARIANTS.md in its folder](adr-2026-11-15T0628-glossary-and-invariants-are-two-files)
 - [ADR-2026-11-15T0620: every site sends its User-Agent to Sentry, and installed apps tag their display mode](adr-2026-11-15T0620-sites-send-the-user-agent-to-sentry)
 - [ADR-2026-11-13T1619: The personal deck is a log of immutable line events, merged by id like the reviews](adr-2026-11-13T1619-borsouvertures-personal-deck-is-a-log-of-line-events-merged-by-id)
 - [ADR-2026-11-13T0004: Decks and ideas are content files, and Lichess-derived data is a pinned snapshot](adr-2026-11-13T0004-decks-and-ideas-are-content-files-and-lichess-data-is-pinned)

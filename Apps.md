@@ -8,6 +8,7 @@ The README, vocabulary and contracts of each app under `apps/`.
 
 ## borso-fr
 
+- [Invariants of borso-fr, in `./`](apps-borso-fr-INVARIANTS)
 - [`apps/borso-fr`](apps-borso-fr-README)
 - [Vocabulary — borso-fr](apps-borso-fr-VOCABULARY)
 

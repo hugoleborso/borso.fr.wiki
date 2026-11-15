@@ -10,6 +10,7 @@
 - [Adding a full-stack app](adding-a-fullstack-app)
 - [AWS setup](aws-setup)
 - [Operator backlog](operator-backlog)
+- [Vocabulary](VOCABULARY)
 - [Architecture maps](architecture-README)
 - [Agent instructions](CLAUDE)
 
