@@ -106,6 +106,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A DB-using app's first deploy must be to prod (chicken-and-egg)](dantotsus-dsql-first-deploy-must-be-prod)
 - [Granted `dsql:DbConnect`, but the app authenticated as admin](dantotsus-dsql-grant-mismatched-runtime-auth)
 - [The ESLint cache saved and restored correctly, and did nothing](dantotsus-eslint-cache-useless-on-a-fresh-checkout)
+- [Every sweep appended to the same three lists](dantotsus-every-sweep-appended-to-the-same-three-lists)
 - [Feature-flow skills do not auto-trigger; the human becomes the loop](dantotsus-feature-flow-skills-do-not-auto-trigger)
 - [Five apps did not fit in one lint heap](dantotsus-five-apps-did-not-fit-in-one-lint-heap)
 - [Five monkeys at a three seat table](dantotsus-five-monkeys-at-a-three-seat-table)

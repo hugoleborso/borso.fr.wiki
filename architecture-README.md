@@ -1,13 +1,11 @@
 # Architecture diagrams
 
 `index.html` lists one generated map per application, each at five levels, from
-the same generator and the same rules: `pragma-architecture.html`,
-`last-loop-lepin-architecture.html`, `banana-rush-architecture.html`,
-`borsouvertures-architecture.html`, `borso-fr-architecture.html` and
-`talos-architecture.html`.
+the same generator and the same rules. Each map is named
+`<app>-architecture.html`, and an application gets one when it has a manifest in
+`scripts/architecture/manifests/`.
 
-**None of them is in this repository**, which is why they are named above and
-not linked. Build them with:
+**None of them is in this repository**, which is why they are not linked. Build them with:
 
 ```bash
 pnpm exec tsx scripts/architecture/architecture-graph.ts            # every app
@@ -38,7 +36,7 @@ in place once it is met.
 **A node's position is read off its path, never decided by a person.** Every
 source file in pragma ends in a suffix naming its layer, and the layer table
 lives in
-[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.claude/skills/blueprint/blueprint-utils.ts),
+[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/.claude/skills/blueprint/blueprint-utils.ts),
 shared with the blueprint scripts so the two cannot disagree. Today every one
 of pragma's 243 source files resolves to a known layer, with none left over.
 
@@ -228,10 +226,13 @@ half alone.
 **`@Feature <id>`** groups front-end files that belong to one feature. Atomic
 design is a granularity axis and carries no feature axis, so the catalogue was
 spread across `routes/catalog/`, `lib/queries/songs.queries.ts` and several
-organisms with no structural tie between them. 111 files now carry the tag, and
-each id is the name of the API context that owns the data — `songs`,
-`setlists`, `sessions`, `members`, `instruments`, `mastery`, `bars`,
-`transitions`, `uploads`, `auth`, plus `shell` for the frame around them.
+organisms with no structural tie between them. Each id is the name of the API
+context that owns the data, or `shell` for the frame around them. List the ids
+in use with:
+
+```bash
+grep -rhoE '@Feature [a-z-]+' apps/*/site/src | sort | uniq -c
+```
 
 Two things follow. Level 3 shows `site::songs` beside `api::songs` rather than
 `catalog` beside `songs`, so a reader can see the two halves of one feature.
@@ -243,7 +244,7 @@ An untagged file is cross-cutting by default, which is why `atoms/`, the
 generic molecules, `lib/`, `i18n/` and `sw/` still read as themselves.
 
 The manifest is
-[`scripts/architecture/pragma.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/scripts/architecture/manifests/pragma.manifest.ts):
+[`scripts/architecture/pragma.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/scripts/architecture/manifests/pragma.manifest.ts):
 actors, containers and external systems, which no single source file owns.
 
 ## Blueprints in the diagram
@@ -257,7 +258,7 @@ of its own now that the standards have theirs.
 
 ## On a pull request
 
-[`.github/workflows/architecture.yml`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.github/workflows/architecture.yml),
+[`.github/workflows/architecture.yml`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/.github/workflows/architecture.yml),
 dispatched with the pull request's number, builds the model twice, for the merge base and for the head, and reports what
 moved: routes added or removed, routes reaching a table or an external system
 they did not reach before, routes that lost their last caller, files that
@@ -319,7 +320,7 @@ compared against, and a delta on each total. Opening a changed file shows its
 diff first and the whole file behind one click, because reading ninety lines of
 final source to find the six that moved is the work the page exists to remove.
 
-[`pages.yml`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/.github/workflows/pages.yml) publishes the maps to GitHub
+[`pages.yml`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/.github/workflows/pages.yml) publishes the maps to GitHub
 Pages when the `architecture` workflow is dispatched without a pull request, or
 when `pages.yml` itself is dispatched with `maps` set, so a link opens the map
 instead of downloading an artifact. A push to `main` publishes the reports only,

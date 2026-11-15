@@ -2,8 +2,8 @@
 
 > Backyard ultra "qui a une fin" — race-day live dashboard at `last-loop-lepin.borso.fr`.
 
-Spec : [`docs/features/last-loop-lepin/race-day-live/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/docs/features/last-loop-lepin/race-day-live/spec/spec.md).
-Plan : [`docs/features/last-loop-lepin/race-day-live/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/fd4332550a6ec5f0c895ba0b46feaea187746940/docs/features/last-loop-lepin/race-day-live/plan/plan.md).
+Spec : [`docs/features/last-loop-lepin/race-day-live/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/docs/features/last-loop-lepin/race-day-live/spec/spec.md).
+Plan : [`docs/features/last-loop-lepin/race-day-live/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/8230bcebecb76c5453d9d1709d77e50d977bdcff/docs/features/last-loop-lepin/race-day-live/plan/plan.md).
 
 ## Local
 
@@ -17,9 +17,6 @@ pnpm --filter @borso-app/last-loop-lepin run test:e2e --changed <base>
 
 CI runs `test:core` with coverage and the whole `test:e2e` suite. Locally, run only what the change affects.
 
-## Layers
+## Layout
 
-- `site/` — Vite + React frontend.
-- `api/` — Hono on Lambda, Drizzle ORM over Aurora DSQL.
-- `cdk/` — CDK app composing `PreviewableApp` + `DsqlClusterStack`.
-- `test/` — shared setup (the Postgres `DATABASE_URL` names) + race-scenario suites.
+Run `ls apps/last-loop-lepin` to see what the app holds. The root `CLAUDE.md` describes the layout every full-stack app shares.
