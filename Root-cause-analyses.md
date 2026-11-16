@@ -290,6 +290,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The sweep that decided how the operator works](dantotsus-the-sweep-that-decided-how-the-operator-works)
 - [The sweep that overwrote the log it exists to read](dantotsus-the-sweep-that-overwrote-the-log-it-exists-to-read)
 - [The tab that stayed signed in](dantotsus-the-tab-that-stayed-signed-in)
+- [The tap that closed the door after it left](dantotsus-the-tap-that-closed-the-door-after-it-left)
 - [The tap that left the phone at desktop width](dantotsus-the-tap-that-left-the-phone-at-desktop-width)
 - [The tap that was a mouse press](dantotsus-the-tap-that-was-a-mouse-press)
 - [The test only CI type-checked](dantotsus-the-test-only-ci-typechecked)
