@@ -51,13 +51,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/a0c07e4963326326fd965b64f8ec1f538fe9bdbe/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/e90cfbb2444232803085ea7b5aa741e0a06d866e/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/a0c07e4963326326fd965b64f8ec1f538fe9bdbe/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/e90cfbb2444232803085ea7b5aa741e0a06d866e/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -113,3 +113,8 @@ once, before signing in. Five failed sign-ins trip a fifteen-minute rate limit;
 **`screenshot --full` captures the window, not a scrolled container.** Where a
 page scrolls an inner element, scroll it into view or screenshot the element,
 and check the image shows what the row claims.
+
+**`screenshot --full` repeats sticky bars.** On a page with a sticky header or
+a fixed bottom bar, such as every Pragma screen, the full-page image draws them
+again in the middle of the content, so the evidence looks broken. Scroll and
+take viewport screenshots instead. A validator on PR #367 hit it.

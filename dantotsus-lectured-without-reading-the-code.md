@@ -47,7 +47,7 @@ Same misconception bit again two turns later, on a different
 artefact: the existing
 `docs/knowledge/github-mcp-pr-body-sanitizer.md` entry asserted
 that the GitHub MCP sanitizer strips `<details>` and wraps
-`![alt](https://github.com/hugoleborso/borso.fr/blob/a0c07e4963326326fd965b64f8ec1f538fe9bdbe/docs/dantotsus/url)` images in backticks. PR #26's stored body — opened
+`![alt](https://github.com/hugoleborso/borso.fr/blob/e90cfbb2444232803085ea7b5aa741e0a06d866e/docs/dantotsus/url)` images in backticks. PR #26's stored body — opened
 from the same harness — contains literal `<details>...</details>`
 blocks and renders `![Catalog](https://…)` images correctly.
 Reviewer comment:

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `a0c07e49`, from the last 400 commit(s) over 1888 tracked source file(s).
+Read at `e90cfbb2`, from the last 400 commit(s) over 1889 tracked source file(s).
 
 ## The files
 
@@ -32,12 +32,12 @@ Read at `a0c07e49`, from the last 400 commit(s) over 1888 tracked source file(s)
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 9 | setup | follows no recorded pattern | 9 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 6 | core | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/domain/input-limits.core.ts` | 6 | core | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 5 | service | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 5 | atom | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
@@ -51,7 +51,7 @@ Read at `a0c07e49`, from the last 400 commit(s) over 1888 tracked source file(s)
 | `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 
-141 more file(s) score above zero and are not shown.
+142 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,7 +62,7 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 34 | 69 |
-| core | 33 | 50 |
+| core | 34 | 52 |
 | service | 6 | 28 |
 | route | 8 | 24 |
 | entrypoint | 4 | 23 |
