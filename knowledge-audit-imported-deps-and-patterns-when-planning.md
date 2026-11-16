@@ -71,9 +71,9 @@ question about a trade-off.
 
 ## Where this is enforced
 
-- [`.claude/skills/technical-conception/standard.md`](https://github.com/hugoleborso/borso.fr/blob/550ed840b822494d7559bc5cb28c9d9d23a411d0/.claude/skills/technical-conception/standard.md#common-mistakes)
+- [`.claude/skills/technical-conception/standard.md`](https://github.com/hugoleborso/borso.fr/blob/7094b96248ef2b7d96a6647b3b96cfb46c9c9c37/.claude/skills/technical-conception/standard.md#common-mistakes)
   — common-mistake row pointing back here.
-- [`.claude/skills/technical-conception/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/550ed840b822494d7559bc5cb28c9d9d23a411d0/.claude/skills/technical-conception/SKILL.md#failure-modes-to-avoid)
+- [`.claude/skills/technical-conception/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/7094b96248ef2b7d96a6647b3b96cfb46c9c9c37/.claude/skills/technical-conception/SKILL.md#failure-modes-to-avoid)
   — failure-mode row referencing this file.
 
 ## Related
