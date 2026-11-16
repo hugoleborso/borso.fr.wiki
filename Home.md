@@ -59,7 +59,7 @@ flowchart LR
 ```
 
 - **Serverless only.** Lambda, DSQL, S3 and CloudFront all scale to zero. No VPC, no NAT, no containers. The idle bill targets €0.50 to €2 a month ([cost targets](architecture#cost-targets)).
-- **Shared constructs.** [`infra/cdk`](https://github.com/hugoleborso/borso.fr/blob/1a3683fa40565bf7309135495ca1ff1fa53f7806/infra/cdk) (`@borso/infra`) holds the CDK constructs every app composes, held at 100% test coverage.
+- **Shared constructs.** [`infra/cdk`](https://github.com/hugoleborso/borso.fr/blob/712bd14b1fc9d8ca8b6a804af9c2f050a6f11fc5/infra/cdk) (`@borso/infra`) holds the CDK constructs every app composes, held at 100% test coverage.
 - **A preview per pull request.** Each PR deploys the apps it touches to `<app>-pr-<n>.preview.borso.fr`, with its own database schema cloned from prod. Closing the PR tears it down.
 - **Keyless deploys.** GitHub Actions assumes one AWS role per trigger through OIDC. No long-lived AWS key exists.
 
@@ -67,7 +67,7 @@ Read more in [Architecture](architecture) and [Deploy flows](flows).
 
 ## How it is built
 
-The operator says what to build. Agents do the rest, through a pipeline written as plain files in [`.claude/`](https://github.com/hugoleborso/borso.fr/blob/1a3683fa40565bf7309135495ca1ff1fa53f7806/.claude).
+The operator says what to build. Agents do the rest, through a pipeline written as plain files in [`.claude/`](https://github.com/hugoleborso/borso.fr/blob/712bd14b1fc9d8ca8b6a804af9c2f050a6f11fc5/.claude).
 
 ```mermaid
 flowchart LR
@@ -86,7 +86,7 @@ The full story is in [How it is built](how-it-is-built).
 
 ## Quick start
 
-You need Node 24 (see [`.nvmrc`](https://github.com/hugoleborso/borso.fr/blob/1a3683fa40565bf7309135495ca1ff1fa53f7806/.nvmrc)) and pnpm 10. With [corepack](https://nodejs.org/api/corepack.html) on, the `packageManager` field picks pnpm for you.
+You need Node 24 (see [`.nvmrc`](https://github.com/hugoleborso/borso.fr/blob/712bd14b1fc9d8ca8b6a804af9c2f050a6f11fc5/.nvmrc)) and pnpm 10. With [corepack](https://nodejs.org/api/corepack.html) on, the `packageManager` field picks pnpm for you.
 
 ```bash
 corepack enable
@@ -136,6 +136,6 @@ New app? Follow [Adding an app](adding-an-app) or [Adding a full-stack app](addi
 
 ## Documentation
 
-The [wiki](https://github.com/hugoleborso/borso.fr/wiki) is the easiest way to read the docs. It is generated from this repository on every merge to `main` by [`scripts/wiki/build-wiki.ts`](https://github.com/hugoleborso/borso.fr/blob/1a3683fa40565bf7309135495ca1ff1fa53f7806/scripts/wiki/build-wiki.ts), so edit the markdown here, never in the wiki. Its [Reports](https://github.com/hugoleborso/borso.fr/wiki/Reports) page holds the reports built from the code at that merge (hotspots, temporal coupling, convention drift, rule provenance, the blueprint index) and links the interactive [architecture maps](https://hugoleborso.github.io/borso.fr/), which the `architecture` workflow rebuilds on demand.
+The [wiki](https://github.com/hugoleborso/borso.fr/wiki) is the easiest way to read the docs. It is generated from this repository on every merge to `main` by [`scripts/wiki/build-wiki.ts`](https://github.com/hugoleborso/borso.fr/blob/712bd14b1fc9d8ca8b6a804af9c2f050a6f11fc5/scripts/wiki/build-wiki.ts), so edit the markdown here, never in the wiki. Its [Reports](https://github.com/hugoleborso/borso.fr/wiki/Reports) page holds the reports built from the code at that merge (hotspots, temporal coupling, convention drift, rule provenance, the blueprint index) and links the interactive [architecture maps](https://hugoleborso.github.io/borso.fr/), which the `architecture` workflow rebuilds on demand.
 
 Every document lives under `docs/`, and [docs/README.md](README) says how to find the one you need.
