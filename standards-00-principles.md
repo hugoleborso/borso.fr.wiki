@@ -68,12 +68,12 @@ the type, write the test that states the behaviour. Only when neither works
 does the explanation belong in a document under `docs/`, because it is about
 something outside this file: a vendor bug, an edge runtime that is not Node, a
 CloudFormation intrinsic that looks like a mistake. That is a
-[knowledge entry](https://github.com/hugoleborso/borso.fr/blob/4e93cec02d28c09c627378845f41773637558e34/docs/knowledge) or an [architecture decision
+[knowledge entry](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/docs/knowledge) or an [architecture decision
 record](../adr/README.md), and the code carries no trace of it.
 
 A comment recording how a piece of code changed over time is never the right
 artefact. What the code used to do belongs in `git log`, in the pull request,
-and in [the dantotsus](https://github.com/hugoleborso/borso.fr/blob/4e93cec02d28c09c627378845f41773637558e34/docs/dantotsus) when it cost us something.
+and in [the dantotsus](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/docs/dantotsus) when it cost us something.
 
 What stays is not a comment but an annotation a generator parses: `@Blueprint`
 and its `@BlueprintName` / `@BlueprintUsage` / `@BlueprintDescription` fields,
@@ -102,12 +102,12 @@ Write what the code has to look like today. A reader does not need to know that
 a check was missing, that a path was wrong, or which review turned the rule up,
 and every sentence of that kind is one more sentence between them and the rule.
 The history belongs in `git log`, in the pull request, and in
-[the dantotsus](https://github.com/hugoleborso/borso.fr/blob/4e93cec02d28c09c627378845f41773637558e34/docs/dantotsus) when it cost us something.
+[the dantotsus](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/docs/dantotsus) when it cost us something.
 
 ## How these documents are written
 
 The prose follows the rules in
-[`.claude/skills/plain-writing/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/4e93cec02d28c09c627378845f41773637558e34/.claude/skills/plain-writing/SKILL.md),
+[`.claude/skills/plain-writing/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/.claude/skills/plain-writing/SKILL.md),
 which is installed in this repository so that every agent session applies it by
 default.
 
