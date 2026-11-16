@@ -265,6 +265,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The report committed before its author finished](dantotsus-the-report-committed-before-its-author-finished)
 - [The reservation nobody else could read](dantotsus-the-reservation-nobody-else-could-read)
 - [The reset guard read the wrong checkout](dantotsus-the-reset-guard-read-the-wrong-checkout)
+- [The review fix that deleted the copy the cache read](dantotsus-the-review-fix-that-deleted-the-copy-the-cache-read)
 - [The review gate that only watched the door](dantotsus-the-review-gate-that-only-watched-the-door)
 - [The reviewer read a hundred lines of each hunk](dantotsus-the-reviewer-read-a-hundred-lines-of-each-hunk)
 - [The rewrite that hid git from the guard](dantotsus-the-rewrite-that-hid-git-from-the-guard)

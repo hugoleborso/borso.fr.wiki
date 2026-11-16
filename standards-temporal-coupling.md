@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `d37a4bcb`, from the last 400 commit(s).
+Read at `53547e39`, from the last 400 commit(s).
 
 4 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -27,7 +27,14 @@ does not model. Nothing can be said about a connection that never existed.
 
 ## Coupled, and nothing connects them
 
-Every pair that changes together has an import path between them.
+Each row is a pair worth one question: should one of them import the other,
+should a third thing own what they share, or should they stop moving
+together.
+
+| File | Changes with | Degree | Shared | Their commits |
+| --- | --- | --- | --- | --- |
+| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 31% | 4 | 5 / 12 |
+| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 29% | 4 | 12 / 6 |
 
 ## Coupled, and connected
 
