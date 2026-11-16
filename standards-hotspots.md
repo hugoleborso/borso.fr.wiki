@@ -19,30 +19,30 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `9f6f153f`, from the last 400 commit(s) over 1877 tracked source file(s).
+Read at `d37a4bcb`, from the last 400 commit(s) over 1886 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 17 | service | follows no recorded pattern | 17 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 18 | service | follows no recorded pattern | 18 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
 | `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 12 | route | follows no recorded pattern | 12 |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 9 | setup | follows no recorded pattern | 9 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
+| `apps/pragma/domain/input-limits.core.ts` | 6 | core | follows no recorded pattern | 6 |
+| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 5 | service | follows no recorded pattern | 5 |
-| `apps/pragma/domain/input-limits.core.ts` | 5 | core | follows no recorded pattern | 5 |
-| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
-| `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 5 | atom | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 34 | 64 |
-| core | 33 | 49 |
-| service | 6 | 27 |
+| setup | 34 | 69 |
+| core | 33 | 50 |
+| service | 6 | 28 |
 | route | 8 | 24 |
 | entrypoint | 4 | 23 |
 | types | 12 | 19 |
 | unknown | 16 | 19 |
 | schema | 7 | 16 |
-| atom | 11 | 13 |
+| atom | 11 | 14 |
 | config | 17 | 13 |
