@@ -94,7 +94,7 @@ under the other file's name.
 **Type:** DevX check (level 2 — devx check)
 
 > **Superseded mechanism.** The script this entry shipped was merged into
-> [`scripts/check-numbered-sequences.sh`](https://github.com/hugoleborso/borso.fr/blob/b41b9a2d45b8dd194090da75595f66fb7d048c25/scripts/check-numbered-sequences.sh),
+> [`scripts/check-numbered-sequences.sh`](https://github.com/hugoleborso/borso.fr/blob/d6a19418bd2e0af411943d91a83cf759a027ba0c/scripts/check-numbered-sequences.sh),
 > which covers every folder where the leading number is the order rather than
 > migrations alone. Two gates existed for this one subject for a day; see
 > [`the-loop-shipped-the-same-gate-twice.md`](dantotsus-the-loop-shipped-the-same-gate-twice).

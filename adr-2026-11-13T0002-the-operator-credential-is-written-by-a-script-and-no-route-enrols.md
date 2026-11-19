@@ -114,7 +114,7 @@ It would be worth reversing if a second account is asked for, because a second p
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/b41b9a2d45b8dd194090da75595f66fb7d048c25/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision row "Is pragma's shared-password ADR the sign-in precedent?" and "Rows to add to `docs/operator-backlog.md`"
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/d6a19418bd2e0af411943d91a83cf759a027ba0c/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision row "Is pragma's shared-password ADR the sign-in precedent?" and "Rows to add to `docs/operator-backlog.md`"
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/api/src/auth/` (new, copied from `apps/pragma/api/src/auth/`), `apps/borsouvertures/api/src/__test/` (new), `scripts/seed-operator-credential.sh` (new), `apps/borsouvertures/cdk/lib/stack.ts`
