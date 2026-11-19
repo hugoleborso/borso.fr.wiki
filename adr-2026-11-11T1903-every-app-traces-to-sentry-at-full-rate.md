@@ -139,7 +139,7 @@ The total is 56% of 5M, so a sample rate of 1.0 keeps every trace even at this b
 
 ## Implementation pointers
 
-- Spec: [`docs/features/meta/sentry-tracing-all-apps/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/79a60041a8283f2cee20ef521db17a90a419d722/docs/features/meta/sentry-tracing-all-apps/spec/spec.md), written from the operator's request.
+- Spec: [`docs/features/meta/sentry-tracing-all-apps/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/f2e16181b935d2aa8d5460c41f1b4c73ce5af06e/docs/features/meta/sentry-tracing-all-apps/spec/spec.md), written from the operator's request.
 - Plan: none.
 - Commit: {{SHA, stamped on merge}}
 - Files:
