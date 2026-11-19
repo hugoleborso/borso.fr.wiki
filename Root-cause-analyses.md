@@ -240,6 +240,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The merge that re-gated the whole branch](dantotsus-the-merge-that-re-gated-the-whole-branch)
 - [The merge that read a font size as a colour](dantotsus-the-merge-that-read-a-font-size-as-a-colour)
 - [The merge whose blast radius nobody printed](dantotsus-the-merge-whose-blast-radius-nobody-printed)
+- [The mockup that read the rule and wrote the word](dantotsus-the-mockup-that-read-the-rule-and-wrote-the-word)
 - [The mutants were judged by the wrong jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury)
 - [The nightly sweeper never had permission to run](dantotsus-the-nightly-sweeper-never-had-permission-to-run)
 - [The no-op that named its fix](dantotsus-the-no-op-that-named-its-fix)

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `d6a19418`, from the last 400 commit(s) over 1902 tracked source file(s).
+Read at `e9d5089e`, from the last 400 commit(s) over 1903 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `d6a19418`, from the last 400 commit(s) over 1902 tracked source file(s)
 | `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 
-142 more file(s) score above zero and are not shown.
+143 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,7 +61,7 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 34 | 69 |
+| setup | 35 | 70 |
 | core | 34 | 53 |
 | service | 6 | 28 |
 | route | 8 | 24 |
