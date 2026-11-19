@@ -19,20 +19,20 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `43c4b8eb`, from the last 400 commit(s) over 1905 tracked source file(s).
+Read at `0729a013`, from the last 400 commit(s) over 1906 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 18 | service | follows no recorded pattern | 18 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 19 | service | follows no recorded pattern | 19 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
 | `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 12 | route | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 9 | setup | follows no recorded pattern | 9 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 7 | core | follows no recorded pattern | 7 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 6 | core | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/domain/input-limits.core.ts` | 6 | core | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
@@ -62,8 +62,8 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 35 | 70 |
-| core | 34 | 53 |
-| service | 6 | 28 |
+| core | 34 | 54 |
+| service | 6 | 29 |
 | route | 8 | 24 |
 | entrypoint | 4 | 23 |
 | types | 12 | 19 |

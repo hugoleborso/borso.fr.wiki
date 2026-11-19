@@ -1,5 +1,5 @@
 ---
-summary: 'Call `agent-browser` directly: it needs no flag or config here. A click is a mouse press, so a real tap is `scripts/phone.sh touch <selector>`. A swipe is `scripts/phone.sh swipe <selector> <dx> <dy>`. Plus the traps of a signed-in pragma run, such as the saved query cache hiding an API write.'
+summary: 'Call `agent-browser` directly: it needs no flag or config here. A click is a mouse press, so a real tap is `scripts/phone.sh touch <target>`. A swipe is `scripts/phone.sh swipe <target> <dx> <dy>`. A target is a CSS selector or `text=<name>`. Plus the traps of a signed-in pragma run, such as the saved query cache hiding an API write.'
 triggers:
   commands:
     - '\.preview\.borso\.fr'
@@ -52,13 +52,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/43c4b8eba39ed427ac4b4bd9aec8178e0a34a2a4/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/0729a013220cadeb6c90566ff8e0f61a9959cc2f/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/43c4b8eba39ed427ac4b4bd9aec8178e0a34a2a4/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/0729a013220cadeb6c90566ff8e0f61a9959cc2f/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -81,7 +81,11 @@ with `agent-browser --session phone`, because a sign-in on the default session
 does not carry over; PR #234 met that as `no element matches` on a signed-out
 page. `touch` taps the first visible match of the selector, so pragma's hidden
 desktop sidebar no longer catches a tap meant for the tab bar. A selector that
-matches only hidden elements fails with `no visible element matches`.
+matches only hidden elements fails with `no visible element matches`. A button
+or a lyric line with no selector of its own is aimed at as `text=<name>`, the
+innermost visible element whose `aria-label` or text is exactly that name.
+Two validators of PR #380 tagged elements with data attributes at runtime
+before this existed.
 
 ## Back-button checks need a tab with no earlier history
 

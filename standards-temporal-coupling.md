@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `43c4b8eb`, from the last 400 commit(s).
+Read at `0729a013`, from the last 400 commit(s).
 
 4 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -34,8 +34,8 @@ together.
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
 | `apps/pragma/site/src/routes/catalog/SongScenePage.tsx` | `apps/pragma/site/src/routes/setlists/SetlistScenePage.tsx` | 36% | 4 | 6 / 9 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 31% | 4 | 5 / 12 |
-| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 29% | 4 | 12 / 6 |
+| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 29% | 4 | 5 / 13 |
+| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 25% | 4 | 13 / 7 |
 
 ## Coupled, and connected
 
@@ -46,5 +46,5 @@ graph already admits to it.
 | --- | --- | --- | --- | --- |
 | `apps/pragma/site/src/routes/setlists/SetlistVotePage.tsx` | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 32% | 6 | 14 / 11 |
 | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 25% | 4 | 9 / 11 |
-| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 22% | 5 | 11 / 17 |
 | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | `apps/pragma/site/src/routes/setlists/SetlistVotePage.tsx` | 21% | 4 | 9 / 14 |
+| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 20% | 5 | 12 / 18 |
