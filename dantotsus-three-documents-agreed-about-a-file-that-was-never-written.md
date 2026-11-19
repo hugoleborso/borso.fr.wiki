@@ -17,8 +17,8 @@ weak-point: prose-stands-in-for-a-check
 
 ## Symptom
 
-`CLAUDE.md`, the [`/feature-pipeline` contract](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/.claude/commands/feature-pipeline.md)
-and the [orchestrator standard](https://github.com/hugoleborso/borso.fr/blob/7f523dcbeb56308e3ef10c9041e77c7e446b5ad8/.claude/skills/tech-lead-orchestrator/standard.md)
+`CLAUDE.md`, the [`/feature-pipeline` contract](https://github.com/hugoleborso/borso.fr/blob/4735626ea4b52e0a91541d85441eca81a4071161/.claude/commands/feature-pipeline.md)
+and the [orchestrator standard](https://github.com/hugoleborso/borso.fr/blob/4735626ea4b52e0a91541d85441eca81a4071161/.claude/skills/tech-lead-orchestrator/standard.md)
 each stated, in the present tense, that the feature pipeline's Dynamic Workflow
 lives at `.claude/workflows/feature-pipeline.js`.
 
