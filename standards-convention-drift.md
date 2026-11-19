@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 1892 source file(s).
+Read from 1902 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -67,7 +67,7 @@ Read from 1892 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 83 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
+| kebab | 85 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -103,7 +103,7 @@ Read from 1892 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 42 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 45 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,8 +114,8 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 422 |
-| `.utils.ts` | 148 |
+| `.core.ts` | 424 |
+| `.utils.ts` | 150 |
 | `.adapter.ts` | 87 |
 | `.service.ts` | 85 |
 | `.controller.ts` | 73 |
@@ -123,7 +123,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.setup.ts` | 51 |
 | `.queries.ts` | 50 |
 | `.repository.ts` | 48 |
-| `.hook.ts` | 43 |
+| `.hook.ts` | 46 |
 | `.config.ts` | 26 |
 | `.environment.ts` | 25 |
 | `.middleware.ts` | 25 |
