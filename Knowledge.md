@@ -105,7 +105,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`pnpm run test:e2e -- <path>` runs everything](knowledge-pnpm-run-test-double-dash-drops-the-filter)
 - [Pragma's calendar fixtures attach only on a preview](knowledge-pragma-calendar-fixtures-attach-only-on-a-preview)
 - [Preview API access is cross-origin (custom domain per PR)](knowledge-preview-api-cross-origin)
-- [A preview keeps serving files your commit deleted](knowledge-preview-deploys-never-delete-what-you-removed)
+- [A deploy keeps serving files your commit deleted](knowledge-preview-deploys-never-delete-what-you-removed)
 - [Third-party image CDNs break PWAs — and often break online too](knowledge-pwa-third-party-cdn-breaks-offline)
 - [Two end-of-race signals on `last-loop-lepin` — what to consume when](knowledge-race-end-signal-duality)
 - [react-bits `<Galaxy />` listens for `mousemove`, not `pointermove` — touch breaks silently](knowledge-react-bits-galaxy-mouse-events-vs-touch)
