@@ -116,7 +116,7 @@ rejected `action` clauses.
 
 ### Library search (before reaching for a custom check)
 
-Per [`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/f2e16181b935d2aa8d5460c41f1b4c73ce5af06e/.claude/skills/after-task-kaizen/SKILL.md)'s
+Per [`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/ba073e39557074211678ffb6b0e1c2f37271944e/.claude/skills/after-task-kaizen/SKILL.md)'s
 library-search pass, the question asked first was: *does an
 existing tool already know that DSQL rejects these DDL forms?*
 
@@ -140,7 +140,7 @@ level (DevX check via pre-commit + CI) doesn't change.
 with the existing knowledge entry).
 
 **Reference:** this kaizen PR ·
-[`scripts/check-migration-sql-dsql-compat.sh`](https://github.com/hugoleborso/borso.fr/blob/f2e16181b935d2aa8d5460c41f1b4c73ce5af06e/scripts/check-migration-sql-dsql-compat.sh) ·
+[`scripts/check-migration-sql-dsql-compat.sh`](https://github.com/hugoleborso/borso.fr/blob/ba073e39557074211678ffb6b0e1c2f37271944e/scripts/check-migration-sql-dsql-compat.sh) ·
 wired into `.husky/pre-commit` and `.github/workflows/ci.yml`.
 
 **The actual fix:**
