@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 1906 source file(s).
+Read from 1912 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -49,7 +49,7 @@ Read from 1906 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 80 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| kebab | 81 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -114,7 +114,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 424 |
+| `.core.ts` | 426 |
 | `.utils.ts` | 151 |
 | `.adapter.ts` | 87 |
 | `.service.ts` | 86 |
@@ -129,7 +129,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.middleware.ts` | 25 |
 | `.types.ts` | 25 |
 | `.store.ts` | 17 |
-| `.variants.ts` | 15 |
+| `.variants.ts` | 16 |
 | `.client.ts` | 8 |
 | `.dev.ts` | 5 |
 | `.websocket.ts` | 2 — rare |
