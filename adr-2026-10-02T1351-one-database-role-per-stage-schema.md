@@ -9,7 +9,7 @@
 
 Every application on Aurora DSQL owns one cluster, and every stage of that application (prod, integ, each pull request's preview) is a schema inside it. Today every API Lambda connects as `admin`: `apps/pragma/api/src/database/client.ts`, `apps/last-loop-lepin/api/src/database/client.ts` and `apps/banana-rush/api/src/database/client.ts` all sign with `getDbConnectAdminAuthToken`, and `DsqlSchema.grantConnect` in `infra/cdk/src/constructs/dsql-schema.ts` grants `dsql:DbConnectAdmin` on the whole cluster. The `search_path` is the only thing that keeps a stage in its own schema, and it is a convenience, not a boundary.
 
-A preview Lambda runs the code of a pull request nobody has reviewed yet, so any preview can read and write production. pragma already holds members' phone numbers and e-mail addresses, and the free-slot feature adds each member's secret calendar address ([spec](https://github.com/hugoleborso/borso.fr/blob/4955c343bc0250f6f445fae833a892921647985a/docs/features/pragma/practice-free-slots/spec/spec.md)), which gives read access to their whole calendar.
+A preview Lambda runs the code of a pull request nobody has reviewed yet, so any preview can read and write production. pragma already holds members' phone numbers and e-mail addresses, and the free-slot feature adds each member's secret calendar address ([spec](https://github.com/hugoleborso/borso.fr/blob/6914a3fb03056ea69608854ebb2a407b2fbdd9f8/docs/features/pragma/practice-free-slots/spec/spec.md)), which gives read access to their whole calendar.
 
 The Aurora DSQL documentation describes custom roles: `CREATE ROLE … WITH LOGIN`, `AWS IAM GRANT <role> TO '<iam-arn>'`, schema and table `GRANT`s, and `dsql:DbConnect` for an IAM identity mapped to a non-admin role. It does not say whether column-level `GRANT` works. The operator asked for this change in the same pull request as the feature.
 
@@ -77,7 +77,7 @@ The Aurora DSQL documentation describes custom roles: `CREATE ROLE … WITH LOGI
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/4955c343bc0250f6f445fae833a892921647985a/docs/features/pragma/practice-free-slots/spec/spec.md), *Questions, Options and Decisions*, the row "Who can read it?"
+- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/6914a3fb03056ea69608854ebb2a407b2fbdd9f8/docs/features/pragma/practice-free-slots/spec/spec.md), *Questions, Options and Decisions*, the row "Who can read it?"
 - Plan: `docs/features/pragma/practice-free-slots/plan/plan.md`
 - Commit: stamped by `/after-task-dantotsus` on merge
 - Files: `infra/cdk/src/constructs/dsql-schema.ts`, `infra/cdk/src/internal/migration-runner/index.ts`, `infra/cdk/src/constructs/lambda-api.ts`, `apps/*/api/src/database/client.ts`

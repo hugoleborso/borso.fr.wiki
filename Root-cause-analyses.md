@@ -5,6 +5,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [<The problem, not its solution, phrased to spark curiosity>](dantotsus-_template)
 - [A bucket name someone else already owned](dantotsus-a-bucket-name-someone-else-already-owned)
 - [Twenty-four errors that were already fixed, and the entry that had said so all along](dantotsus-a-cache-replayed-the-error-its-own-entry-described)
+- [A colour dot that named nobody](dantotsus-a-colour-dot-that-named-nobody)
 - [A comment decayed and took the vocabulary with it](dantotsus-a-comment-decayed-and-took-the-vocabulary-with-it)
 - [A comment that shipped to the CloudFront edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge)
 - [A commit signed by the session it was auditing](dantotsus-a-commit-signed-by-the-session-it-was-auditing)
