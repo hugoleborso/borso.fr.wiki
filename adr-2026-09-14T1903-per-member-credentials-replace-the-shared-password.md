@@ -103,7 +103,7 @@ holds a credential, so the old path removes itself without a deploy, a flag, or 
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/82d20cae174fe2736cd8e8d1d22d624d50479435/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
+- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
 - Plan: `docs/features/pragma/member-accounts-and-setlist-voting/plan/plan.md`
 - Commit: pending
 - Files: `apps/pragma/api/src/auth/shared-password.middleware.ts`,

@@ -31,6 +31,11 @@ The README, vocabulary and contracts of each app under `apps/`.
 - [Third-party notices](apps-pragma-THIRD_PARTY_NOTICES)
 - [Vocabulary — pragma](apps-pragma-VOCABULARY)
 
+## skull-king
+
+- [Credits](apps-skull-king-CREDITS)
+- [Vocabulary — skull-king](apps-skull-king-VOCABULARY)
+
 ## talos
 
 - [Talos contract](apps-talos-CONTRAT)

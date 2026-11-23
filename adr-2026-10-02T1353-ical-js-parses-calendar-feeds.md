@@ -7,7 +7,7 @@
 
 ## Context
 
-The free-slot calculator ([spec](https://github.com/hugoleborso/borso.fr/blob/82d20cae174fe2736cd8e8d1d22d624d50479435/docs/features/pragma/practice-free-slots/spec/spec.md)) turns each member's ICS feed into busy intervals over the next four weeks. A real feed contains recurring events (`RRULE`), deleted occurrences (`EXDATE`), moved occurrences (`RECURRENCE-ID`), all-day events, events marked free (`TRANSP:TRANSPARENT`), cancelled events, and times in named zones defined by `VTIMEZONE` blocks. Getting recurrence or zones wrong silently proposes a slot when a member is busy.
+The free-slot calculator ([spec](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/docs/features/pragma/practice-free-slots/spec/spec.md)) turns each member's ICS feed into busy intervals over the next four weeks. A real feed contains recurring events (`RRULE`), deleted occurrences (`EXDATE`), moved occurrences (`RECURRENCE-ID`), all-day events, events marked free (`TRANSP:TRANSPARENT`), cancelled events, and times in named zones defined by `VTIMEZONE` blocks. Getting recurrence or zones wrong silently proposes a slot when a member is busy.
 
 The feed is fetched by our own code behind an SSRF guard (https only, port 443, no IP literal, every redirect checked again, a size limit and a time limit). The library must parse a string and never fetch anything itself. It runs in the pragma API Lambda.
 
@@ -76,7 +76,7 @@ The npm registry, read on 2026-10-02, lists `ical.js` 2.2.1 (MPL-2.0, no runtime
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/82d20cae174fe2736cd8e8d1d22d624d50479435/docs/features/pragma/practice-free-slots/spec/spec.md), the row "ICS parsing"
+- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/docs/features/pragma/practice-free-slots/spec/spec.md), the row "ICS parsing"
 - Plan: `docs/features/pragma/practice-free-slots/plan/plan.md`
 - Commit: stamped by `/after-task-dantotsus` on merge
 - Files: `apps/pragma/api/src/calendar-feeds/ics.core.ts`, `apps/pragma/package.json`
