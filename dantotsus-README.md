@@ -7,9 +7,9 @@ written before 2026-11-01 use the older Symptom and Root-cause chain
 headings. The Eradication section links the commit hash, PR, and a diff
 snippet showing the fix.
 
-Standard at [`.claude/skills/dantotsu/standard.md`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/dantotsu/standard.md).
+Standard at [`.claude/skills/dantotsu/standard.md`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/.claude/skills/dantotsu/standard.md).
 Template at [`_template.md`](dantotsus-_template). Skill at
-[`.claude/skills/dantotsu/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/dantotsu/SKILL.md).
+[`.claude/skills/dantotsu/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/.claude/skills/dantotsu/SKILL.md).
 
 ## Eradication ladder
 
@@ -27,7 +27,7 @@ reached. The ladder, top is best:
 4. **Detection** — alarm, synth-time test, integration test that
    catches the next instance before users see it.
 5. **Knowledge** — only as floor when 1–4 are genuinely impossible.
-   Pure-knowledge subjects belong under [`../knowledge/`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/docs/knowledge)
+   Pure-knowledge subjects belong under [`../knowledge/`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/docs/knowledge)
    instead.
 
 A Dantotsu whose only eradication is "knowledge" is almost always
@@ -67,7 +67,7 @@ Patterns to watch as the corpus grows:
 
 ## Adding a new entry
 
-The [`/dantotsu`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/dantotsu/SKILL.md) skill walks
+The [`/dantotsu`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/.claude/skills/dantotsu/SKILL.md) skill walks
 the seven steps and produces a complete entry that matches
 [`_template.md`](dantotsus-_template). After-task sweep: see
-[`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/after-task-kaizen/SKILL.md).
+[`/after-task-kaizen`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/.claude/skills/after-task-kaizen/SKILL.md).

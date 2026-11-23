@@ -7,7 +7,7 @@
 
 ## Context
 
-The free-slot calculator ([spec](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/docs/features/pragma/practice-free-slots/spec/spec.md)) reads each member's calendar from its secret iCal address. That address is a credential: anyone who has it can read the whole calendar until its owner resets it in the provider. The server must read it in clear to fetch the feed, so hashing it the way `member_credential.password_hash` is hashed is not possible.
+The free-slot calculator ([spec](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/docs/features/pragma/practice-free-slots/spec/spec.md)) reads each member's calendar from its secret iCal address. That address is a credential: anyone who has it can read the whole calendar until its owner resets it in the provider. The server must read it in clear to fetch the feed, so hashing it the way `member_credential.password_hash` is hashed is not possible.
 
 Previews clone production ([ADR-2026-08-09T1654](adr-2026-08-09T1654-pragma-previews-clone-production)), and only the tables in `tableBlocklist` stay behind. With [ADR-2026-10-02T1351](adr-2026-10-02T1351-one-database-role-per-stage-schema), each stage's API reaches its own schema only, and grants are known to work at table level. Column-level grants are unverified on DSQL.
 
@@ -81,7 +81,7 @@ Previews clone production ([ADR-2026-08-09T1654](adr-2026-08-09T1654-pragma-prev
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/docs/features/pragma/practice-free-slots/spec/spec.md), the row "How is the address stored?"
+- Spec: [`docs/features/pragma/practice-free-slots/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/docs/features/pragma/practice-free-slots/spec/spec.md), the row "How is the address stored?"
 - Plan: `docs/features/pragma/practice-free-slots/plan/plan.md`
 - Commit: stamped by `/after-task-dantotsus` on merge
 - Files: `apps/pragma/api/src/calendar-feeds/`, `apps/pragma/api/src/database/migrations/0016_calendar_feeds.sql`, `apps/pragma/cdk/lib/stack.ts` (`tableBlocklist`)
