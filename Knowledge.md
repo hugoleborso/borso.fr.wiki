@@ -9,6 +9,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [A file of constant tables passes mutation with no mutant](knowledge-a-file-of-constant-tables-passes-mutation-with-no-mutant)
 - [A generated label that reuses an internal id names the mechanism, not the thing](knowledge-a-generated-label-should-name-the-thing)
 - [A grid column floors at its widest child](knowledge-a-grid-column-floors-at-its-widest-child)
+- [A passkey screen through a CDP virtual authenticator](knowledge-a-passkey-screen-through-a-cdp-virtual-authenticator)
 - [A pragma preview cannot be signed into](knowledge-a-pragma-preview-cannot-be-signed-into)
 - [A pragma response shape change needs the cache buster](knowledge-a-pragma-response-shape-change-needs-the-cache-buster)
 - [A preview host answers after its stack is gone](knowledge-a-preview-host-answers-after-its-stack-is-gone)

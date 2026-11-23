@@ -40,9 +40,9 @@ code cannot, whether a name is the one the domain uses, whether a repository is
 projecting when it should be returning rows. No rule can ask those.
 
 Every `reviewer` bullet in the numbered standards is what the
-[`technical-validator`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/.claude/agents/technical-validator.md)
+[`technical-validator`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/agents/technical-validator.md)
 agent checks besides the spec, during
-[`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/.claude/skills/technical-validation/SKILL.md).
+[`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/technical-validation/SKILL.md).
 It never repeats what lint already did, and widening what it checks means
 writing a `reviewer` bullet in a standard rather than editing the agent.
 
@@ -70,7 +70,7 @@ Every blueprint is listed in
 [`.claude/skills/blueprint/blueprint-index.md`](claude-skills-blueprint-blueprint-index),
 along with how many places carry a `// @FollowsBlueprint` marker pointing at it,
 so the index shows which patterns have actually been adopted rather than which
-ones we intended. The [`/blueprint`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/.claude/skills/blueprint/SKILL.md)
+ones we intended. The [`/blueprint`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/blueprint/SKILL.md)
 skill creates, indexes, and validates them.
 
 A blueprint's follower count answers how widely a pattern was copied, and read
@@ -82,7 +82,7 @@ patterns by exposure, which is followers times defects. A pattern with forty
 followers and one defect has propagated that mistake forty times.
 
 The index answers which patterns exist, and
-[`blueprint-coverage.html`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/.claude/skills/blueprint/blueprint-coverage.html)
+[`blueprint-coverage.html`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/blueprint/blueprint-coverage.html)
 answers which code carries one, bucketed by application and layer. Read it
 before adding a blueprint: a layer sitting at nought per cent is either a
 pattern nobody has written down yet or a layer whose files are genuinely all
@@ -96,7 +96,7 @@ blueprint that does not exist.
 
 ## How a standard differs from a dantotsu
 
-A standard records what we decided, and a [dantotsu](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/docs/dantotsus) records what
+A standard records what we decided, and a [dantotsu](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/docs/dantotsus) records what
 we learned when a decision turned out to be incomplete.
 
 When a dantotsu ends by adding a rule, the rule belongs in this folder too,
@@ -105,7 +105,7 @@ author never sees it.
 
 ## Applying the standards
 
-The [`code-standards`](https://github.com/hugoleborso/borso.fr/blob/ba0557404954fd5b36bdbf4ceb12100737102114/.claude/skills/code-standards/SKILL.md) skill
+The [`code-standards`](https://github.com/hugoleborso/borso.fr/blob/8789eacc4e214ea5017d6ca2afddb4178bb42934/.claude/skills/code-standards/SKILL.md) skill
 walks an agent through the standards that apply to a change, and the
 `/implementation` and `/technical-validation` skills both defer to the same
 documents, so there is one source of truth.
