@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `a48054a0`, from the last 400 commit(s).
+Read at `e5c0619e`, from the last 400 commit(s).
 
 4 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -34,8 +34,8 @@ together.
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
 | `apps/pragma/site/src/routes/catalog/SongScenePage.tsx` | `apps/pragma/site/src/routes/setlists/SetlistScenePage.tsx` | 36% | 4 | 6 / 9 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 29% | 4 | 5 / 13 |
-| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 25% | 4 | 13 / 7 |
+| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 27% | 4 | 5 / 14 |
+| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 24% | 4 | 14 / 7 |
 
 ## Coupled, and connected
 

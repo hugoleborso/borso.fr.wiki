@@ -11,7 +11,6 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [A grid column floors at its widest child](knowledge-a-grid-column-floors-at-its-widest-child)
 - [A passkey screen through a CDP virtual authenticator](knowledge-a-passkey-screen-through-a-cdp-virtual-authenticator)
 - [A pragma preview cannot be signed into](knowledge-a-pragma-preview-cannot-be-signed-into)
-- [A pragma response shape change needs the cache buster](knowledge-a-pragma-response-shape-change-needs-the-cache-buster)
 - [A preview host answers after its stack is gone](knowledge-a-preview-host-answers-after-its-stack-is-gone)
 - [A queued run GitHub will neither cancel nor rerun](knowledge-a-queued-run-github-will-neither-cancel-nor-rerun)
 - [A race test must prove the race happened](knowledge-a-race-test-must-prove-the-race-happened)

@@ -35,7 +35,7 @@ The `core` project runs the pure tests plus the CDK snapshot tests, it needs no
 services, and it runs on every commit.
 
 The `back-e2e` project runs the API against a real Postgres started by
-[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/scripts/local-postgres.sh), which needs no
+[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/e5c0619e8975fc9dc929108704884a5c7daceb34/scripts/local-postgres.sh), which needs no
 Docker, so the gate runs anywhere.
 
 The `site` project runs component tests in jsdom with Testing Library.
@@ -187,11 +187,11 @@ exactly the kind that is cheap to cover.
 any mutant survives.
 
 Two places run it. The `mutation` job of `ci.yml` runs
-[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/scripts/mutate-changed.sh) on every pull
+[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/e5c0619e8975fc9dc929108704884a5c7daceb34/scripts/mutate-changed.sh) on every pull
 request, scoped with `--mutate` to the pure files the branch changed, which is
 seconds to minutes rather than the fifteen to twenty-five minutes an unscoped
 run over one application costs. It ran in the pre-push hook until 2026-10-29,
-where it took 194 s of one 244 s push. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/.github/workflows/full-suite.yml)
+where it took 194 s of one 244 s push. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/e5c0619e8975fc9dc929108704884a5c7daceb34/.github/workflows/full-suite.yml)
 then runs it unscoped on `main`, one job per application, with Stryker's
 `--incremental` file restored from the Actions cache.
 

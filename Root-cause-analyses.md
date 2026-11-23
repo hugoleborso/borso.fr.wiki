@@ -61,6 +61,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A test fired an event React was not listening for](dantotsus-a-test-fired-an-event-react-was-not-listening-for)
 - [A test that could see inside a closed menu](dantotsus-a-test-that-could-see-inside-a-closed-menu)
 - [The check that a site's variable is set passed for an app it was never set for](dantotsus-a-variable-set-for-one-app-passed-for-all)
+- [A version string nobody remembers to bump](dantotsus-a-version-string-nobody-remembers-to-bump)
 - [A voided punch still held its loop](dantotsus-a-voided-punch-still-held-its-loop)
 - [A warning that arrives with the merge](dantotsus-a-warning-that-arrives-with-the-merge)
 - [A warning that fired on every first commit](dantotsus-a-warning-that-fired-on-every-first-commit)

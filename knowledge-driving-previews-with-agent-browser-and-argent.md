@@ -1,11 +1,12 @@
 ---
-summary: 'Call `agent-browser` directly: it needs no flag or config here. A click is a mouse press, so a real tap is `scripts/phone.sh touch <target>`. A swipe is `scripts/phone.sh swipe <target> <dx> <dy>`. A target is a CSS selector or `text=<name>`. Plus the traps of a signed-in pragma run, such as the saved query cache hiding an API write.'
+summary: 'Call `agent-browser` directly: it needs no flag or config here. A click is a mouse press, so a real tap is `scripts/phone.sh touch <target>`. A swipe is `scripts/phone.sh swipe <target> <dx> <dy>`. A target is a CSS selector or `text=<name>`. Plus the traps of a signed-in pragma run, such as the saved query cache hiding an API write and reads batched behind one POST.'
 triggers:
   commands:
     - '\.preview\.borso\.fr'
     - 'scripts/dev-server\.sh\s+start\s+pragma'
     - 'scripts/phone\.sh'
     - 'agent-browser install'
+    - 'agent-browser\s+network\s+route'
   output:
     - 'ERR_CONNECTION_RESET'
 ---
@@ -52,13 +53,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/e5c0619e8975fc9dc929108704884a5c7daceb34/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/a48054a0fa33a8be49c7064f0f38df2c823991cd/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/e5c0619e8975fc9dc929108704884a5c7daceb34/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -133,6 +134,12 @@ reload, and no request leaves the page. Two validators on PR #377 lost a row
 to it. Put the case in the app's test seed under `api/src/__test/` when you
 can, so the next run has it too. When you must write through the API, run
 `agent-browser eval "localStorage.removeItem('pragma.query-cache')"` and reload.
+
+**pragma sends its reads as one `POST /api/read-batch`.** A `network route`
+on `/api/streaks` never matches, because no `GET /api/streaks` leaves the page
+(measured on PR #395). Seed the state instead. If you must mock a read, wrap
+`fetch` in an init script and answer the batch entry, then clear
+`pragma.query-cache` so the restored answer does not hide it.
 
 **`screenshot --full` captures the window, not a scrolled container.** Where a
 page scrolls an inner element, scroll it into view or screenshot the element,
