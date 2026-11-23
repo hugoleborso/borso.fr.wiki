@@ -204,6 +204,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The friction log that never left the container](dantotsus-the-friction-log-that-never-left-the-container)
 - [The friction log that recorded a typo](dantotsus-the-friction-log-that-recorded-a-typo)
 - [The gallery request that cancelled the gallery check](dantotsus-the-gallery-request-that-cancelled-the-gallery-check)
+- [The gate said delete, and the sweep said "as expected"](dantotsus-the-gate-said-delete-and-the-sweep-said-as-expected)
 - [The gate that failed on a broken pipe](dantotsus-the-gate-that-failed-on-a-broken-pipe)
 - [The gate that graded a file git had not met](dantotsus-the-gate-that-graded-a-file-git-had-not-met)
 - [The gate that refused its own output](dantotsus-the-gate-that-refused-its-own-output)
