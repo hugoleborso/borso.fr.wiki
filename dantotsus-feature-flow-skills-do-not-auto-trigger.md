@@ -89,5 +89,5 @@ Both reminders are non-blocking — they do not auto-invoke the next skill. The 
 
 ## See also
 
-- [`.claude/skills/after-task-kaizen/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/b2238b1a77b76f6ad53824f9888a98be7a5d161f/.claude/skills/after-task-kaizen/SKILL.md) — the skill that should auto-trigger on merge; this dantotsu eradicates the trigger gap.
+- [`.claude/skills/after-task-kaizen/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/76710ebb80f937adbd2a57f07b55c5644c34651e/.claude/skills/after-task-kaizen/SKILL.md) — the skill that should auto-trigger on merge; this dantotsu eradicates the trigger gap.
 - CLAUDE.md *Self-improvement loop* section — names the kaizen-PR-on-merge contract that this dantotsu makes operational.

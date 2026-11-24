@@ -76,7 +76,7 @@ The rubric differentiates: shared wins 2/4 on the highest-weighted criteria; ind
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/first-features/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/b2238b1a77b76f6ad53824f9888a98be7a5d161f/docs/features/pragma/first-features/spec/spec.md) — Q.O.D. row "Auth model", *Zero-defect strategy* section (`ip_hash` rate-limit), and *Out of scope* item "Per-user audit trail (shared password)".
+- Spec: [`docs/features/pragma/first-features/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/76710ebb80f937adbd2a57f07b55c5644c34651e/docs/features/pragma/first-features/spec/spec.md) — Q.O.D. row "Auth model", *Zero-defect strategy* section (`ip_hash` rate-limit), and *Out of scope* item "Per-user audit trail (shared password)".
 - Plan: `docs/features/pragma/first-features/plan/plan.md` — auth-middleware row (to be added in stage `plan`).
 - Commit: stamped by `/after-task-kaizen` on merge.
 - Files (anticipated, written under `/implementation` — names not contractual, the `/implementation` agent may pick neighbouring paths):

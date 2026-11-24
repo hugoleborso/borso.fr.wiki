@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `b2238b1a`, from the last 400 commit(s) over 2044 tracked source file(s).
+Read at `76710ebb`, from the last 400 commit(s) over 2044 tracked source file(s).
 
 ## The files
 
@@ -27,9 +27,9 @@ Read at `b2238b1a`, from the last 400 commit(s) over 2044 tracked source file(s)
 | --- | --- | --- | --- | --- |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 18 | service | follows no recorded pattern | 18 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
-| `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 12 | route | follows no recorded pattern | 12 |
-| `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 11 | setup | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 11 | route | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 6 | core | follows no recorded pattern | 6 |
@@ -64,8 +64,8 @@ one.
 | setup | 38 | 75 |
 | core | 36 | 55 |
 | service | 6 | 27 |
-| route | 8 | 24 |
-| entrypoint | 5 | 23 |
+| route | 8 | 23 |
+| entrypoint | 5 | 22 |
 | types | 13 | 20 |
 | unknown | 16 | 19 |
 | config | 21 | 18 |
