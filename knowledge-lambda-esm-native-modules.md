@@ -45,10 +45,10 @@ Two layers stack:
 
 ## Eradication
 
-The repo's [`LambdaApi`](https://github.com/hugoleborso/borso.fr/blob/c122c579d03639425b0ffacebf66da72cd7efeb4/infra/cdk/src/constructs/lambda-api.ts)
-and [`DsqlSchema`](https://github.com/hugoleborso/borso.fr/blob/c122c579d03639425b0ffacebf66da72cd7efeb4/infra/cdk/src/constructs/dsql-schema.ts)
+The repo's [`LambdaApi`](https://github.com/hugoleborso/borso.fr/blob/b2238b1a77b76f6ad53824f9888a98be7a5d161f/infra/cdk/src/constructs/lambda-api.ts)
+and [`DsqlSchema`](https://github.com/hugoleborso/borso.fr/blob/b2238b1a77b76f6ad53824f9888a98be7a5d161f/infra/cdk/src/constructs/dsql-schema.ts)
 constructs now inject a shared banner, written inline in
-[`lambda-api.ts`](https://github.com/hugoleborso/borso.fr/blob/c122c579d03639425b0ffacebf66da72cd7efeb4/infra/cdk/src/constructs/lambda-api.ts) beside the
+[`lambda-api.ts`](https://github.com/hugoleborso/borso.fr/blob/b2238b1a77b76f6ad53824f9888a98be7a5d161f/infra/cdk/src/constructs/lambda-api.ts) beside the
 comment explaining it, that restores all three globals. That fixes the `require('buffer')`
 class of failure (smithy + AWS SDK transitive deps) and the
 `__dirname` class of failure (native modules at module-load time).

@@ -228,6 +228,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The kill recipe that left the server listening](dantotsus-the-kill-recipe-that-left-the-server-listening)
 - [The ledger could not see the hooks it was built for](dantotsus-the-ledger-could-not-see-the-hooks-it-was-built-for)
 - [Adding one icon meant deleting two, because the limit was the only thing watching](dantotsus-the-line-limit-was-the-only-dead-glyph-detector)
+- [The line logged after the hand-off](dantotsus-the-line-logged-after-the-hand-off)
 - [The link checker skipped the folder it was most trusted for](dantotsus-the-link-checker-skipped-the-folder-it-was-trusted-for)
 - [The link the app opened without its prompt](dantotsus-the-link-the-app-opened-without-its-prompt)
 - [The lint gate each brief retyped without its flag](dantotsus-the-lint-gate-each-brief-retyped-without-its-flag)
