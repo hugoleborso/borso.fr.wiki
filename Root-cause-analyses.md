@@ -126,6 +126,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [Mount-time side-effects must be asserted in the spec, not implied](dantotsus-mount-time-side-effects-implied-not-asserted)
 - [Nine review rounds, each meeting a file for the first time](dantotsus-nine-review-rounds-each-met-a-file-for-the-first-time)
 - [One failed optional install silently dropped the four tools after it](dantotsus-one-failed-optional-install-silently-dropped-four-tools)
+- [One outdated regular emptied the whole strip](dantotsus-one-outdated-regular-emptied-the-whole-strip)
 - [One sample could not tell the hook from the runner](dantotsus-one-sample-could-not-tell-the-hook-from-the-runner)
 - [One stale generator per rejection](dantotsus-one-stale-generator-per-rejection)
 - [The reorder that travelled to the server and came back wrong](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read)
