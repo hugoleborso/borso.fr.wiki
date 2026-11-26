@@ -88,6 +88,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [iOS Files greys out file inputs filtered by extensions it doesn't recognise](knowledge-ios-files-picker-uti-greys-extensions)
 - [Judging an animation you cannot watch](knowledge-judging-an-animation-you-cannot-watch)
 - [knip's Stryker plugin reads the runner, not the config the runner points at](knowledge-knip-does-not-follow-a-stryker-vitest-config)
+- [knip runs from the repository root](knowledge-knip-runs-from-the-repository-root)
 - [Native modules in ESM-bundled Lambdas need `__dirname` (and prefer a WASM swap)](knowledge-lambda-esm-native-modules)
 - [The Lichess openings dataset: a name is not an identifier, and a build that drops a family says nothing](knowledge-lichess-openings-dataset-identity-and-matching)
 - [Local Postgres without Docker](knowledge-local-postgres-without-docker)
