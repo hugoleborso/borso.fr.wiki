@@ -155,6 +155,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [Redeployed four previews to move one markdown file](dantotsus-redeployed-four-previews-to-move-one-markdown-file)
 - [S3 + Origin Access Control hides "missing" inside "forbidden"](dantotsus-s3-oac-403-not-404)
 - [Drew the logo by hand because I said the file was unreachable](dantotsus-said-the-file-was-unreachable-without-looking)
+- [Screenshots committed instead of pending](dantotsus-screenshots-committed-instead-of-pending)
 - [`pnpm shared-infra deploy` shipped a stale `@borso/infra` dist/](dantotsus-shared-deploy-stale-dist)
 - [A refactor commit said "drop both Secrets Manager secrets" — and silently dropped the *shared-across-stages* property of one of them](dantotsus-silent-property-regression-in-refactor-message)
 - [Sixteen gates were trusted because they had never failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed)

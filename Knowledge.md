@@ -144,6 +144,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`/visual-validation` is for feature gates, not single-fix iteration](knowledge-visual-validation-skill-vs-agent-browser-direct)
 - [`/visual-validation` crashes when too many high-res screenshots accumulate](knowledge-visual-validator-image-size-limit)
 - [Vitest 4 invokes a mock's implementation as a constructor](knowledge-vitest-4-invokes-mock-implementations-as-constructors)
+- [`vitest --changed` skips a test that reads files](knowledge-vitest-changed-skips-a-test-that-reads-files)
 - [Vitest hides full coverage rows from agents](knowledge-vitest-hides-full-coverage-rows-from-agents)
 - [Vitest hides the console of a passing test from an agent](knowledge-vitest-hides-the-console-of-a-passing-test-from-an-agent)
 - [`vitest list` ignores `--shard`](knowledge-vitest-list-ignores-shard)

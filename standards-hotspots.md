@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `754eaee5`, from the last 400 commit(s) over 2059 tracked source file(s).
+Read at `214ec4bc`, from the last 400 commit(s) over 2059 tracked source file(s).
 
 ## The files
 
@@ -29,7 +29,7 @@ Read at `754eaee5`, from the last 400 commit(s) over 2059 tracked source file(s)
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
 | `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 11 | setup | follows no recorded pattern | 11 |
-| `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 11 | route | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 10 | route | follows no recorded pattern | 10 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/domain/input-limits.core.ts` | 7 | core | follows no recorded pattern | 7 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
@@ -51,7 +51,7 @@ Read at `754eaee5`, from the last 400 commit(s) over 2059 tracked source file(s)
 | `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 
-155 more file(s) score above zero and are not shown.
+154 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,10 +62,10 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 38 | 75 |
-| core | 36 | 56 |
+| core | 36 | 55 |
 | service | 6 | 29 |
 | entrypoint | 5 | 23 |
-| route | 8 | 23 |
+| route | 8 | 22 |
 | types | 13 | 20 |
 | unknown | 16 | 19 |
 | config | 21 | 18 |

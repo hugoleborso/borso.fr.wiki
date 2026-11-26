@@ -8,8 +8,8 @@ triggers:
 
 # `/tech-lead-orchestrator` — operator notes
 
-Run-time companion to [`.claude/skills/tech-lead-orchestrator/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/754eaee5df08a239c2e2f757b54aa9d27fcf1f6b/.claude/skills/tech-lead-orchestrator/SKILL.md)
-and [`standard.md`](https://github.com/hugoleborso/borso.fr/blob/754eaee5df08a239c2e2f757b54aa9d27fcf1f6b/.claude/skills/tech-lead-orchestrator/standard.md).
+Run-time companion to [`.claude/skills/tech-lead-orchestrator/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/214ec4bc96440ba349d6406e3c77d6e1042b04ac/.claude/skills/tech-lead-orchestrator/SKILL.md)
+and [`standard.md`](https://github.com/hugoleborso/borso.fr/blob/214ec4bc96440ba349d6406e3c77d6e1042b04ac/.claude/skills/tech-lead-orchestrator/standard.md).
 What this file covers that the SKILL.md doesn't: **what an operator sees,
 where to look when something goes wrong, how to read the journal.**
 
@@ -37,7 +37,7 @@ runs stay in the tree.
 
 `journal.md.jsonl` is the source of truth for any post-mortem. Each line
 is a JSON object — see
-[`standard.md` *Journal event schema*](https://github.com/hugoleborso/borso.fr/blob/754eaee5df08a239c2e2f757b54aa9d27fcf1f6b/.claude/skills/tech-lead-orchestrator/standard.md#journal-event-schema)
+[`standard.md` *Journal event schema*](https://github.com/hugoleborso/borso.fr/blob/214ec4bc96440ba349d6406e3c77d6e1042b04ac/.claude/skills/tech-lead-orchestrator/standard.md#journal-event-schema)
 for the full list. The dominant events:
 
 | kind | what it means | where to look next |
@@ -106,7 +106,7 @@ did not see `state.json#pilotedByTechLead`. Verify:
 
 The orchestrator emits an `escalation` event with reason
 `unparseable-verdict: <why>` and stops. The `<why>` values are listed in
-[`sub-agent-contract.md`](https://github.com/hugoleborso/borso.fr/blob/754eaee5df08a239c2e2f757b54aa9d27fcf1f6b/.claude/skills/tech-lead-orchestrator/sub-agent-contract.md).
+[`sub-agent-contract.md`](https://github.com/hugoleborso/borso.fr/blob/214ec4bc96440ba349d6406e3c77d6e1042b04ac/.claude/skills/tech-lead-orchestrator/sub-agent-contract.md).
 In every case the fix is in the sub-skill's output template, not in the
 orchestrator.
 
