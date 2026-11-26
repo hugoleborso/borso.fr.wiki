@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2081 source file(s).
+Read from 2084 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -116,8 +116,8 @@ than 3 files is either a convention nobody wrote down or an accident.
 | --- | --- |
 | `.core.ts` | 475 |
 | `.utils.ts` | 154 |
+| `.service.ts` | 96 |
 | `.adapter.ts` | 95 |
-| `.service.ts` | 94 |
 | `.controller.ts` | 79 |
 | `.schema.ts` | 60 |
 | `.setup.ts` | 57 |
