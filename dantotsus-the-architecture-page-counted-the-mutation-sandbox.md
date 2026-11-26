@@ -62,7 +62,7 @@ measured symptom so the next reader knows what the entry is for.
 
 Rung 1 for this instance, and the reason it is only rung 1 for the class:
 
-- [`scripts/architecture/architecture-graph.ts`](https://github.com/hugoleborso/borso.fr/blob/e94ac3fd330a58da71dd32e22ce8b37c7ed290e3/scripts/architecture/architecture-graph.ts)
+- [`scripts/architecture/architecture-graph.ts`](https://github.com/hugoleborso/borso.fr/blob/da6f4a3b4eb5964a947c39a2837b2f44a859d0da/scripts/architecture/architecture-graph.ts)
   skips both directories, and the generator returns 70 again.
 
 The general fix would be to derive the walk from `git ls-files` rather than
