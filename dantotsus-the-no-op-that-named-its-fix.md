@@ -84,4 +84,4 @@ rule is what the sweep reads at the moment it writes the row.
 ## See also
 
 - [`broad-pkill-killed-another-agents-measurement.md`](dantotsus-broad-pkill-killed-another-agents-measurement)
-- [`docs/features/meta/lessons-from-pr-108/inventory.md`](https://github.com/hugoleborso/borso.fr/blob/76710ebb80f937adbd2a57f07b55c5644c34651e/docs/features/meta/lessons-from-pr-108/inventory.md), row 20
+- [`docs/features/meta/lessons-from-pr-108/inventory.md`](https://github.com/hugoleborso/borso.fr/blob/754eaee5df08a239c2e2f757b54aa9d27fcf1f6b/docs/features/meta/lessons-from-pr-108/inventory.md), row 20
