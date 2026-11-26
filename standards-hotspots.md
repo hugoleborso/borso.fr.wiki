@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `da6f4a3b`, from the last 400 commit(s) over 2059 tracked source file(s).
+Read at `cf9fb626`, from the last 400 commit(s) over 2081 tracked source file(s).
 
 ## The files
 
@@ -27,18 +27,18 @@ Read at `da6f4a3b`, from the last 400 commit(s) over 2059 tracked source file(s)
 | --- | --- | --- | --- | --- |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 19 | service | follows no recorded pattern | 19 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
-| `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 11 | setup | follows no recorded pattern | 11 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 10 | route | follows no recorded pattern | 10 |
+| `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
-| `apps/pragma/domain/input-limits.core.ts` | 7 | core | follows no recorded pattern | 7 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 6 | core | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/members/members.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 6 | atom | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/site/src/lib/cover-art.utils.ts` | 5 | utils | follows no recorded pattern | 5 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 38 | 75 |
-| core | 36 | 55 |
+| core | 36 | 56 |
 | service | 6 | 29 |
-| entrypoint | 5 | 23 |
+| entrypoint | 5 | 24 |
 | route | 8 | 22 |
 | types | 13 | 20 |
 | unknown | 16 | 19 |
 | config | 21 | 18 |
 | schema | 8 | 17 |
-| atom | 11 | 15 |
+| atom | 11 | 16 |

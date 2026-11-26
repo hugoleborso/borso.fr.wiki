@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2059 source file(s).
+Read from 2081 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -58,7 +58,7 @@ Read from 2059 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 24 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
+| kebab | 25 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/lib/componentTable.types.ts` |
 
 ## How is the name of a utils.ts file written?
@@ -114,20 +114,20 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 468 |
+| `.core.ts` | 475 |
 | `.utils.ts` | 154 |
-| `.adapter.ts` | 93 |
-| `.service.ts` | 93 |
-| `.controller.ts` | 78 |
-| `.schema.ts` | 59 |
+| `.adapter.ts` | 95 |
+| `.service.ts` | 94 |
+| `.controller.ts` | 79 |
+| `.schema.ts` | 60 |
 | `.setup.ts` | 57 |
-| `.queries.ts` | 53 |
-| `.repository.ts` | 52 |
+| `.queries.ts` | 54 |
+| `.repository.ts` | 53 |
 | `.hook.ts` | 47 |
 | `.config.ts` | 31 |
 | `.environment.ts` | 30 |
 | `.middleware.ts` | 28 |
-| `.types.ts` | 27 |
+| `.types.ts` | 28 |
 | `.store.ts` | 18 |
 | `.variants.ts` | 16 |
 | `.client.ts` | 9 |

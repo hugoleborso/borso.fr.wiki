@@ -114,7 +114,7 @@ on the read side. See the companion knowledge entry
 code gets a lint error.* Shipped as the Biome Grit plugin
 `no-direct-api-fetch-in-site.grit`, registered in
 `apps/last-loop-lepin/biome.jsonc`; the rule survived the move off Biome and is
-now [`eslint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/da6f4a3b4eb5964a947c39a2837b2f44a859d0da/eslint-rules/no-direct-api-fetch-in-site.js),
+now [`eslint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/cf9fb626a4648e6403820dc51a641c8471717c4c/eslint-rules/no-direct-api-fetch-in-site.js),
 which fires on any string-literal `/api/...` URL passed as the first argument to
 `fetch`.
 Dynamic URLs (variables, absolute URLs returned by the API) are

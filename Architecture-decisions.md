@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-26T0937: Deduplicate concert registrations with validator and mailchecker](adr-2026-11-26T0937-email-dedup-libraries-for-concert-registration)
 - [ADR-2026-11-23T1659: Skull King players are DiceBear avataaars pirates with parts the app draws itself](adr-2026-11-23T1659-skull-king-pirate-avatars)
 - [ADR-2026-11-19T1802: Scene Mode hosts React Aria overlays through a portal provider](adr-2026-11-19T1802-scene-mode-hosts-react-aria-overlays-through-a-portal-provider)
 - [ADR-2026-11-15T0636: Talos decides multi-choice proposals on the PWA card, not in the notification](adr-2026-11-15T0636-talos-decides-multi-choice-proposals-on-the-pwa-card)
