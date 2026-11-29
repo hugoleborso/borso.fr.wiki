@@ -107,6 +107,7 @@ There is no cache: the whole repository takes under a minute.
 | `borso/no-direct-query-cache-write`                    | [06](standards-06-data-fetching)                                |
 | `borso/no-api-anchor-in-site`                          | [06](standards-06-data-fetching)                                |
 | `borso/no-vendor-sdk-outside-adapter`                  | [06](standards-06-data-fetching)                                |
+| `borso/no-browser-storage-outside-adapter`             | a dantotsu, [06](standards-06-data-fetching)                    |
 | `borso/no-adapter-import-in-pure-module`               | [02](standards-02-purity-and-core-files)                        |
 | `borso/no-api-import-in-site`                          | a dantotsu, [02](standards-02-purity-and-core-files)            |
 | `borso/no-api-declaration-repeated-in-site`            | a dantotsu, [02](standards-02-purity-and-core-files)            |

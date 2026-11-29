@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `e286f7ae`, from the last 400 commit(s).
+Read at `0ef753e6`, from the last 400 commit(s).
 
 3 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -57,4 +57,4 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 16% | 4 | 11 / 18 |
+| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 17% | 4 | 10 / 17 |

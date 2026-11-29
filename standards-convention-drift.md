@@ -114,7 +114,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 477 |
+| `.core.ts` | 476 |
 | `.utils.ts` | 154 |
 | `.service.ts` | 97 |
 | `.adapter.ts` | 95 |
@@ -122,7 +122,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.schema.ts` | 60 |
 | `.setup.ts` | 57 |
 | `.queries.ts` | 54 |
-| `.repository.ts` | 53 |
+| `.repository.ts` | 54 |
 | `.hook.ts` | 47 |
 | `.config.ts` | 31 |
 | `.environment.ts` | 30 |

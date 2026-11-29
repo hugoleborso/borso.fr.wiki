@@ -19,16 +19,16 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `e286f7ae`, from the last 400 commit(s) over 2089 tracked source file(s).
+Read at `0ef753e6`, from the last 400 commit(s) over 2089 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 18 | service | follows no recorded pattern | 18 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 17 | service | follows no recorded pattern | 17 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
-| `apps/pragma/site/src/App.tsx` | 13 | entrypoint | follows no recorded pattern | 13 |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 11 | setup | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
 | `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
@@ -43,15 +43,15 @@ Read at `e286f7ae`, from the last 400 commit(s) over 2089 tracked source file(s)
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
-| `apps/pragma/site/src/lib/listen-links.utils.ts` | 4 | utils | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/banana-rush/api/src/games/games.types.ts` | 3 | types | follows no recorded pattern | 3 |
 | `apps/banana-rush/domain/game-setup.core.ts` | 3 | core | follows no recorded pattern | 3 |
+| `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 
-154 more file(s) score above zero and are not shown.
+157 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,10 +61,10 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 38 | 75 |
+| setup | 38 | 76 |
 | core | 38 | 63 |
 | service | 6 | 27 |
-| entrypoint | 5 | 25 |
+| entrypoint | 5 | 24 |
 | types | 13 | 20 |
 | unknown | 16 | 20 |
 | config | 21 | 18 |

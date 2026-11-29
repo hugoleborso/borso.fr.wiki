@@ -20,9 +20,9 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-50 rule(s), read against 351 dantotsu(s).
+51 rule(s), read against 351 dantotsu(s).
 
-- 33 came from a defect that actually happened.
+- 34 came from a defect that actually happened.
 - 17 were written from principle.
 
 1 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`.
@@ -43,6 +43,7 @@ page puts it in the lower half.
 | `borso/conditions-live-in-pure-functions` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
 | `borso/no-abbreviated-identifier` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
 | `borso/no-arbitrary-tailwind-value` | a defect | [a-filter-named-to-learn-failed-the-colour-test](dantotsus-a-filter-named-to-learn-failed-the-colour-test) |
+| `borso/no-browser-storage-outside-adapter` | a defect | [one-outdated-regular-emptied-the-whole-strip](dantotsus-one-outdated-regular-emptied-the-whole-strip) |
 | `borso/no-circle-in-non-uniform-svg` | a defect | [circle-went-oval-in-a-stretched-svg-again](dantotsus-circle-went-oval-in-a-stretched-svg-again) |
 | `borso/no-client-supplied-address-header` | a defect | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
 | `borso/no-component-css-imports` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |

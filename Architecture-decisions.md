@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-29T1315: One generic shared package, admitted by two importing apps](adr-2026-11-29T1315-shared-package)
 - [ADR-2026-11-27T1426: Draw the visitor QR code with qrcode.react](adr-2026-11-27T1426-qr-code-library-for-visitor-qr)
 - [ADR-2026-11-26T2000: Hooks are TypeScript, one node process per event](adr-2026-11-26T2000-hooks-are-typescript-one-process-per-event)
 - [ADR-2026-11-26T0937: Deduplicate concert registrations with validator and mailchecker](adr-2026-11-26T0937-email-dedup-libraries-for-concert-registration)
