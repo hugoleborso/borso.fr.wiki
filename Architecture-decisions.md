@@ -3,6 +3,8 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-11-27T1426: Draw the visitor QR code with qrcode.react](adr-2026-11-27T1426-qr-code-library-for-visitor-qr)
+- [ADR-2026-11-26T2000: Hooks are TypeScript, one node process per event](adr-2026-11-26T2000-hooks-are-typescript-one-process-per-event)
 - [ADR-2026-11-26T0937: Deduplicate concert registrations with validator and mailchecker](adr-2026-11-26T0937-email-dedup-libraries-for-concert-registration)
 - [ADR-2026-11-23T1659: Skull King players are DiceBear avataaars pirates with parts the app draws itself](adr-2026-11-23T1659-skull-king-pirate-avatars)
 - [ADR-2026-11-19T1802: Scene Mode hosts React Aria overlays through a portal provider](adr-2026-11-19T1802-scene-mode-hosts-react-aria-overlays-through-a-portal-provider)

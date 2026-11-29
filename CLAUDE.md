@@ -5,7 +5,7 @@ One operator, many agents in parallel, each shipping one feature in its own sand
 ## Principles
 
 - **Restate the goal first.** Your first message, every subagent brief and every PR's Why state the goal and the smallest change that meets it. If the evidence rules out the requested change, show the evidence and stop.
-- **Never block on the human.** Do reversible work, then present it. Settle a question whose answer can be observed with a prototype or a command. Ask only for product calls and irreversible actions (merge, delete, force-push, an external message). Removing, narrowing or adding anything a user sees beyond the ask is a product call, even when it follows from the change asked. List each one in the question.
+- **Never block on the human.** Do reversible work, then present it. Settle a question whose answer can be observed with a prototype or a command. Ask only for product calls and irreversible actions (merge, delete, force-push, an external message). Removing, narrowing or adding anything a user sees beyond the ask is a product call, even when it follows from the change asked. List each one in the question. A defect the work finds is not one. Fix it in the same pull request.
 - **Log what you lack the rights for.** A task that needs AWS write, IAM, repository settings, a secret, an operator dispatch or a third-party console goes in its own file under `docs/operator-backlog/`, in the pull request that found it.
 - **Answer a why with its cause.** The operator's whys never blame. They look for the cause so it can be fixed. "No good reason" is never an answer. Name the belief, the misread cost or the instruction that led to the choice.
 - **Attack the premise.** When two fixes that rest on one premise fail the same gate, write the premise down and test it before a third fix.
@@ -27,7 +27,7 @@ One operator, many agents in parallel, each shipping one feature in its own sand
 
 ## Feature flow
 
-- Run `/route` on anything that is not obviously one file.
+- Run `/route` before the first change to an app, and on anything else that is not obviously one file.
 - One session per feature. It ends at merge.
 - The main session orchestrates. It hands each phase (spec, plan, implementation, validation) and each fix round to a fresh subagent with one consolidated brief.
 - Name the data shape (types, tables, payloads) before writing code.
@@ -42,7 +42,7 @@ One operator, many agents in parallel, each shipping one feature in its own sand
 - Before a new file in `apps/`, run `scripts/reports.sh blueprints`, copy the blueprint for that layer from `.claude/skills/blueprint/blueprint-index.md`, and mark the code `// @FollowsBlueprint <id>`.
 - Read `apps/<app>/VOCABULARY.md` before naming a type, column, function or file, and the `INVARIANTS.md` of each folder you change before changing its rules. Repository terms are in `docs/VOCABULARY.md`.
 - A file name ends in its layer's suffix (`.service.ts`, `.core.ts`, `.queries.ts`, the rest in `docs/standards/01-naming.md`).
-- Reuse first. Look in this repo, then installed packages, then a maintained library. A new dependency is an ADR decision, so surface it.
+- Reuse first. Look in this repo, then installed packages, then a maintained library. A new dependency is an ADR decision. When the operator asks for a library, that is his decision, so write the ADR.
 
 ## Hard rules
 
@@ -79,13 +79,13 @@ They cover replies, documents, commits and PR bodies.
 
 - Two or more agents that write code at the same time each run with `isolation: "worktree"`, so none sees another's half-written files. Subagents never commit. While an agent writes in the shared checkout, stage explicit paths, never `git add -A`. A dependency added in one app rewrites the root `pnpm-lock.yaml` every agent shares, so commit the lockfile once, after the last agent that adds a dependency has finished.
 - Run `scripts/reports.sh` once, after every agent has finished.
-- Each agent works in `<scratchpad>/<its-label>/` and logs friction with `scripts/kaizen.sh --from <its-label> "<the problem, one sentence>"`. Put that line in every brief.
+- Each agent works in `<scratchpad>/<its-label>/` and logs friction with `scripts/kaizen.sh --from <its-label> --where "<command, URL or file:line>" "<what it saw>"`. Put that line in every brief.
 
 ## Commits, pull requests, merges
 
 - Conventional commits. Scopes are `banana-rush`, `borso-fr`, `borsouvertures`, `last-loop-lepin`, `pragma`, `skull-king`, `talos`, `infra`, `ci`, `docs`, `deps` and `meta` (skills, hooks, ADRs, `docs/features/meta/`).
 - Write ADRs with `/adr`. They are named `docs/adr/<YYYY-MM-DDTHHMM>-<slug>.md`, in UTC.
-- Open pull requests with `/open-pr`. Previews deploy per PR, except for `talos` and a change that touches only an app's tests, upper-case documents such as `README.md` or test configs. A merge skips the same changes, and a change to an app's test seed under `api/src/__test/` too.
+- Open pull requests with `/open-pr`. Previews deploy per PR, except for `talos` and a change that touches only an app's tests, comments, upper-case documents such as `README.md` or test configs. A merge skips the same changes, and a change to an app's test seed under `api/src/__test/` too.
 - On a watched pull request, act on CI results, the merge state and what `hugoleborso`, the operator's login, writes.
 - Once a change is done, front-end above all, open its pull request without asking. The preview it deploys is how the operator validates.
 - Generated reports are not committed. Run `scripts/reports.sh [blueprints|standards|maps|all]` before reading one. The architecture maps build only when the operator dispatches `.github/workflows/architecture.yml`.
@@ -93,7 +93,7 @@ They cover replies, documents, commits and PR bodies.
 
 ## Self-improvement loop
 
-Log friction as it happens, the problem only, with `scripts/kaizen.sh "<one sentence>"`. Before the PR opens, run `scripts/kaizen.sh archive <docs-slug>/<feature>` and commit the copy, because the container is reclaimed when the session ends.
+Log friction as it happens with `scripts/kaizen.sh --where "<command, URL or file:line>" "<what you saw>"`. Write what you saw and where, never the cause or the fix: the sweep starts from the bare observation, and a cause written in the moment steers it toward the guess you already had. Before the PR opens, run `scripts/kaizen.sh archive <docs-slug>/<feature>` and commit the copy, because the container is reclaimed when the session ends.
 
 After a merge, the same reply carries two follow-ups, and says so when either is not needed.
 

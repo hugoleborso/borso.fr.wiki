@@ -8,7 +8,7 @@ triggers:
 ---
 
 _Earlier versions of this entry catalogued three patterns
-(`<details>` stripped, `![alt](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/url)` wrapped in backticks,
+(`<details>` stripped, `![alt](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/url)` wrapped in backticks,
 pseudo-HTML in backticks stripped) as if they were stable
 sanitizer behaviour. **Those claims could not be reproduced** —
 PR #26 was opened from the same harness with literal
@@ -22,14 +22,14 @@ remote-execution harness today._
 
 ## Images reach a pull request through a workflow, not through the MCP server
 
-_Verified 2026-10-28._ `mcp__github__add_issue_comment` stores `![alt](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/url)` as
-`[alt](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/url)`: it drops the `!`, so the comment shows a link where the image
+_Verified 2026-10-28._ `mcp__github__add_issue_comment` stores `![alt](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/url)` as
+`[alt](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/url)`: it drops the `!`, so the comment shows a link where the image
 should be. Together with the body behaviour in the table further down, that
 leaves no MCP call that puts an image in front of a reviewer.
 
 A comment written by a GitHub Actions workflow with `GITHUB_TOKEN` never passes
 through the MCP server, so its markdown is stored as written and its images
-render. [`.github/workflows/screenshots.yml`](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/.github/workflows/screenshots.yml)
+render. [`.github/workflows/screenshots.yml`](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/.github/workflows/screenshots.yml)
 uses that: it lists `screenshots/pr-N/` in the previews bucket and keeps one
 sticky comment headed *Screenshots* with the images inline. `/open-pr` step 5b
 dispatches it with `ref: main` right after uploading, and every push refreshes
@@ -61,7 +61,7 @@ Two cheap loops:
 Concrete reference points as of 2026-05-20:
 
 - PR #26 (`claude/pragma-erp-specification-…`) — stored body
-  contains `<details>` / `<summary>` blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/url)`
+  contains `<details>` / `<summary>` blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/url)`
   markdown images. Both render correctly on GitHub. Use this
   PR as the control sample when adding a new claim.
 
@@ -188,7 +188,7 @@ _2026-09-16, PR #100: hit again, on a `.md` target at about 180
 characters, which is why the list of forms further down says a `.md`
 link is untouched and this section is the one that governs — the rule is
 the length, and the extension only ever mattered for images. The
-threshold is now enforced by `.claude/hooks/pretool-github-pr-body.sh`
+threshold is now enforced by `scripts/hooks/checks/github-pr-body.core.ts`
 rather than left to the writer; see
 `docs/dantotsus/the-threshold-was-measured-and-left-unguarded.md`._
 
@@ -208,7 +208,7 @@ rather than left to the writer; see
 3. **Read the stored body back** after posting anything long and
    labelled, and repair it — the round-trip loop above, one call.
 
-_`<details>` has since been re-tested; see the section above. `![alt](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/url)`
+_`<details>` has since been re-tested; see the section above. `![alt](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/url)`
 was untested until 2026-08-18, when the probe below answered it._
 
 ## What the sanitizer does to each form (probed 2026-08-18, PR #60)
@@ -221,11 +221,11 @@ came back defused:
 | Written | Stored | Renders as |
 | --- | --- | --- |
 | `<img src="…" width="300">` | `<img width="300">` | nothing — an empty tag |
-| `![alt](https://github.com/hugoleborso/borso.fr/raw/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/…/shot.png)` | `![alt](` + backtick-wrapped URL | code, not an image |
-| `[text](https://github.com/hugoleborso/borso.fr/raw/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/…/shot.png)` | same backtick wrap | code, not a link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/…/tree/<sha>/dir)` | unchanged | a working link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/…/blob/<sha>/CLAUDE.md)` | unchanged | a working link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/docs/knowledge/…/commit/<40-hex-sha>)` | unchanged | a working link |
+| `![alt](https://github.com/hugoleborso/borso.fr/raw/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/…/shot.png)` | `![alt](` + backtick-wrapped URL | code, not an image |
+| `[text](https://github.com/hugoleborso/borso.fr/raw/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/…/shot.png)` | same backtick wrap | code, not a link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/…/tree/<sha>/dir)` | unchanged | a working link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/…/blob/<sha>/CLAUDE.md)` | unchanged | a working link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/knowledge/…/commit/<40-hex-sha>)` | unchanged | a working link |
 | `<https://host/path>` | removed entirely | nothing |
 | `<details>` / `<summary>` | removed, contents kept | a flattened section |
 
@@ -238,7 +238,7 @@ shortening or re-pinning the URL does not help.
 Files changed tab, which renders committed images inline; use `###` headings
 where the standard asks for `<details>`; then read the body back. Since
 2026-08-18 a PreToolUse hook refuses a body carrying any of the defused forms
-before the call is made — `.claude/hooks/pretool-github-pr-body.sh`, wired for
+before the call is made — `scripts/hooks/checks/github-pr-body.core.ts`, wired for
 `mcp__github__create_pull_request` and `mcp__github__update_pull_request`.
 
 A body posted through the claude.ai web UI or by `gh` is not affected; the
@@ -282,7 +282,7 @@ the bracket form for files in the repository, where nothing rewrites it.
 
 ## Every form, measured on PR #60
 
-Moved here from the header of `.claude/hooks/pretool-github-pr-body.sh`.
+Moved here from the header of `scripts/hooks/checks/github-pr-body.core.ts`.
 
 The server sanitizes the body before it is stored, and what it removes it
 removes silently: the call succeeds, the PR page renders, and the missing

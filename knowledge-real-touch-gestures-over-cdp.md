@@ -51,7 +51,7 @@ cdp-url` prints `ws://127.0.0.1:<port>/…`; list the page targets at
 `http://127.0.0.1:<port>/json/list` and open the page's
 `webSocketDebuggerUrl`. Measured 2026-10-29: a raw CDP client and
 `agent-browser` drive the same page in turn without either one timing out.
-[`scripts/browser/cdp-session.ts`](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/scripts/browser/cdp-session.ts) holds
+[`scripts/browser/cdp-session.ts`](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/scripts/browser/cdp-session.ts) holds
 the client both drivers share.
 
 ```js
@@ -66,9 +66,12 @@ async function touch(type, x, y) {
   rejected.
 - **Pace the events**, around 60 ms apart. A burst in one tick gives the
   compositor no chance to decide the gesture, which is the behaviour under test.
-- **Turn on touch emulation first**: `Emulation.setDeviceMetricsOverride` with
-  `mobile: true`, then `Emulation.setTouchEmulationEnabled`. That gives
-  `pointer: coarse`, `hover: none` and `maxTouchPoints: 5`. Do not use
+- **Turn on touch emulation first** with `Emulation.setTouchEmulationEnabled`.
+  That gives `pointer: coarse` and `maxTouchPoints: 5` at the viewport the
+  session already has. Set no `Emulation.setDeviceMetricsOverride` from a
+  second client. It ends with that client and takes the session's 375 px
+  viewport with it, so the page lays out at the 1280 px window until something
+  sets it again (measured 2026-11-28, PR #431's sweep). Do not use
   `Emulation.setEmitTouchEventsForMouse`, which wedges the input pipeline until
   the page navigates away and back.
 
@@ -79,7 +82,13 @@ control did not change; either one alone passes for the wrong reason.
 ## Overrides end with the CDP session that set them
 
 Measured 2026-10-25: after the client disconnected, `navigator.maxTouchPoints`
-was back to 0 and `(pointer: coarse)` false, while the 375 px viewport stayed.
+was back to 0 and `(pointer: coarse)` false. That run used argent's own
+Chromium. In the shared agent-browser session the 375 px viewport does not
+stay either. Measured 2026-11-14: `innerWidth` read 1280 after
+`touch-tap.ts` closed its connection, because the page keeps one set of device
+metrics. `scripts/phone.sh` re-applies the phone viewport on exit and fails if
+the page is not 375 px wide, see
+[`the-tap-that-left-the-phone-at-desktop-width`](dantotsus-the-tap-that-left-the-phone-at-desktop-width).
 On 2026-10-29 `(pointer: coarse)` was again false after `scripts/phone.sh touch`
 returned. `Browser.grantPermissions` behaves the same: the
 grant is revoked when the granting client closes. So set, act and read back in

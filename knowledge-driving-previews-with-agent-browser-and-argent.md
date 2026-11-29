@@ -54,13 +54,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/840988006931eca3a25e15a05fa1e1c911b10cea/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -89,6 +89,16 @@ innermost visible element whose `aria-label` or text is exactly that name.
 Two validators of PR #380 tagged elements with data attributes at runtime
 before this existed.
 
+## Every new session opens in English
+
+Each agent-browser session, the default one and `phone` alike, reports
+`navigator.language` as `en-US` (measured on 2026-11-27). pragma reads the
+language stored in `localStorage` under `pragma.locale` first, then
+`navigator.language`, and falls back to French last. So a session that never
+picked French, such as a fresh `scripts/phone.sh start`, shows English. Before a French check,
+run `agent-browser --session phone eval "localStorage.setItem('pragma.locale', 'fr')"`
+and reload. PR #417's validator redid an accessible-name check for this.
+
 ## Back-button checks need a tab with no earlier history
 
 A check that the browser's back button does not reopen a page reads the tab's
@@ -96,12 +106,6 @@ whole history. On PR #354 entries pushed by earlier steps in the same tab made
 an old child page come back, which read as a back-link defect. Open a fresh
 session and sign in again before such a check, so every entry in the history
 is one the check made.
-
-`scripts/phone.sh touch` lays the page out at 1280 px for a moment while it
-re-applies the phone viewport. A minimal `sm:overflow-visible` strip kept its
-`scrollLeft` through that (measured 2026-11-15), but on PR #354 a pragma pill
-strip came back at 0, so a component that re-renders on width can lose its
-scroll. Read the state you assert on after the tap, not before it.
 
 ## WebGL is slow
 

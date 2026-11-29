@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `84098800`, from the last 400 commit(s).
+Read at `76d6b3e2`, from the last 400 commit(s).
 
-3 pair(s) are left out because the module graph does not
+2 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -44,5 +44,4 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/routes/setlists/SetlistVotePage.tsx` | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 33% | 4 | 9 / 7 |
-| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 19% | 5 | 12 / 19 |
+| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 16% | 4 | 11 / 18 |

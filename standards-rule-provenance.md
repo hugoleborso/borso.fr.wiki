@@ -20,62 +20,62 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-50 rule(s), read against 341 dantotsu(s).
+50 rule(s), read against 349 dantotsu(s).
 
-- 23 came from a defect that actually happened.
-- 27 were written from principle.
+- 33 came from a defect that actually happened.
+- 17 were written from principle.
 
 1 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`.
 
 | Rule | Written because | Recorded in |
 | --- | --- | --- |
-| `borso/no-api-anchor-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
-| `borso/no-direct-api-fetch-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [frontend-fetch-must-go-through-api-client](dantotsus-frontend-fetch-must-go-through-api-client) |
+| `borso/no-comments` | a defect | [a-comment-decayed-and-took-the-vocabulary-with-it](dantotsus-a-comment-decayed-and-took-the-vocabulary-with-it), [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [a-finding-that-named-the-whole-block-ate-the-tag-inside-it](dantotsus-a-finding-that-named-the-whole-block-ate-the-tag-inside-it), [a-rule-that-forbade-its-own-escape-hatch-from-wrapping](dantotsus-a-rule-that-forbade-its-own-escape-hatch-from-wrapping) |
+| `borso/no-raw-interactive-element` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [the-menu-that-only-its-own-button-could-close](dantotsus-the-menu-that-only-its-own-button-could-close), [the-menu-written-three-times](dantotsus-the-menu-written-three-times) |
+| `borso/no-refetch-of-optimistically-written-query` | a defect | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
+| `borso/no-adapter-import-in-pure-module` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
+| `borso/no-api-anchor-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [frontend-fetch-must-go-through-api-client](dantotsus-frontend-fetch-must-go-through-api-client) |
+| `borso/no-api-declaration-repeated-in-site` | a defect | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed), [the-invariant-test-read-a-file-stryker-was-rewriting](dantotsus-the-invariant-test-read-a-file-stryker-was-rewriting) |
+| `borso/no-api-import-in-site` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `borso/no-scroll-container-on-main` | a defect | [the-rule-that-spoke-only-at-the-commit](dantotsus-the-rule-that-spoke-only-at-the-commit), [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
+| `borso/optimistic-mutation-declares-scope` | a defect | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online) |
+| `borso/test-file-has-sibling-source` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times), [two-copies-that-had-to-agree-and-nothing-made-them](dantotsus-two-copies-that-had-to-agree-and-nothing-made-them) |
 | `borso/atomic-design-composition` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
-| `borso/atomic-design-import-direction` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
-| `borso/no-api-declaration-repeated-in-site` | a defect | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
-| `borso/no-api-import-in-site` | a defect | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
+| `borso/conditions-live-in-pure-functions` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
+| `borso/no-abbreviated-identifier` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
+| `borso/no-arbitrary-tailwind-value` | a defect | [a-filter-named-to-learn-failed-the-colour-test](dantotsus-a-filter-named-to-learn-failed-the-colour-test) |
 | `borso/no-circle-in-non-uniform-svg` | a defect | [circle-went-oval-in-a-stretched-svg-again](dantotsus-circle-went-oval-in-a-stretched-svg-again) |
 | `borso/no-client-supplied-address-header` | a defect | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
-| `borso/no-comments` | a defect | [a-comment-decayed-and-took-the-vocabulary-with-it](dantotsus-a-comment-decayed-and-took-the-vocabulary-with-it) |
 | `borso/no-component-css-imports` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
-| `borso/no-controller-imports-outside-service` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
-| `borso/no-cross-slice-repository-imports` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
+| `borso/no-direct-api-fetch-in-site` | a defect | [frontend-fetch-must-go-through-api-client](dantotsus-frontend-fetch-must-go-through-api-client) |
 | `borso/no-discarded-await-before-navigation` | a defect | [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see) |
+| `borso/no-dynamic-translation-keys` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
+| `borso/no-flat-components-folder` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
 | `borso/no-flex-one-in-auto-height-dialog` | a defect | [a-dialog-that-only-collapsed-on-a-phone](dantotsus-a-dialog-that-only-collapsed-on-a-phone) |
 | `borso/no-hidden-role-query` | a defect | [a-test-that-could-see-inside-a-closed-menu](dantotsus-a-test-that-could-see-inside-a-closed-menu) |
+| `borso/no-impure-calls-in-core-files` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
 | `borso/no-inline-ref-callback` | a defect | [the-ref-that-cancelled-every-keystroke](dantotsus-the-ref-that-cancelled-every-keystroke) |
 | `borso/no-inline-subscribe-in-use-sync-external-store` | a defect | [usesyncexternal-store-subscribe-must-be-stable](dantotsus-usesyncexternal-store-subscribe-must-be-stable) |
-| `borso/no-raw-interactive-element` | a defect | [the-menu-written-three-times](dantotsus-the-menu-written-three-times) |
-| `borso/no-refetch-of-optimistically-written-query` | a defect | [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it) |
+| `borso/no-literal-jsx-text` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
+| `borso/no-outbound-call-outside-adapter` | a defect | [the-escape-hatch-was-the-only-thing-that-could-throw](dantotsus-the-escape-hatch-was-the-only-thing-that-could-throw) |
+| `borso/no-query-hooks-outside-organisms` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
 | `borso/no-request-fan-out-in-site` | a defect | [forty-requests-at-a-ten-seat-function](dantotsus-forty-requests-at-a-ten-seat-function) |
-| `borso/no-vendor-sdk-outside-adapter` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
-| `borso/optimistic-mutation-declares-scope` | a defect | [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online) |
-| `borso/conditions-live-in-pure-functions` | principle | — |
+| `borso/no-server-state-in-use-state` | a defect | [two-taps-one-step](dantotsus-two-taps-one-step) |
+| `borso/no-vertical-scroll-container` | a defect | [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
+| `borso/verb-promises-match-return-type` | a defect | [the-find-that-threw-behind-a-clean-annotation](dantotsus-the-find-that-threw-behind-a-clean-annotation) |
+| `borso/atomic-design-import-direction` | principle | — |
 | `borso/function-names-are-verb-phrases` | principle | — |
-| `borso/no-abbreviated-identifier` | principle | — |
-| `borso/no-adapter-import-in-pure-module` | principle | — |
-| `borso/no-arbitrary-tailwind-value` | principle | — |
 | `borso/no-array-methods-in-controllers` | principle | — |
 | `borso/no-components-outside-buckets` | principle | — |
+| `borso/no-controller-imports-outside-service` | principle | — |
+| `borso/no-cross-slice-repository-imports` | principle | — |
 | `borso/no-database-client-outside-repository` | principle | — |
 | `borso/no-direct-query-cache-write` | principle | — |
-| `borso/no-dynamic-translation-keys` | principle | — |
-| `borso/no-flat-components-folder` | principle | — |
 | `borso/no-french-identifiers` | principle | — |
 | `borso/no-horizontal-folders-in-api` | principle | — |
-| `borso/no-impure-calls-in-core-files` | principle | — |
-| `borso/no-literal-jsx-text` | principle | — |
-| `borso/no-outbound-call-outside-adapter` | principle | — |
-| `borso/no-query-hooks-outside-organisms` | principle | — |
 | `borso/no-raw-sql-outside-migrations` | principle | — |
-| `borso/no-server-state-in-use-state` | principle | — |
 | `borso/no-step-named-value` | principle | — |
 | `borso/no-string-concatenated-class-names` | principle | — |
 | `borso/no-type-assertion-except-unknown` | principle | — |
 | `borso/no-use-effect` | principle | — |
-| `borso/no-vertical-scroll-container` | principle | — |
+| `borso/no-vendor-sdk-outside-adapter` | principle | — |
 | `borso/pure-functions-live-in-core-files` | principle | — |
-| `borso/test-file-has-sibling-source` | principle | — |
-| `borso/verb-promises-match-return-type` | principle | — |
