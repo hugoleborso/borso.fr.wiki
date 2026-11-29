@@ -23,7 +23,7 @@ input is the whole of its output.
 
 | | Said | True |
 | --- | --- | --- |
-| The task prompt | `docs/features/meta/quality-dashboard/kaizen.md`, 19 entries | 3 of those 19 belong to PR #281. The other 16 were archived by PR #263 and swept by it: every one is a row of [docs/features/meta/lessons-from-pr-263/inventory.md](https://github.com/hugoleborso/borso.fr/blob/76d6b3e23cfabf4e82cb03dd13c544325c158601/docs/features/meta/lessons-from-pr-263/inventory.md) |
+| The task prompt | `docs/features/meta/quality-dashboard/kaizen.md`, 19 entries | 3 of those 19 belong to PR #281. The other 16 were archived by PR #263 and swept by it: every one is a row of [docs/features/meta/lessons-from-pr-263/inventory.md](https://github.com/hugoleborso/borso.fr/blob/e286f7aede14bebb7b5baa8dc9d98ecbf58e8bd3/docs/features/meta/lessons-from-pr-263/inventory.md) |
 | The task prompt | one archive | two. PR #281 also added `docs/features/meta/quality-dashboard-range-switch/kaizen.md`, with 3 more lines, which the prompt never named |
 
 So the sweep opened with sixteen lines about pragma's `kind` column, four
@@ -97,6 +97,8 @@ apart.
 **Type:** knowledge (level 5). The command below computes the right input.
 What makes a sweep use it is a written step of `/after-task-kaizen`, so the
 level is the instruction's.
+
+> **Superseded mechanism.** No two pull requests share a log file, so the merge's own diff of `docs/kaizen/` is the sweep's input, and `/after-task-kaizen` reads it with one `git diff`. `sweep-input` and the stamp matching it needed are deleted. What that drops: a later pull request that rewrites an older log's lines would show them as added. Nothing rewrites one, since each file belongs to one branch. The log is now `docs/kaizen/<branch>.md`, a tracked file the branch commits from its first line, written by `scripts/kaizen.sh log`. `archive`, the drain, the session id and parking, `sweep-input`, the `gh pr create` count and the gitignore lines are deleted.
 
 **Reference:** this commit, on the kaizen branch for PR #281.
 
