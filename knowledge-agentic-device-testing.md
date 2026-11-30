@@ -14,7 +14,7 @@ triggers:
 
 # Testing on a phone from an agent session
 
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/b5dfbbe5da3e90bf9762dc8b839d74b18ad373c0/.claude/skills/visual-validation/SKILL.md)
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/7bd8e537a747a82fbcf407828968bdadeed13e44/.claude/skills/visual-validation/SKILL.md)
 drives `agent-browser`, a desktop Chromium. Use it for the layout at 375 px, and
 use `scripts/phone.sh touch` when the question is about touch, because a
 viewport resize is not a device.

@@ -2,6 +2,7 @@
 
 Vendor surprises and reusable lessons. A hook prints the entry that applies.
 
+- [A Claude connector's icon comes from its domain's favicon](knowledge-a-claude-connector-icon-comes-from-the-domain-favicon)
 - [A committed generator output needs a machine-read marker](knowledge-a-committed-generator-output-needs-a-machine-read-marker)
 - [A pull request with no checks at all is telling you it conflicts](knowledge-a-conflicted-pull-request-gets-no-checks)
 - [A CONNECT 403 is the environment's network policy](knowledge-a-connect-403-is-the-environments-network-policy)
