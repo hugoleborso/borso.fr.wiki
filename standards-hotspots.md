@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `0ef753e6`, from the last 400 commit(s) over 2089 tracked source file(s).
+Read at `b5dfbbe5`, from the last 400 commit(s) over 2091 tracked source file(s).
 
 ## The files
 
@@ -38,20 +38,20 @@ Read at `0ef753e6`, from the last 400 commit(s) over 2089 tracked source file(s)
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 6 | unknown | the path does not say what the file is | 6 |
 | `apps/pragma/api/src/members/members.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/banana-rush/api/src/games/games.types.ts` | 3 | types | follows no recorded pattern | 3 |
 | `apps/banana-rush/domain/game-setup.core.ts` | 3 | core | follows no recorded pattern | 3 |
-| `apps/banana-rush/site/src/lib/error-codes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 
-157 more file(s) score above zero and are not shown.
+158 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -65,8 +65,8 @@ one.
 | core | 38 | 63 |
 | service | 6 | 27 |
 | entrypoint | 5 | 24 |
+| unknown | 17 | 22 |
 | types | 13 | 20 |
-| unknown | 16 | 20 |
 | config | 21 | 18 |
 | route | 8 | 16 |
 | schema | 8 | 16 |

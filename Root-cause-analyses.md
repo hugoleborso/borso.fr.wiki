@@ -56,6 +56,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A shallow clone reads every old fix as missing](dantotsus-a-shallow-clone-reads-every-old-fix-as-missing)
 - [A spec that never said who checks what](dantotsus-a-spec-that-never-said-who-checks-what)
 - [The push that paid for twenty-five commits it was not pushing](dantotsus-a-stale-ref-priced-a-one-line-push-at-fifty-minutes)
+- [A table dropped while its index was still building](dantotsus-a-table-dropped-while-its-index-was-still-building)
 - [A table the harness never dropped, and the second run that found it](dantotsus-a-table-the-harness-never-dropped-passed-the-first-run)
 - [A Tailwind variant that compiled to nothing](dantotsus-a-tailwind-variant-that-compiled-to-nothing)
 - [A teardown deleted another run's live files, and its docstring said it would not](dantotsus-a-teardown-that-deleted-another-runs-live-files)
