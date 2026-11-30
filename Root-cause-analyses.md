@@ -37,6 +37,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A per-key delay that every key read from root](dantotsus-a-per-key-delay-that-every-key-read-from-root)
 - [A PR number turned the body into a footer](dantotsus-a-pr-number-turned-the-body-into-a-footer)
 - [A preview stack lost its logs to the script meant to protect it](dantotsus-a-preview-stack-lost-its-logs-to-its-own-preflight)
+- [A preview that failed once failed on every push](dantotsus-a-preview-that-failed-once-failed-on-every-push)
 - [A prototype in the tree the merge was using](dantotsus-a-prototype-in-the-tree-the-merge-was-using)
 - [A public count no review walked toward](dantotsus-a-public-count-no-review-walked-toward)
 - [A pull request body the server quietly emptied](dantotsus-a-pull-request-body-the-server-quietly-emptied)

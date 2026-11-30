@@ -25,7 +25,7 @@ check is a rule that holds, and "put the service logic in the service" is not
 one until the file name says which file is the service.
 
 The resolution order lives in one place,
-[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/c08559a4257bd650c43e7a87ea2ce2bdde03c0e6/.claude/skills/blueprint/blueprint-utils.ts),
+[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/b5da4ba607c106348dd4a11a2ef23b6d6092199d/.claude/skills/blueprint/blueprint-utils.ts),
 shared with the blueprint scripts so the two can never disagree:
 
 1. **Composition roots by name.** `api/src/app.ts`, `api/src/main.ts`,
@@ -73,12 +73,12 @@ exports, call chains and Hono routes, so a `classifyByAst` step could fill the
 
 Each application declares what no source file owns: who uses it, which runtime
 containers it deploys into, and what each external system is. One file under
-[`scripts/architecture/manifests/`](https://github.com/hugoleborso/borso.fr/blob/c08559a4257bd650c43e7a87ea2ce2bdde03c0e6/scripts/architecture/manifests), one
+[`scripts/architecture/manifests/`](https://github.com/hugoleborso/borso.fr/blob/b5da4ba607c106348dd4a11a2ef23b6d6092199d/scripts/architecture/manifests), one
 line in the register in
-[`architecture-manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/c08559a4257bd650c43e7a87ea2ce2bdde03c0e6/scripts/architecture/architecture-manifest.ts).
+[`architecture-manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/b5da4ba607c106348dd4a11a2ef23b6d6092199d/scripts/architecture/architecture-manifest.ts).
 
 Start from
-[`borso-fr.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/c08559a4257bd650c43e7a87ea2ce2bdde03c0e6/scripts/architecture/manifests/borso-fr.manifest.ts),
+[`borso-fr.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/b5da4ba607c106348dd4a11a2ef23b6d6092199d/scripts/architecture/manifests/borso-fr.manifest.ts),
 which is the smallest one: a single actor, two containers, no externals.
 
 The manifest is cross-checked against the code in both directions. A declared
