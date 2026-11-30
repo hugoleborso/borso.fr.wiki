@@ -136,6 +136,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [A subagent that was not told its kaizen label writes as `main`, and the sweep goes blind](knowledge-subagents-that-were-never-told-their-label)
 - [SVG `preserveAspectRatio="none"` distorts shapes when the container aspect ≠ viewBox aspect](knowledge-svg-preserveaspectratio-distorts-non-uniform)
 - [Tailwind v4: what `@theme` does to a stylesheet, and what preflight does to a page](knowledge-tailwind-v4-theme-and-preflight-traps)
+- [Checks on talos that only production can run](knowledge-talos-checks-only-production-can-run)
 - [talos has two contracts](knowledge-talos-has-two-contracts)
 - [`/tech-lead-orchestrator` — operator notes](knowledge-tech-lead-orchestrator)
 - [The auto mode classifier refuses guard probes](knowledge-the-auto-mode-classifier-refuses-guard-probes)

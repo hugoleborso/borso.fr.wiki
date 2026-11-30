@@ -63,7 +63,7 @@ cleanly at about 150 characters.
 - **Hook:** `.claude/hooks/pretool-github-pr-body.sh` refused the shapes
   whose form gives them away: an image extension, an `<img>`, a
   `<details>`, an autolink, an angle-bracket placeholder. Its header listed
-  the 2026-08-18 probe of PR #60, which says `[text](https://github.com/hugoleborso/borso.fr/blob/7bd8e537a747a82fbcf407828968bdadeed13e44/docs/dantotsus/….md)` links come back
+  the 2026-08-18 probe of PR #60, which says `[text](https://github.com/hugoleborso/borso.fr/blob/c08559a4257bd650c43e7a87ea2ce2bdde03c0e6/docs/dantotsus/….md)` links come back
   "untouched". The length behaviour came from the older 2026-08-14 entry,
   and a long link differs from a short one only by a number, so the hook
   was written without it.

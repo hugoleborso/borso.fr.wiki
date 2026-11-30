@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2092 source file(s).
+Read from 2128 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -31,7 +31,7 @@ Read from 2092 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 133 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
+| pascal | 134 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 2092 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 82 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| kebab | 84 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -58,7 +58,7 @@ Read from 2092 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 25 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
+| kebab | 27 | `apps/banana-rush/api/src/games/games.types.ts`, `apps/banana-rush/api/src/helpers/errors/game-error.types.ts`, `apps/borso-fr/site/src/labours/labours.types.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/lib/componentTable.types.ts` |
 
 ## How is the name of a utils.ts file written?
@@ -114,20 +114,20 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 477 |
+| `.core.ts` | 490 |
 | `.utils.ts` | 155 |
-| `.service.ts` | 97 |
-| `.adapter.ts` | 95 |
-| `.controller.ts` | 79 |
-| `.schema.ts` | 60 |
+| `.service.ts` | 100 |
+| `.adapter.ts` | 96 |
+| `.controller.ts` | 84 |
+| `.schema.ts` | 61 |
 | `.setup.ts` | 57 |
-| `.queries.ts` | 54 |
-| `.repository.ts` | 54 |
+| `.queries.ts` | 56 |
+| `.repository.ts` | 56 |
 | `.hook.ts` | 47 |
 | `.config.ts` | 31 |
-| `.environment.ts` | 30 |
-| `.middleware.ts` | 28 |
-| `.types.ts` | 28 |
+| `.environment.ts` | 31 |
+| `.types.ts` | 30 |
+| `.middleware.ts` | 29 |
 | `.store.ts` | 18 |
 | `.variants.ts` | 16 |
 | `.client.ts` | 9 |
