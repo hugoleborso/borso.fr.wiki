@@ -19,14 +19,14 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `b5da4ba6`, from the last 400 commit(s) over 2129 tracked source file(s).
+Read at `c5ac4d18`, from the last 400 commit(s) over 2129 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 16 | service | follows no recorded pattern | 16 |
 | `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 15 | service | follows no recorded pattern | 15 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/talos/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
@@ -63,7 +63,7 @@ one.
 | --- | --- | --- |
 | setup | 38 | 77 |
 | core | 38 | 63 |
-| service | 6 | 26 |
+| service | 6 | 25 |
 | entrypoint | 5 | 24 |
 | unknown | 17 | 22 |
 | types | 13 | 20 |
