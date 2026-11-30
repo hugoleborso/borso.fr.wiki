@@ -192,6 +192,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The database shell that opened the other app](dantotsus-the-database-shell-that-opened-the-other-app)
 - [The database span the bundle could not emit](dantotsus-the-database-span-the-bundle-could-not-emit)
 - [The deadline that skipped the mockups](dantotsus-the-deadline-that-skipped-the-mockups)
+- [The decision he had to recall from a label](dantotsus-the-decision-he-had-to-recall-from-a-label)
 - [The deck text the preview called documentation](dantotsus-the-deck-text-the-preview-called-documentation)
 - [The dev database that opened no screen](dantotsus-the-dev-database-that-opened-no-screen)
 - [The one dev seed written as JavaScript inside a bash string](dantotsus-the-dev-seed-that-lived-in-a-bash-string)
