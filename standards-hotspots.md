@@ -19,13 +19,13 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `c0e72afc`, from the last 400 commit(s) over 2130 tracked source file(s).
+Read at `c3d2d34f`, from the last 400 commit(s) over 2131 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `infra/cdk/src/index.ts` | 8 | unknown | follows no recorded pattern; the path does not say what the file is | 16 |
+| `infra/cdk/src/index.ts` | 9 | unknown | follows no recorded pattern; the path does not say what the file is | 18 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 15 | service | follows no recorded pattern | 15 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
@@ -51,7 +51,7 @@ Read at `c0e72afc`, from the last 400 commit(s) over 2130 tracked source file(s)
 | `apps/banana-rush/api/src/games/games.types.ts` | 3 | types | follows no recorded pattern | 3 |
 | `apps/banana-rush/domain/game-setup.core.ts` | 3 | core | follows no recorded pattern | 3 |
 
-158 more file(s) score above zero and are not shown.
+159 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -65,7 +65,7 @@ one.
 | core | 38 | 63 |
 | service | 6 | 25 |
 | entrypoint | 5 | 24 |
-| unknown | 17 | 22 |
+| unknown | 17 | 23 |
 | types | 13 | 20 |
 | config | 21 | 19 |
 | schema | 8 | 17 |
