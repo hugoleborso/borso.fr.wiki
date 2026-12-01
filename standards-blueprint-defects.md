@@ -20,7 +20,7 @@ Ordered by exposure, which is followers times defects.
 | Blueprint | Followers | Defects | Recorded in |
 | --- | --- | --- | --- |
 | `query-optimistic-mutation` — Optimistic Mutation | 58 | 5 | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
-| `core-decision` — Core Decision Function | 172 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
+| `core-decision` — Core Decision Function | 173 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
 | `test-lint-rule` — Lint Rule Tester Suite | 49 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
 | `service-orchestration` — Service Orchestration | 65 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `repository-query` — Repository Query | 40 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
