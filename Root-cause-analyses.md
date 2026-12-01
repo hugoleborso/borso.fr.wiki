@@ -48,6 +48,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A red main reported to a page nobody opens](dantotsus-a-red-main-reported-to-a-page-nobody-opens)
 - [A red pull request only luck kept off main](dantotsus-a-red-pull-request-only-luck-kept-off-main)
 - [A rename that staged itself](dantotsus-a-rename-that-staged-itself)
+- [A retried import Node 22 had already cached](dantotsus-a-retried-import-node-22-had-already-cached)
 - [A retry test that waited a fixed number of turns](dantotsus-a-retry-test-that-waited-a-fixed-number-of-turns)
 - [The brief said four files, the gate said five](dantotsus-a-review-brief-that-disagreed-with-its-own-gate)
 - [A revision after a passed review had no round](dantotsus-a-revision-after-a-passed-review-had-no-round)

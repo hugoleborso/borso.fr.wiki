@@ -77,7 +77,7 @@ Two constraints narrow the field before the trade-off. The site's components fol
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/audience-song-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/208887cd728583d6ee7d2ab003c75f58c8a01de5/docs/features/pragma/audience-song-voting/spec/spec.md)
+- Spec: [`docs/features/pragma/audience-song-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/69d3a479aeb34e316f812f612d987d52e612e1ce/docs/features/pragma/audience-song-voting/spec/spec.md)
 - Plan: `docs/features/pragma/audience-song-voting/plan/plan.md` (row "QR code atom")
 - Commit: pending
 - Files: `apps/pragma/site/src/components/atoms/VoteQrCode.tsx` (new), `apps/pragma/package.json`, `pnpm-workspace.yaml` (catalog entry)

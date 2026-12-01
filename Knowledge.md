@@ -128,6 +128,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`aws s3 sync` serves HTML with no charset, so the same bytes render as mojibake](knowledge-s3-sync-serves-html-without-a-charset)
 - [Screenshotting talos behind its passkey](knowledge-screenshotting-talos-behind-its-passkey)
 - [Sentry 11 tracing is not what Sentry 8 tracing was](knowledge-sentry-11-tracing-is-not-what-sentry-8-tracing-was)
+- [Sentry's Hono integration reports every error without a 4xx status](knowledge-sentry-hono-integration-reports-every-error-without-a-status)
 - [The Sentry search tools rewrite the query before Sentry sees it](knowledge-sentry-search-tools-rewrite-the-query-before-sentry-sees-it)
 - [`sleep` does not sleep in the hosted sandbox](knowledge-sleep-is-compressed-in-the-hosted-sandbox)
 - [Splitting commits when pre-commit reads the whole tree](knowledge-splitting-commits-when-pre-commit-reads-the-tree)
