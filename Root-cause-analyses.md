@@ -3,6 +3,7 @@
 One Dantotsu per real defect: impact, causal chain, countermeasure.
 
 - [<The problem, not its solution, phrased to spark curiosity>](dantotsus-_template)
+- [A black screen on Safari 16 from a colour function](dantotsus-a-black-screen-on-safari-16-from-a-colour-function)
 - [A bucket name someone else already owned](dantotsus-a-bucket-name-someone-else-already-owned)
 - [Twenty-four errors that were already fixed, and the entry that had said so all along](dantotsus-a-cache-replayed-the-error-its-own-entry-described)
 - [A colour dot that named nobody](dantotsus-a-colour-dot-that-named-nobody)
@@ -82,6 +83,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [An index build nobody waited for](dantotsus-an-index-build-nobody-waited-for)
 - [An undefined custom property paints black, and nothing about black says "undefined"](dantotsus-an-undefined-custom-property-paints-black)
 - [A download button opened the SPA's 404 page while the API said 200](dantotsus-api-anchor-must-use-api-url-on-preview)
+- [Asked the operator to test a preview](dantotsus-asked-the-operator-to-test-a-preview)
 - [Assumed variation IDs were globally unique, and they aren't](dantotsus-assumed-id-uniqueness-across-domain-hierarchy)
 - [`file.text()` started in `onChange`, lost the race with the submit click](dantotsus-async-file-read-race-on-form-submit)
 - [AWS Budgets evaluates spend in USD only, and `EUR` is rejected at deploy](dantotsus-aws-budgets-usd-only)

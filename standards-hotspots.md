@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `1febd5f0`, from the last 400 commit(s) over 2132 tracked source file(s).
+Read at `208887cd`, from the last 400 commit(s) over 2132 tracked source file(s).
 
 ## The files
 
@@ -38,18 +38,18 @@ Read at `1febd5f0`, from the last 400 commit(s) over 2132 tracked source file(s)
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `apps/pragma/vite.config.ts` | 6 | config | follows no recorded pattern | 6 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/members/members.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
-| `apps/pragma/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
+| `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
 159 more file(s) score above zero and are not shown.
 
@@ -64,9 +64,9 @@ one.
 | setup | 38 | 77 |
 | core | 38 | 63 |
 | service | 6 | 25 |
+| config | 21 | 24 |
 | entrypoint | 5 | 24 |
 | unknown | 17 | 24 |
-| config | 21 | 22 |
 | types | 13 | 20 |
 | schema | 8 | 17 |
 | route | 8 | 16 |
