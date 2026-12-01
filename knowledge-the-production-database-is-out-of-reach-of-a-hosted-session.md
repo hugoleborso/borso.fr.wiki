@@ -134,7 +134,7 @@ so a human or the read path above owns that line.
 
 ## Related
 
-- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/532783208cd8907fafd0f6bdfdb073f5b31dd60b/scripts/dsql-shell.sh) now requires `APP`;
+- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/ccb052ee7d3098a8bfbfeeb17fa773483a9d0279/scripts/dsql-shell.sh) now requires `APP`;
   see [`the-database-shell-that-opened-the-other-app.md`](dantotsus-the-database-shell-that-opened-the-other-app).
 - [`aws-dsql-cli-token-flag-name.md`](knowledge-aws-dsql-cli-token-flag-name) for the
   token command's flag.
