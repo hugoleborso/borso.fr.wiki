@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `adf3ee59`, from the last 400 commit(s) over 2131 tracked source file(s).
+Read at `b7a88f99`, from the last 400 commit(s) over 2132 tracked source file(s).
 
 ## The files
 
@@ -46,10 +46,10 @@ Read at `adf3ee59`, from the last 400 commit(s) over 2131 tracked source file(s)
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/shared-ssm.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `apps/banana-rush/api/src/games/games.types.ts` | 3 | types | follows no recorded pattern | 3 |
 
 159 more file(s) score above zero and are not shown.
 
@@ -65,7 +65,7 @@ one.
 | core | 38 | 63 |
 | service | 6 | 25 |
 | entrypoint | 5 | 24 |
-| unknown | 17 | 23 |
+| unknown | 17 | 24 |
 | config | 21 | 21 |
 | types | 13 | 20 |
 | schema | 8 | 17 |

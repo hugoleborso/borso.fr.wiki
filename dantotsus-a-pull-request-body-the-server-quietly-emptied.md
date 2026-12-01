@@ -47,7 +47,7 @@ autolink, then the toggles.
       - The session wrote images because the only record of the sanitizer said
         they survive. `docs/knowledge/github-mcp-pr-body-sanitizer.md` at
         `0f55859^`: "PR #26 ... stored body contains `<details>` / `<summary>`
-        blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/adf3ee599e4e640451f43673cfa5b441516c9a2c/docs/dantotsus/url)` markdown images. Both render correctly on
+        blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/b7a88f99ccc24ed163a2bda5147a125818d1bf49/docs/dantotsus/url)` markdown images. Both render correctly on
         GitHub." The same entry put an earlier missing `src` down to the writer:
         "image tags emitted without `src` ... not a sanitiser rewrite".
 
