@@ -16,6 +16,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [A queued run GitHub will neither cancel nor rerun](knowledge-a-queued-run-github-will-neither-cancel-nor-rerun)
 - [A race test must prove the race happened](knowledge-a-race-test-must-prove-the-race-happened)
 - [A rebase replays the work and drops the reconciliation](knowledge-a-rebase-cannot-see-what-a-merge-decided)
+- [A ruleset with an empty include list protects no branch](knowledge-a-ruleset-with-an-empty-include-protects-no-branch)
 - [A Sheet opened in Scene Mode renders under it](knowledge-a-sheet-opened-in-scene-mode-renders-under-it)
 - [A spec bullet that leans on what the code already does](knowledge-a-spec-bullet-that-leans-on-what-the-code-already-does)
 - [A timeout under parallel gates is not a regression](knowledge-a-timeout-under-parallel-gates-is-not-a-regression)

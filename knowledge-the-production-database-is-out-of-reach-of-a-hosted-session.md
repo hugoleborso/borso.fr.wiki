@@ -7,7 +7,9 @@ triggers:
     - 'generate-db-connect-auth-token'
     - 'db-read\.sh'
     - 'db:read'
+    - '\.dsql\.[a-z0-9-]+\.on\.aws'
   output:
+    - 'dsql\.[a-z0-9-]+\.on\.aws.*port 5432 failed'
     - 'which the reader cannot read'
     - 'not authorized to perform: lambda:InvokeFunction'
 ---
@@ -32,6 +34,12 @@ was deleted. Answering it takes one `SELECT` on the `prod` schema.
 - `aws dsql generate-db-connect-admin-auth-token --hostname <endpoint>` never
   ran: the harness's auto-mode classifier refused the call as a
   **production read**, before the AWS CLI was invoked. IAM was never asked.
+
+The network refuses it too, whatever the identity. On 2026-12-01 a session in the
+"Borso Admin" environment, as `Borso-Admin`, minted the admin token after the
+operator confirmed a `DROP SCHEMA`, then `psql` to pragma's cluster failed with
+`port 5432 failed: Connection refused` (measured, PR #448). A write to a DSQL
+cluster, an operator backlog task included, goes to a local session.
 
 So the line "reads work" in [`what-a-hosted-session-cannot-do-on-github.md`](knowledge-what-a-hosted-session-cannot-do-on-github)
 is true of the AWS API and false of the data behind it. A token for the
@@ -134,7 +142,7 @@ so a human or the read path above owns that line.
 
 ## Related
 
-- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/b7a88f99ccc24ed163a2bda5147a125818d1bf49/scripts/dsql-shell.sh) now requires `APP`;
+- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/9be65899ed1150b97130829db8c35424b22f9e0e/scripts/dsql-shell.sh) now requires `APP`;
   see [`the-database-shell-that-opened-the-other-app.md`](dantotsus-the-database-shell-that-opened-the-other-app).
 - [`aws-dsql-cli-token-flag-name.md`](knowledge-aws-dsql-cli-token-flag-name) for the
   token command's flag.
