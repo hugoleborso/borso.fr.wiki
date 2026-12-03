@@ -15,7 +15,7 @@
 
 ## Context
 
-The 3S board ([spec](https://github.com/hugoleborso/borso.fr/blob/bd45063e6c2e55651da156718217eff7f711e6ba/docs/features/meta/quality-dashboard/spec/spec.md)) reads CloudWatch, Sentry, GitHub security alerts and pragma's bug reports. A first version published it from `pages.yml` on GitHub Pages. That needed an OIDC role for CloudWatch, a Sentry read token, and a database role for CI to read pragma's production `improvement` table. The page was public. A Claude session already holds every one of these accesses: AWS read keys, the Sentry MCP, the Pragma MCP and `gh`.
+The 3S board ([spec](https://github.com/hugoleborso/borso.fr/blob/29b29b814fc77465c867c1e2f2968abf087652b6/docs/features/meta/quality-dashboard/spec/spec.md)) reads CloudWatch, Sentry, GitHub security alerts and pragma's bug reports. A first version published it from `pages.yml` on GitHub Pages. That needed an OIDC role for CloudWatch, a Sentry read token, and a database role for CI to read pragma's production `improvement` table. The page was public. A Claude session already holds every one of these accesses: AWS read keys, the Sentry MCP, the Pragma MCP and `gh`.
 
 ## Decision
 

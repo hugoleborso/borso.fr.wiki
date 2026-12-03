@@ -14,7 +14,7 @@ triggers:
 
 # Testing on a phone from an agent session
 
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/bd45063e6c2e55651da156718217eff7f711e6ba/.claude/skills/visual-validation/SKILL.md)
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/29b29b814fc77465c867c1e2f2968abf087652b6/.claude/skills/visual-validation/SKILL.md)
 drives `agent-browser`, a desktop Chromium. Use it for the layout at 375 px, and
 use `scripts/phone.sh touch` when the question is about touch, because a
 viewport resize is not a device.
@@ -81,6 +81,13 @@ bar or a field lands under the keyboard or slides off the visible screen.
 Every app page now declares `interactive-widget=resizes-content`, and
 `scripts/check-viewport-follows-keyboard.sh` refuses a page without it. See
 [`../dantotsus/the-keyboard-shrank-a-screen-css-could-not-see.md`](dantotsus-the-keyboard-shrank-a-screen-css-could-not-see).
+
+Scrolling moves the screen too. Safari's toolbar collapses and expands while
+the page scrolls, and `dvh` follows it, so an element in the page's flow sized
+on `dvh` grows and shrinks under the thumb. Headless Chromium has no such
+toolbar, and `100svh` equals `100dvh` there (812 px at 375 × 812, measured on
+PR #458), so no pass here can show it. Use `svh` in the flow. See
+[`../dantotsus/a-poster-sized-on-the-toolbar-resized-at-every-scroll.md`](dantotsus-a-poster-sized-on-the-toolbar-resized-at-every-scroll).
 
 Safari honours it from iOS 27.3 (MDN browser-compat-data 8.1.9, read
 2026-11-15). Below that, only pragma copes, in JavaScript:
