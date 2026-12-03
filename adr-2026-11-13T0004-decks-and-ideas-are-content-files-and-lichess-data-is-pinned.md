@@ -105,7 +105,7 @@ It would be worth reversing if the operator wants to edit a deck inside the app,
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/f26fd07568ff1ab5ccdad25575694a845732828f/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows on move statistics, ideas, the Lichess pin and Lichess studies
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/f79eaf0a603fa9dff35724f75211fbc3a30827a9/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows on move statistics, ideas, the Lichess pin and Lichess studies
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/content/decks/` (new), `apps/borsouvertures/scripts/build-decks.ts`, `check-decks.ts`, `build-traps.ts`, `build-move-statistics.ts` (new), `apps/borsouvertures/scripts/build-openings.ts` (`LICHESS_COMMIT`)

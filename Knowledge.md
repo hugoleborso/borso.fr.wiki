@@ -78,6 +78,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [knowledge-github-mcp-pr-body-sanitizer](knowledge-github-mcp-pr-body-sanitizer)
 - [The GitHub OIDC `sub` claim depends on the trigger, not the workflow](knowledge-github-oidc-sub-claim-per-trigger)
 - [Scheduled workflows fire late, so never key a check on the cron time](knowledge-github-scheduled-workflows-fire-late)
+- [Headless Chromium has no push service](knowledge-headless-chromium-has-no-push-service)
 - [Hono's Lambda adapter base64-encodes `text/calendar`](knowledge-hono-lambda-base64-encodes-text-calendar)
 - [Hono's validator refuses malformed JSON before its hook runs](knowledge-hono-validator-refuses-malformed-json-before-its-hook)
 - [Three ways a mutant survives a test that looks like it covers it](knowledge-how-a-mutation-survivor-hides)

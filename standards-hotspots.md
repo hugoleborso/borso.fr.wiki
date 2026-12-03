@@ -19,13 +19,13 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `f26fd075`, from the last 400 commit(s) over 2132 tracked source file(s).
+Read at `f79eaf0a`, from the last 400 commit(s) over 2135 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `infra/cdk/src/index.ts` | 9 | unknown | follows no recorded pattern; the path does not say what the file is | 18 |
+| `infra/cdk/src/index.ts` | 10 | unknown | follows no recorded pattern; the path does not say what the file is | 20 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 15 | service | follows no recorded pattern | 15 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
@@ -51,7 +51,7 @@ Read at `f26fd075`, from the last 400 commit(s) over 2132 tracked source file(s)
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-159 more file(s) score above zero and are not shown.
+161 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -64,9 +64,9 @@ one.
 | setup | 38 | 77 |
 | core | 38 | 63 |
 | service | 6 | 25 |
+| unknown | 17 | 25 |
 | config | 21 | 24 |
 | entrypoint | 5 | 24 |
-| unknown | 17 | 24 |
 | types | 13 | 20 |
 | schema | 8 | 17 |
 | route | 8 | 16 |
