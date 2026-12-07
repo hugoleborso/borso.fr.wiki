@@ -235,6 +235,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The hook guarded every form but the documented one](dantotsus-the-hook-guarded-every-form-but-the-documented-one)
 - [The hook that installs the packages needed them to start](dantotsus-the-hook-that-installs-the-packages-needed-them-to-start)
 - [The hook that needed the install it was meant to run](dantotsus-the-hook-that-needed-the-install-it-was-meant-to-run)
+- [The hook that read timeout as the command](dantotsus-the-hook-that-read-timeout-as-the-command)
 - [The hook that refused the page explaining it](dantotsus-the-hook-that-refused-the-page-explaining-it)
 - [The hook that was missing from its own contract](dantotsus-the-hook-that-was-missing-from-its-own-contract)
 - [The hook that watched only the agents](dantotsus-the-hook-that-watched-only-the-agents)

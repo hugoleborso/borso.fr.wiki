@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `f2147041`, from the last 400 commit(s) over 2135 tracked source file(s).
+Read at `c4b0ef06`, from the last 400 commit(s) over 2135 tracked source file(s).
 
 ## The files
 
@@ -28,16 +28,16 @@ Read at `f2147041`, from the last 400 commit(s) over 2135 tracked source file(s)
 | `infra/cdk/src/index.ts` | 10 | unknown | follows no recorded pattern; the path does not say what the file is | 20 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 14 | service | follows no recorded pattern | 14 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
-| `apps/pragma/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
 | `apps/talos/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
-| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 7 | route | follows no recorded pattern | 7 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 7 | setup | follows no recorded pattern | 7 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
+| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 6 | route | follows no recorded pattern | 6 |
 | `apps/pragma/vite.config.ts` | 6 | config | follows no recorded pattern | 6 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
@@ -65,9 +65,9 @@ one.
 | core | 38 | 62 |
 | unknown | 17 | 25 |
 | config | 21 | 24 |
-| entrypoint | 5 | 24 |
 | service | 6 | 24 |
+| entrypoint | 5 | 23 |
 | types | 13 | 20 |
 | schema | 8 | 17 |
-| route | 8 | 16 |
 | atom | 11 | 15 |
+| route | 8 | 15 |
