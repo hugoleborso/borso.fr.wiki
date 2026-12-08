@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2188 source file(s).
+Read from 2184 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -22,7 +22,7 @@ Read from 2188 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 30 | `apps/borsouvertures/site/src/components/atoms/board-gesture.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-interaction.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-mark.utils.ts` |
+| kebab | 29 | `apps/borsouvertures/site/src/components/atoms/board-gesture.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-interaction.utils.ts`, `apps/borsouvertures/site/src/components/atoms/board-mark.utils.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
@@ -31,7 +31,7 @@ Read from 2188 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 138 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
+| pascal | 137 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 2188 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 97 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| kebab | 96 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -114,7 +114,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 509 |
+| `.core.ts` | 508 |
 | `.utils.ts` | 158 |
 | `.service.ts` | 104 |
 | `.adapter.ts` | 97 |
@@ -129,7 +129,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.types.ts` | 30 |
 | `.middleware.ts` | 29 |
 | `.store.ts` | 18 |
-| `.variants.ts` | 16 |
+| `.variants.ts` | 15 |
 | `.client.ts` | 9 |
 | `.dev.ts` | 6 |
 | `.websocket.ts` | 3 |
