@@ -95,7 +95,7 @@ It would be worth reversing if a patch release changes scheduling output, if `sr
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/52ba4fa1ea34a4f5708b9d4b501b42a586759473/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows "How is a review graded?" and "What is the event and sync shape?"
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/951bad1e02fdbc8e13eab95bcd29bd9a7b6fdc77/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows "How is a review graded?" and "What is the event and sync shape?"
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/site/src/review/scheduler.core.ts` (new), `apps/borsouvertures/package.json`
