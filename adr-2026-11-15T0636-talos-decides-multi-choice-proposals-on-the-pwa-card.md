@@ -124,7 +124,7 @@ None of the options unlocks call history, iMessage or WhatsApp. [`CXCallObserver
 
 ## Implementation pointers
 
-- Spec: [`docs/features/talos/multi-choice-proposals/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/c4b0ef061ee4f1a59657cce211d689a57ebb11a5/docs/features/talos/multi-choice-proposals/spec/spec.md).
+- Spec: [`docs/features/talos/multi-choice-proposals/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/62e7cbb7c575ea2a49b5aed7c28d2181875464b9/docs/features/talos/multi-choice-proposals/spec/spec.md).
 - Plan: none.
 - Commit: stamped by `/after-task-kaizen` on merge.
 - Files: `apps/talos/domain/proposal.core.ts`, `apps/talos/api/src/proposals/`, `apps/talos/site/src/components/organisms/ProposalDecisionForm.tsx`, `apps/talos/CONTRAT.md`.

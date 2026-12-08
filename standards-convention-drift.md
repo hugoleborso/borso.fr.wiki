@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2135 source file(s).
+Read from 2159 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -31,7 +31,7 @@ Read from 2135 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 134 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
+| pascal | 137 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 2135 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 84 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| kebab | 89 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -103,7 +103,7 @@ Read from 2135 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 46 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 45 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,16 +114,16 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 490 |
+| `.core.ts` | 499 |
 | `.utils.ts` | 158 |
-| `.service.ts` | 100 |
+| `.service.ts` | 103 |
 | `.adapter.ts` | 96 |
-| `.controller.ts` | 84 |
+| `.controller.ts` | 87 |
 | `.schema.ts` | 61 |
+| `.queries.ts` | 60 |
 | `.setup.ts` | 57 |
-| `.queries.ts` | 56 |
 | `.repository.ts` | 56 |
-| `.hook.ts` | 47 |
+| `.hook.ts` | 46 |
 | `.config.ts` | 32 |
 | `.environment.ts` | 31 |
 | `.types.ts` | 30 |
