@@ -103,7 +103,7 @@ no shared process between the options call and the verify call.
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/20709e04b5d8724297886f0f1e4a3507d269b0cd/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
+- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/662538c4ea8e90ed194f68a15e77401f2bbb3687/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
 - Plan: `docs/features/pragma/member-accounts-and-setlist-voting/plan/plan.md`
 - Commit: pending
 - Files: `apps/pragma/api/src/auth/passkey.adapter.ts`,

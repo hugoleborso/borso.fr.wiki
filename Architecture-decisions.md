@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-08T1126: Screenshots live on an orphan branch per pull request, never on main](adr-2026-12-08T1126-screenshots-live-on-an-orphan-branch-per-pull-request)
 - [ADR-2026-11-29T1315: One generic shared package, admitted by two importing apps](adr-2026-11-29T1315-shared-package)
 - [ADR-2026-11-29T1244: talos is its own OAuth server, and consent takes a fresh passkey assertion](adr-2026-11-29T1244-talos-is-its-own-oauth-server-with-a-passkey-at-consent)
 - [ADR-2026-11-27T1426: Draw the visitor QR code with qrcode.react](adr-2026-11-27T1426-qr-code-library-for-visitor-qr)
