@@ -2,6 +2,7 @@
 
 Vendor surprises and reusable lessons. A hook prints the entry that applies.
 
+- [A canvas graph cannot be counted from the browser](knowledge-a-canvas-graph-cannot-be-counted-from-the-browser)
 - [A Claude connector's icon comes from its domain's favicon](knowledge-a-claude-connector-icon-comes-from-the-domain-favicon)
 - [A committed generator output needs a machine-read marker](knowledge-a-committed-generator-output-needs-a-machine-read-marker)
 - [A pull request with no checks at all is telling you it conflicts](knowledge-a-conflicted-pull-request-gets-no-checks)

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `62e7cbb7`, from the last 400 commit(s) over 2159 tracked source file(s).
+Read at `20709e04`, from the last 400 commit(s) over 2187 tracked source file(s).
 
 ## The files
 
@@ -29,19 +29,19 @@ Read at `62e7cbb7`, from the last 400 commit(s) over 2159 tracked source file(s)
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 14 | service | follows no recorded pattern | 14 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/pragma/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
-| `apps/talos/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
+| `apps/talos/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 8 | schema | follows no recorded pattern | 8 |
+| `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 7 | schema | follows no recorded pattern | 7 |
-| `apps/talos/site/src/screen-loaders.setup.ts` | 7 | setup | follows no recorded pattern | 7 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
-| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 6 | route | follows no recorded pattern | 6 |
 | `apps/pragma/vite.config.ts` | 6 | config | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/members/members.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
+| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 5 | route | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
@@ -51,7 +51,7 @@ Read at `62e7cbb7`, from the last 400 commit(s) over 2159 tracked source file(s)
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-159 more file(s) score above zero and are not shown.
+160 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 38 | 77 |
-| core | 38 | 62 |
+| setup | 38 | 78 |
+| core | 38 | 64 |
 | unknown | 17 | 25 |
 | config | 21 | 24 |
+| entrypoint | 5 | 24 |
 | service | 6 | 24 |
-| entrypoint | 5 | 23 |
 | types | 13 | 20 |
-| schema | 8 | 18 |
+| schema | 8 | 19 |
 | atom | 11 | 15 |
-| route | 8 | 15 |
+| route | 8 | 14 |
