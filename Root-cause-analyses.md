@@ -335,6 +335,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The warning about `test:e2e --` could not match `test:e2e`](dantotsus-the-trigger-that-could-not-match-test-e2e)
 - [The typecheck that ran on modules nobody installed](dantotsus-the-typecheck-that-ran-on-modules-nobody-installed)
 - [The union merge only this checkout could see](dantotsus-the-union-merge-only-this-checkout-could-see)
+- [The validator briefs the worktree guard refused](dantotsus-the-validator-briefs-the-worktree-guard-refused)
 - [The validator opened a checkout holding only the plan](dantotsus-the-validator-opened-a-checkout-holding-only-the-plan)
 - [The variable the workflow set to nothing](dantotsus-the-variable-the-workflow-set-to-nothing)
 - [The workspace name that was never checked](dantotsus-the-workspace-name-that-was-never-checked)

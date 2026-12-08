@@ -54,13 +54,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/662538c4ea8e90ed194f68a15e77401f2bbb3687/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/2d3f790e1fb639cb6781f3d1b276ad07eb6eca75/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/662538c4ea8e90ed194f68a15e77401f2bbb3687/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/2d3f790e1fb639cb6781f3d1b276ad07eb6eca75/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -86,6 +86,12 @@ desktop sidebar no longer catches a tap meant for the tab bar. A selector that
 matches only hidden elements fails with `no visible element matches`. A button
 or a lyric line with no selector of its own is aimed at as `text=<name>`, the
 innermost visible element whose `aria-label` or text is exactly that name.
+"Text" is the raw `textContent`, not the accessible name a snapshot prints:
+on PR #465 a row the snapshot named « Colette Marchand 100 j » matched only
+as `text=Colette Marchand100 j`. A toast that leaves after a few seconds can
+be gone before the next `phone.sh` call taps it, as the undo toast of PR #465
+was. Run the action and the tap from one script file, so no model turn sits
+between them.
 Two validators of PR #380 tagged elements with data attributes at runtime
 before this existed.
 
