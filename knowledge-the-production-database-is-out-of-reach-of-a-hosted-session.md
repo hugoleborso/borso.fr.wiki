@@ -142,7 +142,7 @@ so a human or the read path above owns that line.
 
 ## Related
 
-- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/33471cf7fae8750e408db637ff6d385c0b93f15a/scripts/dsql-shell.sh) now requires `APP`;
+- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/44913ef880ab570f868db57281122644f9cb17ac/scripts/dsql-shell.sh) now requires `APP`;
   see [`the-database-shell-that-opened-the-other-app.md`](dantotsus-the-database-shell-that-opened-the-other-app).
 - [`aws-dsql-cli-token-flag-name.md`](knowledge-aws-dsql-cli-token-flag-name) for the
   token command's flag.

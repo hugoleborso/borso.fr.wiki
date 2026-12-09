@@ -195,6 +195,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The hook knew the branch conflicted, and let the push through anyway](dantotsus-the-conflict-warning-that-spoke-after-the-push)
 - [The connection parameter no mock could refuse](dantotsus-the-connection-parameter-no-mock-could-refuse)
 - [The coverage gate a wrong comment kept in CI](dantotsus-the-coverage-gate-a-wrong-comment-kept-in-ci)
+- [The create-button question that held a finished PR](dantotsus-the-create-button-question-that-held-a-finished-pr)
 - [The dark theme written twice drifted](dantotsus-the-dark-theme-written-twice-drifted)
 - [The database shell that opened the other app](dantotsus-the-database-shell-that-opened-the-other-app)
 - [The database span the bundle could not emit](dantotsus-the-database-span-the-bundle-could-not-emit)

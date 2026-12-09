@@ -54,13 +54,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/33471cf7fae8750e408db637ff6d385c0b93f15a/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/44913ef880ab570f868db57281122644f9cb17ac/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/33471cf7fae8750e408db637ff6d385c0b93f15a/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/44913ef880ab570f868db57281122644f9cb17ac/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the

@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2190 source file(s).
+Read from 2183 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -85,7 +85,7 @@ Read from 2190 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 222 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
+| the suffix names the layer | 220 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
 | nothing in the name says | 8 | `apps/borsouvertures/scripts/build-openings.ts`, `apps/borsouvertures/site/src/config/openingsCacheVersion.ts`, `apps/borsouvertures/site/src/openings/loadOpenings.ts` |
 
 ## Does a file in last-loop-lepin say which layer it is in?
@@ -94,7 +94,7 @@ Read from 2190 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 176 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
+| the suffix names the layer | 174 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
 | nothing in the name says | 6 | `apps/last-loop-lepin/site/src/clock-store.ts`, `apps/last-loop-lepin/site/src/lib/api-error.ts`, `apps/last-loop-lepin/site/src/lib/api.ts` |
 
 ## How does a module that exports a hook say so in its name?
@@ -114,7 +114,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 510 |
+| `.core.ts` | 507 |
 | `.utils.ts` | 158 |
 | `.service.ts` | 105 |
 | `.adapter.ts` | 97 |
@@ -125,9 +125,9 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.setup.ts` | 57 |
 | `.hook.ts` | 49 |
 | `.config.ts` | 32 |
-| `.environment.ts` | 31 |
 | `.types.ts` | 30 |
 | `.middleware.ts` | 29 |
+| `.environment.ts` | 27 |
 | `.store.ts` | 18 |
 | `.variants.ts` | 15 |
 | `.client.ts` | 9 |

@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `33471cf7`, from the last 400 commit(s).
+Read at `44913ef8`, from the last 400 commit(s).
 
 10 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -52,9 +52,4 @@ together.
 
 ## Coupled, and connected
 
-Expected, and here for contrast: this is what coupling looks like when the
-graph already admits to it.
-
-| File | Changes with | Degree | Shared | Their commits |
-| --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 20% | 4 | 9 / 15 |
+No pair with an import path between them changes together often.

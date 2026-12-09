@@ -13,7 +13,7 @@ of them, and is the first place to look when the same bug appears twice.
 A dantotsu opts in by naming the pattern in its front matter, as
 `blueprints: [some-id]`. Most defects implicate no pattern and name none.
 
-Read from 370 dantotsu(s).
+Read from 371 dantotsu(s).
 
 Ordered by exposure, which is followers times defects.
 
@@ -26,7 +26,7 @@ Ordered by exposure, which is followers times defects.
 | `repository-query` — Repository Query | 42 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
 | `test-cdk-synth` — Construct Synthesis Test | 25 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 12 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
-| `core-lookup-table` — Core Lookup Table | 18 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
+| `core-lookup-table` — Core Lookup Table | 19 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
 | `repository-idempotent-upsert` — Repository Idempotent Upsert | 16 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
 | `core-form-schema` — Core Form Schema And Payload | 9 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `test-artifact-audit` — Test Artifact Audit | 8 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
