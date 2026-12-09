@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `951bad1e`, from the last 400 commit(s) over 2184 tracked source file(s).
+Read at `6ac8960e`, from the last 400 commit(s) over 2189 tracked source file(s).
 
 ## The files
 
@@ -28,10 +28,10 @@ Read at `951bad1e`, from the last 400 commit(s) over 2184 tracked source file(s)
 | `infra/cdk/src/index.ts` | 10 | unknown | follows no recorded pattern; the path does not say what the file is | 20 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 14 | service | follows no recorded pattern | 14 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
-| `apps/pragma/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
-| `apps/talos/site/src/App.tsx` | 10 | entrypoint | follows no recorded pattern | 10 |
+| `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 9 | schema | follows no recorded pattern | 9 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 8 | schema | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
@@ -45,11 +45,11 @@ Read at `951bad1e`, from the last 400 commit(s) over 2184 tracked source file(s)
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
+| `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/site/src/lib/press-gesture.hook.ts` | 4 | hook | follows no recorded pattern | 4 |
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
 160 more file(s) score above zero and are not shown.
 
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 38 | 78 |
-| core | 38 | 64 |
+| core | 38 | 65 |
 | unknown | 17 | 25 |
 | config | 21 | 24 |
 | entrypoint | 5 | 24 |
 | service | 6 | 24 |
+| schema | 8 | 20 |
 | types | 13 | 20 |
-| schema | 8 | 19 |
 | atom | 11 | 15 |
 | route | 8 | 14 |

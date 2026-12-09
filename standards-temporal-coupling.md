@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `951bad1e`, from the last 400 commit(s).
+Read at `6ac8960e`, from the last 400 commit(s).
 
 10 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -34,21 +34,21 @@ together.
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
 | `apps/borso-fr/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 80% | 4 | 4 / 5 |
+| `apps/borso-fr/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 80% | 4 | 4 / 5 |
 | `apps/banana-rush/vitest.config.ts` | `apps/borso-fr/vitest.config.ts` | 67% | 4 | 6 / 4 |
-| `apps/borso-fr/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 67% | 4 | 4 / 6 |
+| `apps/borsouvertures/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 67% | 4 | 5 / 5 |
 | `apps/banana-rush/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 57% | 4 | 6 / 5 |
-| `apps/borsouvertures/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 57% | 4 | 5 / 6 |
-| `apps/banana-rush/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 50% | 4 | 6 / 6 |
+| `apps/banana-rush/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 57% | 4 | 6 / 5 |
 | `apps/borso-fr/vitest.config.ts` | `apps/talos/vitest.config.ts` | 50% | 4 | 4 / 8 |
 | `apps/borsouvertures/vitest.config.ts` | `apps/talos/vitest.config.ts` | 44% | 4 | 5 / 8 |
+| `apps/last-loop-lepin/vitest.config.ts` | `apps/talos/vitest.config.ts` | 44% | 4 | 5 / 8 |
 | `apps/banana-rush/vitest.config.ts` | `apps/talos/vitest.config.ts` | 40% | 4 | 6 / 8 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/talos/vitest.config.ts` | 40% | 4 | 6 / 8 |
 | `apps/pragma/site/src/routes/catalog/SongScenePage.tsx` | `apps/pragma/site/src/routes/setlists/SetlistScenePage.tsx` | 36% | 4 | 6 / 9 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 31% | 5 | 6 / 15 |
-| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 28% | 5 | 15 / 8 |
-| `apps/borso-fr/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 27% | 4 | 4 / 15 |
-| `apps/borsouvertures/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 25% | 4 | 5 / 15 |
-| `apps/banana-rush/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 24% | 4 | 6 / 15 |
+| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 29% | 5 | 14 / 8 |
+| `apps/borso-fr/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 29% | 4 | 4 / 14 |
+| `apps/borsouvertures/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 27% | 4 | 5 / 14 |
+| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 27% | 4 | 5 / 14 |
+| `apps/banana-rush/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 25% | 4 | 6 / 14 |
 
 ## Coupled, and connected
 
@@ -57,4 +57,4 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 19% | 4 | 9 / 16 |
+| `apps/pragma/site/src/components/organisms/SetlistEntriesList.tsx` | `apps/pragma/site/src/components/organisms/SetlistEntryRow.tsx` | 20% | 4 | 9 / 15 |
