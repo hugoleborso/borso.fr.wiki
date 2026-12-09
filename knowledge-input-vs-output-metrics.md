@@ -71,8 +71,8 @@ test's path in the spec beside the metric. The validator then runs one test.
 
 ## Where this is enforced
 
-- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/1896466d627175b41b267458d88ea132ed8e9a0c/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
-- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/1896466d627175b41b267458d88ea132ed8e9a0c/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
+- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/33471cf7fae8750e408db637ff6d385c0b93f15a/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
+- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/33471cf7fae8750e408db637ff6d385c0b93f15a/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
 - The `specification` skill's step-12 inconsistency sweep flags any "measurable objective" that
   reads like an output metric without a paired input metric.
 

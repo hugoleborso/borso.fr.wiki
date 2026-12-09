@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `1896466d`, from the last 400 commit(s) over 2190 tracked source file(s).
+Read at `33471cf7`, from the last 400 commit(s) over 2190 tracked source file(s).
 
 ## The files
 
@@ -40,9 +40,9 @@ Read at `1896466d`, from the last 400 commit(s) over 2190 tracked source file(s)
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/vite.config.ts` | 6 | config | follows no recorded pattern | 6 |
 | `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
-| `apps/pragma/api/src/members/members.schema.ts` | 5 | schema | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 5 | route | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
+| `apps/pragma/api/src/members/members.schema.ts` | 4 | schema | follows no recorded pattern | 4 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
@@ -67,7 +67,7 @@ one.
 | config | 21 | 24 |
 | entrypoint | 5 | 24 |
 | service | 6 | 24 |
-| schema | 8 | 20 |
 | types | 13 | 20 |
+| schema | 8 | 18 |
 | atom | 11 | 15 |
 | route | 8 | 14 |
