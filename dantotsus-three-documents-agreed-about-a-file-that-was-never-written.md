@@ -17,8 +17,8 @@ weak-point: prose-stands-in-for-a-check
 
 ## User impact
 
-`CLAUDE.md`, the [`/feature-pipeline` contract](https://github.com/hugoleborso/borso.fr/blob/44913ef880ab570f868db57281122644f9cb17ac/.claude/commands/feature-pipeline.md)
-and the [orchestrator standard](https://github.com/hugoleborso/borso.fr/blob/44913ef880ab570f868db57281122644f9cb17ac/.claude/skills/tech-lead-orchestrator/standard.md)
+`CLAUDE.md`, the [`/feature-pipeline` contract](https://github.com/hugoleborso/borso.fr/blob/4269f4d7feab197268f8ac57ee9a8d9480e32125/.claude/commands/feature-pipeline.md)
+and the [orchestrator standard](https://github.com/hugoleborso/borso.fr/blob/4269f4d7feab197268f8ac57ee9a8d9480e32125/.claude/skills/tech-lead-orchestrator/standard.md)
 each stated, in the present tense, that the feature pipeline's Dynamic
 Workflow lives at `.claude/workflows/feature-pipeline.js`. Neither the folder
 nor the file existed. An agent told to open it found nothing, then had to

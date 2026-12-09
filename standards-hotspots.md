@@ -19,13 +19,13 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `44913ef8`, from the last 400 commit(s) over 2183 tracked source file(s).
+Read at `4269f4d7`, from the last 400 commit(s) over 2183 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `infra/cdk/src/index.ts` | 10 | unknown | follows no recorded pattern; the path does not say what the file is | 20 |
+| `infra/cdk/src/index.ts` | 9 | unknown | follows no recorded pattern; the path does not say what the file is | 18 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 13 | service | follows no recorded pattern | 13 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
@@ -51,7 +51,7 @@ Read at `44913ef8`, from the last 400 commit(s) over 2183 tracked source file(s)
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-160 more file(s) score above zero and are not shown.
+154 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 38 | 78 |
-| core | 38 | 65 |
-| unknown | 17 | 25 |
-| config | 21 | 24 |
+| setup | 38 | 77 |
+| core | 38 | 62 |
 | entrypoint | 5 | 24 |
+| unknown | 17 | 24 |
 | service | 6 | 23 |
-| types | 13 | 20 |
-| schema | 8 | 18 |
+| config | 21 | 21 |
+| types | 13 | 19 |
+| schema | 8 | 17 |
 | atom | 11 | 15 |
 | route | 8 | 14 |

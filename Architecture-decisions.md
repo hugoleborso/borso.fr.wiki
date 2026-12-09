@@ -3,6 +3,7 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-09T1308: pragma previews clone concert posters and read them from the production uploads bucket](adr-2026-12-09T1308-pragma-previews-clone-posters-and-read-them-from-production)
 - [ADR-2026-12-08T1137: A shared test helper counts toward admission to the shared package](adr-2026-12-08T1137-shared-test-helpers-count-toward-admission)
 - [ADR-2026-12-08T1126: Screenshots live on an orphan branch per pull request, never on main](adr-2026-12-08T1126-screenshots-live-on-an-orphan-branch-per-pull-request)
 - [ADR-2026-11-29T1315: One generic shared package, admitted by two importing apps](adr-2026-11-29T1315-shared-package)
