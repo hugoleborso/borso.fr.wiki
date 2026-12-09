@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2189 source file(s).
+Read from 2190 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -49,7 +49,7 @@ Read from 2189 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 96 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts`, `apps/borsouvertures/site/src/components/organisms/screen.types.ts` |
+| kebab | 97 | `apps/borso-fr/site/src/components/organisms/galaxy-clock.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-context.core.ts`, `apps/borso-fr/site/src/components/organisms/galaxy-shaders.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -76,7 +76,7 @@ Read from 2189 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 63 | `apps/borso-fr/bin/app.ts`, `apps/borso-fr/site/src/art/mondrian/animation.core.ts`, `apps/borso-fr/site/src/art/mondrian/keyboard.utils.ts` |
+| the suffix names the layer | 64 | `apps/borso-fr/bin/app.ts`, `apps/borso-fr/site/src/art/mondrian/animation.core.ts`, `apps/borso-fr/site/src/art/mondrian/keyboard.utils.ts` |
 | nothing in the name says | 14 | `apps/borso-fr/site/src/12-travaux/App.tsx`, `apps/borso-fr/site/src/12-travaux/main.tsx`, `apps/borso-fr/site/src/art/mondrian/App.tsx` |
 
 ## Does a file in borsouvertures say which layer it is in?
@@ -114,7 +114,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 509 |
+| `.core.ts` | 510 |
 | `.utils.ts` | 158 |
 | `.service.ts` | 105 |
 | `.adapter.ts` | 97 |
