@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `c3da6aae`, from the last 400 commit(s) over 2183 tracked source file(s).
+Read at `42ad07e3`, from the last 400 commit(s) over 2183 tracked source file(s).
 
 ## The files
 
