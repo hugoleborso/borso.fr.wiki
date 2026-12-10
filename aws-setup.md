@@ -206,7 +206,7 @@ The user was created by hand, because it holds the access key every hosted sessi
 stack that owned it could delete that key. Its two AWS managed policies, `ReadOnlyAccess` and
 `job-function/ViewOnlyAccess`, are attached by hand too. Everything else it may or may not do
 is owned by the `borso-shared` stack, in
-[`infra/shared/lib/agent-read-only-user.ts`](https://github.com/hugoleborso/borso.fr/blob/2377dac9fb9805d14e6e0f5ecd30159a41d722e5/infra/shared/lib/agent-read-only-user.ts):
+[`infra/shared/lib/agent-read-only-user.ts`](https://github.com/hugoleborso/borso.fr/blob/f45e3ab9888bc6bfdc8c8e0aae9073d71526fd0e/infra/shared/lib/agent-read-only-user.ts):
 
 | Policy | Kind | What it does |
 | --- | --- | --- |

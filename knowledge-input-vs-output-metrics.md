@@ -69,10 +69,24 @@ When a metric names production data, copy the rows it needs into a fixture of
 the pure function's test, with a test named after the metric, and write that
 test's path in the spec beside the metric. The validator then runs one test.
 
+## A cleanup's output is what the reader opens
+
+PR #478 set out to make the `INVARIANTS.md` files readable without the code.
+The session reported the rule text halved, 170,862 to 91,655 characters. That
+was an input. The operator measured the output, the files he opens, and they
+had grown from 4,033 to 4,597 lines, because 463 new `Held by` lines with
+full paths and 1,084 blank lines came with the shorter rules (measured by the
+session at his question). His next look was the PR's diff stat, +3,964 −3,047,
+three lines per rule. Two more commits brought the files to 3,447 lines.
+
+For a change meant to shrink what someone reads, write the output metric as
+that person measures it: `wc -l` and `wc -c` of the whole files, and the pull
+request's diff stat. Report it before any figure about a part of the file.
+
 ## Where this is enforced
 
-- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/2377dac9fb9805d14e6e0f5ecd30159a41d722e5/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
-- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/2377dac9fb9805d14e6e0f5ecd30159a41d722e5/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
+- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/f45e3ab9888bc6bfdc8c8e0aae9073d71526fd0e/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
+- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/f45e3ab9888bc6bfdc8c8e0aae9073d71526fd0e/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
 - The `specification` skill's step-12 inconsistency sweep flags any "measurable objective" that
   reads like an output metric without a paired input metric.
 
