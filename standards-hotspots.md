@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `1dd19c69`, from the last 400 commit(s) over 2183 tracked source file(s).
+Read at `d8c1c64f`, from the last 400 commit(s) over 2183 tracked source file(s).
 
 ## The files
 
@@ -29,8 +29,8 @@ Read at `1dd19c69`, from the last 400 commit(s) over 2183 tracked source file(s)
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 13 | service | follows no recorded pattern | 13 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 10 | schema | follows no recorded pattern | 10 |
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 9 | schema | follows no recorded pattern | 9 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 38 | 76 |
-| core | 38 | 61 |
+| core | 38 | 62 |
 | unknown | 17 | 25 |
 | entrypoint | 5 | 23 |
 | service | 6 | 23 |
 | config | 21 | 20 |
 | types | 13 | 19 |
-| schema | 8 | 17 |
+| schema | 8 | 18 |
 | atom | 11 | 15 |
 | route | 8 | 14 |
