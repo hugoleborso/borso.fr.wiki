@@ -89,6 +89,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Hono's Lambda adapter base64-encodes `text/calendar`](knowledge-hono-lambda-base64-encodes-text-calendar)
 - [Hono's validator refuses malformed JSON before its hook runs](knowledge-hono-validator-refuses-malformed-json-before-its-hook)
 - [Three ways a mutant survives a test that looks like it covers it](knowledge-how-a-mutation-survivor-hides)
+- [i18next 27 types each key of `t()`](knowledge-i18next-27-types-each-key-of-t)
 - [An IAM user's inline policies share one 2048-character budget](knowledge-iam-inline-user-policies-share-one-2048-character-budget)
 - [ical.js relates exceptions without checking the UID](knowledge-ical-js-relates-exceptions-without-checking-the-uid)
 - [`import.meta.url` under jsdom resolves relative URLs against the page](knowledge-import-meta-url-under-jsdom-is-not-a-file-url)
