@@ -8,7 +8,7 @@ triggers:
 ---
 
 _Earlier versions of this entry catalogued three patterns
-(`<details>` stripped, `![alt](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/url)` wrapped in backticks,
+(`<details>` stripped, `![alt](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/url)` wrapped in backticks,
 pseudo-HTML in backticks stripped) as if they were stable
 sanitizer behaviour. **Those claims could not be reproduced** —
 PR #26 was opened from the same harness with literal
@@ -22,14 +22,14 @@ remote-execution harness today._
 
 ## Images reach a pull request through a workflow, not through the MCP server
 
-_Verified 2026-10-28._ `mcp__github__add_issue_comment` stores `![alt](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/url)` as
-`[alt](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/url)`: it drops the `!`, so the comment shows a link where the image
+_Verified 2026-10-28._ `mcp__github__add_issue_comment` stores `![alt](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/url)` as
+`[alt](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/url)`: it drops the `!`, so the comment shows a link where the image
 should be. Together with the body behaviour in the table further down, that
 leaves no MCP call that puts an image in front of a reviewer.
 
 A comment written by a GitHub Actions workflow with `GITHUB_TOKEN` never passes
 through the MCP server, so its markdown is stored as written and its images
-render. [`.github/workflows/screenshots.yml`](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/.github/workflows/screenshots.yml)
+render. [`.github/workflows/screenshots.yml`](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/.github/workflows/screenshots.yml)
 uses that: it lists `screenshots/pr-N/` in the previews bucket and keeps one
 sticky comment headed *Screenshots* with the images inline. `/open-pr` step 5b
 dispatches it with `ref: main` right after uploading, and every push refreshes
@@ -61,7 +61,7 @@ Two cheap loops:
 Concrete reference points as of 2026-05-20:
 
 - PR #26 (`claude/pragma-erp-specification-…`) — stored body
-  contains `<details>` / `<summary>` blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/url)`
+  contains `<details>` / `<summary>` blocks and `![alt](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/url)`
   markdown images. Both render correctly on GitHub. Use this
   PR as the control sample when adding a new claim.
 
@@ -208,7 +208,7 @@ rather than left to the writer; see
 3. **Read the stored body back** after posting anything long and
    labelled, and repair it — the round-trip loop above, one call.
 
-_`<details>` has since been re-tested; see the section above. `![alt](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/url)`
+_`<details>` has since been re-tested; see the section above. `![alt](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/url)`
 was untested until 2026-08-18, when the probe below answered it._
 
 ## What the sanitizer does to each form (probed 2026-08-18, PR #60)
@@ -221,11 +221,11 @@ came back defused:
 | Written | Stored | Renders as |
 | --- | --- | --- |
 | `<img src="…" width="300">` | `<img width="300">` | nothing — an empty tag |
-| `![alt](https://github.com/hugoleborso/borso.fr/raw/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/…/shot.png)` | `![alt](` + backtick-wrapped URL | code, not an image |
-| `[text](https://github.com/hugoleborso/borso.fr/raw/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/…/shot.png)` | same backtick wrap | code, not a link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/…/tree/<sha>/dir)` | unchanged | a working link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/…/blob/<sha>/CLAUDE.md)` | unchanged | a working link |
-| `[text](https://github.com/hugoleborso/borso.fr/blob/f90603e3f27b23b7eb7c9d241f823dec54bbcaa7/docs/knowledge/…/commit/<40-hex-sha>)` | unchanged | a working link |
+| `![alt](https://github.com/hugoleborso/borso.fr/raw/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/…/shot.png)` | `![alt](` + backtick-wrapped URL | code, not an image |
+| `[text](https://github.com/hugoleborso/borso.fr/raw/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/…/shot.png)` | same backtick wrap | code, not a link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/…/tree/<sha>/dir)` | unchanged | a working link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/…/blob/<sha>/CLAUDE.md)` | unchanged | a working link |
+| `[text](https://github.com/hugoleborso/borso.fr/blob/4833a8d1ae01f2e871f3a1dd9cba9daec3462b15/docs/knowledge/…/commit/<40-hex-sha>)` | unchanged | a working link |
 | `<https://host/path>` | removed entirely | nothing |
 | `<details>` / `<summary>` | removed, contents kept | a flattened section |
 
