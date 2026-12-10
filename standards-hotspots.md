@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `6c99dbc8`, from the last 400 commit(s) over 2183 tracked source file(s).
+Read at `f90603e3`, from the last 400 commit(s) over 2183 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `6c99dbc8`, from the last 400 commit(s) over 2183 tracked source file(s)
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-155 more file(s) score above zero and are not shown.
+153 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,12 +61,12 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 38 | 77 |
+| setup | 38 | 76 |
 | core | 38 | 61 |
 | unknown | 17 | 25 |
-| entrypoint | 5 | 24 |
+| entrypoint | 5 | 23 |
 | service | 6 | 23 |
-| config | 21 | 21 |
+| config | 21 | 20 |
 | types | 13 | 19 |
 | schema | 8 | 17 |
 | atom | 11 | 15 |

@@ -85,6 +85,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [An empty TMPDIR wrote to the root](dantotsus-an-empty-tmpdir-wrote-to-the-root)
 - [An hour clipped by a page that could not scroll sideways](dantotsus-an-hour-clipped-by-a-page-that-could-not-scroll-sideways)
 - [An index build nobody waited for](dantotsus-an-index-build-nobody-waited-for)
+- [An invariant held by a test narrower than the rule](dantotsus-an-invariant-held-by-a-narrower-test)
 - [An undefined custom property paints black, and nothing about black says "undefined"](dantotsus-an-undefined-custom-property-paints-black)
 - [A download button opened the SPA's 404 page while the API said 200](dantotsus-api-anchor-must-use-api-url-on-preview)
 - [Asked the operator to test a preview](dantotsus-asked-the-operator-to-test-a-preview)
