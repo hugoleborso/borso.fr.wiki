@@ -185,6 +185,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The band reopened its app on the fan page](dantotsus-the-band-reopened-its-app-on-the-fan-page)
 - [The blocklist that was empty because nothing was deployed](dantotsus-the-blocklist-that-was-empty-because-nothing-was-deployed)
 - [The blueprint that mandated the refetch that undid it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it)
+- [The body we posted was not the file we checked](dantotsus-the-body-we-posted-was-not-the-file-we-checked)
 - [The boundary a sentence held and a copy crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed)
 - [The brief that rewrote the spec in class names](dantotsus-the-brief-that-rewrote-the-spec-in-class-names)
 - [The brief that sent validation round the hook](dantotsus-the-brief-that-sent-validation-round-the-hook)
