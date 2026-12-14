@@ -29,7 +29,7 @@ single test executes.
 
 ## Pattern — `scripts/local-postgres.sh`
 
-The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/6fb9b8f62d6799f9091191ba28ed77302e326956/scripts/local-postgres.sh):
+The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/6665772e2266626d4e36ba99fc1c7a92c2279f63/scripts/local-postgres.sh):
 a wrapper around the system `postgresql-16` package's `initdb` + `pg_ctl`
 that gives any app a sandbox-private cluster with **no Docker dependency**.
 

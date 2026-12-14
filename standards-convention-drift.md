@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2183 source file(s).
+Read from 2186 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -31,7 +31,7 @@ Read from 2183 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 137 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
+| pascal | 139 | `apps/banana-rush/site/src/components/atoms/BananaIcon.tsx`, `apps/banana-rush/site/src/components/atoms/Chip.tsx`, `apps/banana-rush/site/src/components/atoms/ChunkyButton.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
