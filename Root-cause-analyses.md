@@ -243,6 +243,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The header curl never asked permission for](dantotsus-the-header-curl-never-asked-permission-for)
 - [The hook checked links to files it declined to build](dantotsus-the-hook-checked-links-to-files-it-declined-to-build)
 - [The hook guarded every form but the documented one](dantotsus-the-hook-guarded-every-form-but-the-documented-one)
+- [The hook pointed to a skill that refused the tier](dantotsus-the-hook-pointed-to-a-skill-that-refused-the-tier)
 - [The hook that installs the packages needed them to start](dantotsus-the-hook-that-installs-the-packages-needed-them-to-start)
 - [The hook that needed the install it was meant to run](dantotsus-the-hook-that-needed-the-install-it-was-meant-to-run)
 - [The hook that read timeout as the command](dantotsus-the-hook-that-read-timeout-as-the-command)
