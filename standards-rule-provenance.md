@@ -20,7 +20,7 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-51 rule(s), read against 382 dantotsu(s).
+51 rule(s), read against 387 dantotsu(s).
 
 - 34 came from a defect that actually happened.
 - 17 were written from principle.
@@ -36,6 +36,7 @@ page puts it in the lower half.
 | `borso/no-api-anchor-in-site` | a defect | [api-anchor-must-use-api-url-on-preview](dantotsus-api-anchor-must-use-api-url-on-preview), [frontend-fetch-must-go-through-api-client](dantotsus-frontend-fetch-must-go-through-api-client) |
 | `borso/no-api-declaration-repeated-in-site` | a defect | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed), [the-invariant-test-read-a-file-stryker-was-rewriting](dantotsus-the-invariant-test-read-a-file-stryker-was-rewriting) |
 | `borso/no-api-import-in-site` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
+| `borso/no-browser-storage-outside-adapter` | a defect | [one-outdated-regular-emptied-the-whole-strip](dantotsus-one-outdated-regular-emptied-the-whole-strip), [the-write-time-lint-skipped-every-worktree-agent](dantotsus-the-write-time-lint-skipped-every-worktree-agent) |
 | `borso/no-scroll-container-on-main` | a defect | [the-rule-that-spoke-only-at-the-commit](dantotsus-the-rule-that-spoke-only-at-the-commit), [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
 | `borso/optimistic-mutation-declares-scope` | a defect | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online) |
 | `borso/test-file-has-sibling-source` | a defect | [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times), [two-copies-that-had-to-agree-and-nothing-made-them](dantotsus-two-copies-that-had-to-agree-and-nothing-made-them) |
@@ -43,7 +44,6 @@ page puts it in the lower half.
 | `borso/conditions-live-in-pure-functions` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
 | `borso/no-abbreviated-identifier` | a defect | [plan-code-quality-self-check-not-walked-at-write-time](dantotsus-plan-code-quality-self-check-not-walked-at-write-time) |
 | `borso/no-arbitrary-tailwind-value` | a defect | [a-filter-named-to-learn-failed-the-colour-test](dantotsus-a-filter-named-to-learn-failed-the-colour-test) |
-| `borso/no-browser-storage-outside-adapter` | a defect | [one-outdated-regular-emptied-the-whole-strip](dantotsus-one-outdated-regular-emptied-the-whole-strip) |
 | `borso/no-circle-in-non-uniform-svg` | a defect | [circle-went-oval-in-a-stretched-svg-again](dantotsus-circle-went-oval-in-a-stretched-svg-again) |
 | `borso/no-client-supplied-address-header` | a defect | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
 | `borso/no-component-css-imports` | a defect | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings) |
