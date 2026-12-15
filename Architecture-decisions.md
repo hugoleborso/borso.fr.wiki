@@ -3,6 +3,10 @@
 Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-11T1740: last-loop-lepin bibs are paid by bank transfer or Wero, behind a payment-method seam](adr-2026-12-11T1740-last-loop-lepin-bibs-are-paid-by-transfer-behind-a-payment-method-seam)
+- [ADR-2026-12-11T1739: The Web Push adapter moves to the shared package, and last-loop-lepin sends Web Push](adr-2026-12-11T1739-web-push-adapter-moves-to-the-shared-package)
+- [ADR-2026-12-11T1738: last-loop-lepin organisers sign in with Google only, and the shared PIN goes](adr-2026-12-11T1738-last-loop-lepin-organisers-sign-in-with-google-only)
+- [ADR-2026-12-11T1737: last-loop-lepin signs everyone in with Google Identity Services, checked by its own API](adr-2026-12-11T1737-last-loop-lepin-signs-in-with-google-identity-services)
 - [ADR-2026-12-09T1308: pragma previews clone concert posters and read them from the production uploads bucket](adr-2026-12-09T1308-pragma-previews-clone-posters-and-read-them-from-production)
 - [ADR-2026-12-08T1137: A shared test helper counts toward admission to the shared package](adr-2026-12-08T1137-shared-test-helpers-count-toward-admission)
 - [ADR-2026-12-08T1126: Screenshots live on an orphan branch per pull request, never on main](adr-2026-12-08T1126-screenshots-live-on-an-orphan-branch-per-pull-request)
