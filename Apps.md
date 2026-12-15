@@ -21,6 +21,7 @@ The README, vocabulary and contracts of each app under `apps/`.
 
 ## last-loop-lepin
 
+- [Credits](apps-last-loop-lepin-CREDITS)
 - [last-loop-lepin](apps-last-loop-lepin-README)
 - [Vocabulary — last-loop-lepin](apps-last-loop-lepin-VOCABULARY)
 
