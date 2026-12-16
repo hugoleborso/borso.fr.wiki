@@ -13,7 +13,7 @@ triggers:
 Two pull requests measured pragma's cold start, PR #293 and PR #298. Every
 trap below cost one wrong number or one lever that could not be judged. The
 measurements, the dead ends and the open leads are in
-[`../features/pragma/lambda-cold-start/findings.md`](https://github.com/hugoleborso/borso.fr/blob/9fa64999a30a2f0bd00c2e56de63d3c2e23bf65f/docs/features/pragma/lambda-cold-start/findings.md).
+[`../features/pragma/lambda-cold-start/findings.md`](https://github.com/hugoleborso/borso.fr/blob/ddc41e74d5411b66109a056cb39217e07d917af3/docs/features/pragma/lambda-cold-start/findings.md).
 Read its *Dead ends* before proposing a lever.
 
 ## How to get cold starts
