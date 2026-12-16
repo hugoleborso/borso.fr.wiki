@@ -56,6 +56,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A retry test that waited a fixed number of turns](dantotsus-a-retry-test-that-waited-a-fixed-number-of-turns)
 - [The brief said four files, the gate said five](dantotsus-a-review-brief-that-disagreed-with-its-own-gate)
 - [A revision after a passed review had no round](dantotsus-a-revision-after-a-passed-review-had-no-round)
+- [A rewritten brief the harness would not send](dantotsus-a-rewritten-brief-the-harness-would-not-send)
 - [A role that trusted a subject talos never sends](dantotsus-a-role-that-trusted-a-subject-talos-never-sends)
 - [A route in a mermaid node opened a parallelogram](dantotsus-a-route-in-a-mermaid-node-opened-a-parallelogram)
 - [A rule that forbade its own escape hatch from wrapping](dantotsus-a-rule-that-forbade-its-own-escape-hatch-from-wrapping)

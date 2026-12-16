@@ -36,7 +36,7 @@ in place once it is met.
 **A node's position is read off its path, never decided by a person.** Every
 source file in pragma ends in a suffix naming its layer, and the layer table
 lives in
-[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/d1a2652aae70aedce5ad857f9cf7deec216e96c0/.claude/skills/blueprint/blueprint-utils.ts),
+[`.claude/skills/blueprint/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/9fa64999a30a2f0bd00c2e56de63d3c2e23bf65f/.claude/skills/blueprint/blueprint-utils.ts),
 shared with the blueprint scripts so the two cannot disagree. Today every one
 of pragma's 243 source files resolves to a known layer, with none left over.
 
@@ -244,7 +244,7 @@ An untagged file is cross-cutting by default, which is why `atoms/`, the
 generic molecules, `lib/`, `i18n/` and `sw/` still read as themselves.
 
 The manifest is
-[`scripts/architecture/pragma.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/d1a2652aae70aedce5ad857f9cf7deec216e96c0/scripts/architecture/manifests/pragma.manifest.ts):
+[`scripts/architecture/pragma.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/9fa64999a30a2f0bd00c2e56de63d3c2e23bf65f/scripts/architecture/manifests/pragma.manifest.ts):
 actors, containers and external systems, which no single source file owns.
 
 ## Blueprints in the diagram
@@ -258,7 +258,7 @@ of its own now that the standards have theirs.
 
 ## On a pull request
 
-[`.github/workflows/architecture.yml`](https://github.com/hugoleborso/borso.fr/blob/d1a2652aae70aedce5ad857f9cf7deec216e96c0/.github/workflows/architecture.yml),
+[`.github/workflows/architecture.yml`](https://github.com/hugoleborso/borso.fr/blob/9fa64999a30a2f0bd00c2e56de63d3c2e23bf65f/.github/workflows/architecture.yml),
 dispatched with the pull request's number, builds the model twice, for the merge base and for the head, and reports what
 moved: routes added or removed, routes reaching a table or an external system
 they did not reach before, routes that lost their last caller, files that
@@ -320,7 +320,7 @@ compared against, and a delta on each total. Opening a changed file shows its
 diff first and the whole file behind one click, because reading ninety lines of
 final source to find the six that moved is the work the page exists to remove.
 
-[`pages.yml`](https://github.com/hugoleborso/borso.fr/blob/d1a2652aae70aedce5ad857f9cf7deec216e96c0/.github/workflows/pages.yml) publishes the maps to GitHub
+[`pages.yml`](https://github.com/hugoleborso/borso.fr/blob/9fa64999a30a2f0bd00c2e56de63d3c2e23bf65f/.github/workflows/pages.yml) publishes the maps to GitHub
 Pages when the `architecture` workflow is dispatched without a pull request, or
 when `pages.yml` itself is dispatched with `maps` set, so a link opens the map
 instead of downloading an artifact. A push to `main` publishes the reports only,
