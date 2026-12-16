@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `6353f6e98`, from the last 400 commit(s) over 2345 tracked source file(s).
+Read at `9b496cb34`, from the last 400 commit(s) over 2354 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `6353f6e98`, from the last 400 commit(s) over 2345 tracked source file(s
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-168 more file(s) score above zero and are not shown.
+170 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -66,8 +66,8 @@ one.
 | unknown | 17 | 25 |
 | entrypoint | 5 | 23 |
 | service | 6 | 23 |
+| types | 14 | 23 |
 | config | 21 | 21 |
-| types | 13 | 21 |
 | schema | 7 | 20 |
 | atom | 12 | 17 |
 | route | 7 | 14 |
