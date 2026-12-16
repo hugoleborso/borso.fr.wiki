@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `9b496cb34`, from the last 400 commit(s) over 2354 tracked source file(s).
+Read at `d1a2652aa`, from the last 400 commit(s) over 2360 tracked source file(s).
 
 ## The files
 
@@ -32,8 +32,8 @@ Read at `9b496cb34`, from the last 400 commit(s) over 2354 tracked source file(s
 | `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
 | `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 7 | atom | follows no recorded pattern | 7 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
@@ -69,5 +69,5 @@ one.
 | types | 14 | 23 |
 | config | 21 | 21 |
 | schema | 7 | 20 |
-| atom | 12 | 17 |
+| atom | 12 | 18 |
 | route | 7 | 14 |
