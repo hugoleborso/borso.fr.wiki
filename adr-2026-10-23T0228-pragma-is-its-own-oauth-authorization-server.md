@@ -7,7 +7,7 @@
 
 ## Context
 
-The operator chose a browser login over a personal token for connecting assistants to pragma ([spec](https://github.com/hugoleborso/borso.fr/blob/ca13faba8532d89b982aa5c339f079503437b480/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)). Claude Code finds an authorization server through RFC 9728 protected resource metadata and RFC 8414 server metadata, registers itself with dynamic client registration, and completes an authorization code flow with PKCE on a loopback redirect it chooses. Mistral Vibe does the same with `auth.type = "oauth"` and a default callback port of 47823. claude.ai and Le Chat connectors need OAuth too.
+The operator chose a browser login over a personal token for connecting assistants to pragma ([spec](https://github.com/hugoleborso/borso.fr/blob/1bba63c6a687b2ee3b07e274aa521a47bc68fa72/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)). Claude Code finds an authorization server through RFC 9728 protected resource metadata and RFC 8414 server metadata, registers itself with dynamic client registration, and completes an authorization code flow with PKCE on a loopback redirect it chooses. Mistral Vibe does the same with `auth.type = "oauth"` and a default callback port of 47823. claude.ai and Le Chat connectors need OAuth too.
 
 pragma already has an identity for each member: a per-member credential, optionally a passkey, and a signed session cookie whose validity `judgeMemberSession` ties to the credential ([ADR-2026-09-14T1903](adr-2026-09-14T1903-per-member-credentials-replace-the-shared-password), [ADR-2026-09-14T1904](adr-2026-09-14T1904-simplewebauthn-carries-the-passkey-flow)). Previews clone production ([ADR-2026-08-09T1654](adr-2026-08-09T1654-pragma-previews-clone-production)).
 
@@ -65,7 +65,7 @@ pragma already has an identity for each member: a per-member credential, optiona
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/assistants-act-on-pragma/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/ca13faba8532d89b982aa5c339f079503437b480/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)
+- Spec: [`docs/features/pragma/assistants-act-on-pragma/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/1bba63c6a687b2ee3b07e274aa521a47bc68fa72/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)
 - Plan: to be written by `/technical-conception`
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/pragma/api/src/oauth/`, `apps/pragma/api/src/auth/member-session.core.ts`, `apps/pragma/cdk/lib/stack.ts`
