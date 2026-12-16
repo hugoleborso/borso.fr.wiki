@@ -15,7 +15,7 @@ triggers:
 
 # Testing on a phone from an agent session
 
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/8cf211b0bc3a9c7e824c08dec6eeb54e1f7664c9/.claude/skills/visual-validation/SKILL.md)
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/ca13faba8532d89b982aa5c339f079503437b480/.claude/skills/visual-validation/SKILL.md)
 drives `agent-browser`, a desktop Chromium. Use it for the layout at 375 px, and
 use `scripts/phone.sh touch` when the question is about touch, because a
 viewport resize is not a device.
@@ -68,6 +68,13 @@ command -v adb emulator        # expect both on PATH for Android
 When any of the three is missing, say so and return a partial verdict. Do not
 resize a desktop Chromium window and report it as a phone result, because the
 four differences above are exactly what the phone pass exists to catch.
+
+When the operator asks what a session needs for an iOS check, the answer is
+his Mac. A cloud session can attach one folder of his computer through Remote
+Control (`list_computer_folders`, then `request_computer_folder`). On a Mac
+with Xcode, `xcrun simctl` boots an iPhone simulator whose Safari opens the
+preview URL. The operator asked this on PR #505, after a gap said only
+Chromium runs here. Whether his Mac has Xcode installed is unknown.
 
 The operator never tests a preview. A pull request names what only a device
 can confirm as a gap under *Validation*, and a check the app runs on itself,

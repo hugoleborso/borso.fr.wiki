@@ -50,7 +50,7 @@ side by side with what the user sees and what each costs.>
 
 **Type:** <structural impossibility · DevX check · vendor patch · detection · knowledge> (level <N>)
 
-**Reference:** commit [`<sha>`](https://github.com/hugoleborso/borso.fr/blob/8cf211b0bc3a9c7e824c08dec6eeb54e1f7664c9/docs/dantotsus/url), or "the commit adding this file" for `fix-commits: [self]`. Its pull request is the one `git log` names, never a number guessed before it opens.
+**Reference:** commit [`<sha>`](https://github.com/hugoleborso/borso.fr/blob/ca13faba8532d89b982aa5c339f079503437b480/docs/dantotsus/url), or "the commit adding this file" for `fix-commits: [self]`. Its pull request is the one `git log` names, never a number guessed before it opens.
 
 ```diff
 - <removed>

@@ -129,6 +129,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [psql does not interpolate variables in `-c`](knowledge-psql-does-not-interpolate-variables-in-dash-c)
 - [Third-party image CDNs break PWAs — and often break online too](knowledge-pwa-third-party-cdn-breaks-offline)
 - [Two end-of-race signals on `last-loop-lepin` — what to consume when](knowledge-race-end-signal-duality)
+- [A date segment drops the space of its literal](knowledge-react-aria-date-segment-drops-the-literal-space)
 - [A split radio reads its accessible name from `RadioField`](knowledge-react-aria-split-radio-reads-its-name-from-radiofield)
 - [react-bits `<Galaxy />` listens for `mousemove`, not `pointermove` — touch breaks silently](knowledge-react-bits-galaxy-mouse-events-vs-touch)
 - [`react-chessboard@^5.4.0` ships L-shaped knight arrows natively](knowledge-react-chessboard-l-arrows-v5)
