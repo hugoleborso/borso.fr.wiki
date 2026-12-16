@@ -244,6 +244,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The gates that timed each other out](dantotsus-the-gates-that-timed-each-other-out)
 - [The guard that blamed the checkout for its own trap](dantotsus-the-guard-that-blamed-the-checkout-for-its-own-trap)
 - [The guard that read "before and after" as screens](dantotsus-the-guard-that-read-before-and-after-as-screens)
+- [The guard that refused every discard it saw](dantotsus-the-guard-that-refused-every-discard-it-saw)
 - [The header curl never asked permission for](dantotsus-the-header-curl-never-asked-permission-for)
 - [The hook checked links to files it declined to build](dantotsus-the-hook-checked-links-to-files-it-declined-to-build)
 - [The hook guarded every form but the documented one](dantotsus-the-hook-guarded-every-form-but-the-documented-one)
