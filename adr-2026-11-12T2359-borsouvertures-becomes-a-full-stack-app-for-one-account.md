@@ -82,7 +82,7 @@ It would be worth reversing if the operator stops reviewing on a second device, 
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/6ec7b30c81d3b2f1b7cd63b104e1073e289e8efa/docs/features/borsouvertures/opening-trainer/spec/spec.md), "Architectural choices" and "Files to change"
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a769db7a381e9bbecc3f83093cf9601a57eb20b9/docs/features/borsouvertures/opening-trainer/spec/spec.md), "Architectural choices" and "Files to change"
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/bin/app.ts`, `apps/borsouvertures/cdk/lib/stack.ts` (new), `apps/borsouvertures/api/` (new), `apps/borsouvertures/domain/` (new), `.github/path-filters.yml`

@@ -120,7 +120,7 @@ It would be worth reversing if the two files stop passing the hash test after an
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/6ec7b30c81d3b2f1b7cd63b104e1073e289e8efa/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows "What are the engine's obligations?" and "How strong is the opponent?"
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a769db7a381e9bbecc3f83093cf9601a57eb20b9/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision rows "What are the engine's obligations?" and "How strong is the opponent?"
 - Plan: not written yet
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/site/public/stockfish/` (new), `apps/borsouvertures/site/src/opponent/stockfish.adapter.ts`, `opponent-strength.core.ts` (new), `apps/borsouvertures/vite.config.ts` (a runtime cache rule beside the one for `openings.json`), `apps/borsouvertures/THIRD_PARTY_NOTICES.md` (new)
