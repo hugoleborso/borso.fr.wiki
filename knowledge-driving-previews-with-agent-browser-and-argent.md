@@ -54,13 +54,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/190f010b4e7f961b85a5b3c2a5f89b0ae805f02a/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/997e8b7853b642080381272a334427963cc51ab5/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/190f010b4e7f961b85a5b3c2a5f89b0ae805f02a/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/997e8b7853b642080381272a334427963cc51ab5/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -170,3 +170,9 @@ and check the image shows what the row claims.
 a fixed bottom bar, such as every Pragma screen, the full-page image draws them
 again in the middle of the content, so the evidence looks broken. Scroll and
 take viewport screenshots instead. A validator on PR #367 hit it.
+
+## `scripts/phone.sh` timing, seen on PR #511 (2026-12-16)
+
+- `scripts/phone.sh swipe '.leaflet-container' 120 120 9000`, started in the background, began its touch about 7 s after launch. A screenshot taken 5.5 s in showed the map not yet moved. Wait for the command's own output before reading the screen.
+- `scripts/phone.sh touch '<marker selector>'` printed `isOnTarget: false` for all four events on its first run, and `true` for all four when run again straight after. Read the line before trusting a tap that changed nothing.
+

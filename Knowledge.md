@@ -108,6 +108,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Native modules in ESM-bundled Lambdas need `__dirname` (and prefer a WASM swap)](knowledge-lambda-esm-native-modules)
 - [Last Loop Lépin Google sign-in runs only in prod](knowledge-last-loop-lepin-google-sign-in-runs-only-in-prod)
 - [A write to the Last Loop Lépin API needs the site's Origin](knowledge-last-loop-lepin-writes-need-an-origin-header)
+- [Leaflet layers during a drag](knowledge-leaflet-layers-during-a-drag)
 - [The Lichess openings dataset: a name is not an identifier, and a build that drops a family says nothing](knowledge-lichess-openings-dataset-identity-and-matching)
 - [Local Postgres without Docker](knowledge-local-postgres-without-docker)
 - [Diagnostic snippets that worked locally for the agent broke on macOS](knowledge-macos-bsd-vs-aws-cli-quirks)
