@@ -104,7 +104,7 @@ The direction's figure of 302 KB included Geist Mono. Spec question Q4 keeps Jet
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a769db7a381e9bbecc3f83093cf9601a57eb20b9/docs/features/pragma/ux-redesign/spec/spec.md), *Architectural choices* and *Slices* (slice 1)
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/190f010b4e7f961b85a5b3c2a5f89b0ae805f02a/docs/features/pragma/ux-redesign/spec/spec.md), *Architectural choices* and *Slices* (slice 1)
 - Direction: `docs/features/pragma/ux-redesign/spec/design/notebook/direction.md`, type scale and *Fonts*
 - Plan: `docs/features/pragma/ux-redesign/plan/plan.md` (to be written by `/technical-conception`)
 - Commit: stamped by `/after-task-kaizen` on merge
