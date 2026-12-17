@@ -344,6 +344,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The sign-ups never reached the friends count](dantotsus-the-sign-ups-that-never-reached-the-friends-count)
 - [The site host that said 200 to an API call](dantotsus-the-site-host-that-said-200-to-an-api-call)
 - [The skill that named the linter the repository had deleted](dantotsus-the-skill-that-named-the-linter-the-repository-deleted)
+- [The stage drew gear nobody listed](dantotsus-the-stage-drew-gear-nobody-listed)
 - [The stars that did not survive a background tab](dantotsus-the-stars-that-did-not-survive-a-background-tab)
 - [The subject baseline that forgot nothing](dantotsus-the-subject-baseline-that-forgot-nothing)
 - [The sweep handed a log it had already read](dantotsus-the-sweep-handed-a-log-it-had-already-read)
