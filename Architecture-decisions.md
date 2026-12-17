@@ -4,6 +4,7 @@ Every ADR, newest first.
 
 - [Architecture Decision Records (ADR)](adr-README)
 - [ADR-2026-12-15T1400: last-loop-lepin date pickers come from React Aria Components](adr-2026-12-15T1400-last-loop-lepin-date-pickers-come-from-react-aria-components)
+- [ADR-2026-12-15T1338: three.js draws the concert stage from a scene file](adr-2026-12-15T1338-three-js-draws-the-concert-stage-from-a-scene-file)
 - [ADR-2026-12-11T1740: last-loop-lepin bibs are paid by bank transfer or Wero, behind a payment-method seam](adr-2026-12-11T1740-last-loop-lepin-bibs-are-paid-by-transfer-behind-a-payment-method-seam)
 - [ADR-2026-12-11T1739: The Web Push adapter moves to the shared package, and last-loop-lepin sends Web Push](adr-2026-12-11T1739-web-push-adapter-moves-to-the-shared-package)
 - [ADR-2026-12-11T1738: last-loop-lepin organisers sign in with Google only, and the shared PIN goes](adr-2026-12-11T1738-last-loop-lepin-organisers-sign-in-with-google-only)

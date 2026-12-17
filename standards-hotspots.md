@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `ddc41e74d`, from the last 400 commit(s) over 2362 tracked source file(s).
+Read at `3727e8a81`, from the last 400 commit(s) over 2382 tracked source file(s).
 
 ## The files
 
@@ -30,8 +30,8 @@ Read at `ddc41e74d`, from the last 400 commit(s) over 2362 tracked source file(s
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 11 | schema | follows no recorded pattern | 11 |
 | `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
+| `apps/pragma/domain/input-limits.core.ts` | 9 | core | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
-| `apps/pragma/domain/input-limits.core.ts` | 8 | core | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
@@ -51,7 +51,7 @@ Read at `ddc41e74d`, from the last 400 commit(s) over 2362 tracked source file(s
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-170 more file(s) score above zero and are not shown.
+171 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,7 +62,7 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 39 | 77 |
-| core | 39 | 65 |
+| core | 40 | 67 |
 | unknown | 17 | 25 |
 | entrypoint | 5 | 23 |
 | service | 6 | 23 |
