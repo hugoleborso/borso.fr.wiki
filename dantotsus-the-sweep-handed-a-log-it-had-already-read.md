@@ -23,7 +23,7 @@ input is the whole of its output.
 
 | | Said | True |
 | --- | --- | --- |
-| The task prompt | `docs/features/meta/quality-dashboard/kaizen.md`, 19 entries | 3 of those 19 belong to PR #281. The other 16 were archived by PR #263 and swept by it: every one is a row of [docs/features/meta/lessons-from-pr-263/inventory.md](https://github.com/hugoleborso/borso.fr/blob/998fbc031fde35fcefebbd3de9cb4c255fd15fa5/docs/features/meta/lessons-from-pr-263/inventory.md) |
+| The task prompt | `docs/features/meta/quality-dashboard/kaizen.md`, 19 entries | 3 of those 19 belong to PR #281. The other 16 were archived by PR #263 and swept by it: every one is a row of [docs/features/meta/lessons-from-pr-263/inventory.md](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/docs/features/meta/lessons-from-pr-263/inventory.md) |
 | The task prompt | one archive | two. PR #281 also added `docs/features/meta/quality-dashboard-range-switch/kaizen.md`, with 3 more lines, which the prompt never named |
 
 So the sweep opened with sixteen lines about pragma's `kind` column, four

@@ -4,6 +4,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 
 - [A baseline site from another ref renders in fallback fonts](knowledge-a-baseline-site-from-another-ref-renders-in-fallback-fonts)
 - [A canvas graph cannot be counted from the browser](knowledge-a-canvas-graph-cannot-be-counted-from-the-browser)
+- [A canvas host hidden with `display: none` measures zero](knowledge-a-canvas-host-hidden-with-display-none-measures-zero)
 - [A Claude connector's icon comes from its domain's favicon](knowledge-a-claude-connector-icon-comes-from-the-domain-favicon)
 - [A committed generator output needs a machine-read marker](knowledge-a-committed-generator-output-needs-a-machine-read-marker)
 - [A pull request with no checks at all is telling you it conflicts](knowledge-a-conflicted-pull-request-gets-no-checks)
