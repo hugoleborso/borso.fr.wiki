@@ -8,7 +8,7 @@ triggers:
 
 # Claude Code chat attachments are accessible from the session JSONL
 
-> **Just run [`scripts/session-attachments.sh`](https://github.com/hugoleborso/borso.fr/blob/4d55006d0f3ca05ae0c5ee746331e5b69df8e22f/scripts/session-attachments.sh).**
+> **Just run [`scripts/session-attachments.sh`](https://github.com/hugoleborso/borso.fr/blob/22eb14aafa6ea43f786a6dd8338523bdaab5899a/scripts/session-attachments.sh).**
 > `list` shows what the human pasted into this session; `extract <dir>` writes
 > it out. This entry explains what the script does and covers the `uploads/`
 > case it does not.

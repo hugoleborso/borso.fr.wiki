@@ -2,8 +2,8 @@
 
 > Backyard ultra "qui a une fin" — race-day live dashboard at `last-loop-lepin.borso.fr`.
 
-Spec : [`docs/features/last-loop-lepin/race-day-live/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/4d55006d0f3ca05ae0c5ee746331e5b69df8e22f/docs/features/last-loop-lepin/race-day-live/spec/spec.md).
-Plan : [`docs/features/last-loop-lepin/race-day-live/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/4d55006d0f3ca05ae0c5ee746331e5b69df8e22f/docs/features/last-loop-lepin/race-day-live/plan/plan.md).
+Spec : [`docs/features/last-loop-lepin/race-day-live/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/22eb14aafa6ea43f786a6dd8338523bdaab5899a/docs/features/last-loop-lepin/race-day-live/spec/spec.md).
+Plan : [`docs/features/last-loop-lepin/race-day-live/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/22eb14aafa6ea43f786a6dd8338523bdaab5899a/docs/features/last-loop-lepin/race-day-live/plan/plan.md).
 
 ## Local
 
