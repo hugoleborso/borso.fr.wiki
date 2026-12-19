@@ -2,6 +2,7 @@
 
 Every ADR, newest first.
 
+- [ADR-{{id}}: {{short title naming the chosen path, never the question}}](adr-template)
 - [Architecture Decision Records (ADR)](adr-README)
 - [ADR-2026-12-15T1400: last-loop-lepin date pickers come from React Aria Components](adr-2026-12-15T1400-last-loop-lepin-date-pickers-come-from-react-aria-components)
 - [ADR-2026-12-15T1338: three.js draws the concert stage from a scene file](adr-2026-12-15T1338-three-js-draws-the-concert-stage-from-a-scene-file)

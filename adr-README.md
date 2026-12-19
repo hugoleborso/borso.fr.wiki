@@ -10,12 +10,9 @@ decision becomes code` table ("where it lands"). A plan row that says
 + criteria + justification go here, not in a commit message or a code
 comment that rots.
 
-Conventions live in [`.claude/skills/adr/standard.md`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/.claude/skills/adr/standard.md).
-Drafting is `/adr`. The skill has two entry modes (see
-[`.claude/skills/adr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/.claude/skills/adr/SKILL.md)):
-the interactive decision-support walk when a human invokes it, or a
-piloted mode that takes a pre-built payload when
-`/tech-lead-orchestrator` calls it.
+`scripts/adr.sh new <slug>` starts a record from [`template.md`](adr-template)
+and prints what the gates ask of it. The template carries the conventions, as
+comments beside the section each one governs.
 
 ## Status lifecycle
 
@@ -60,10 +57,8 @@ Each record carries its own title and status in its first lines:
 
 ## How `/open-pr` uses ADRs
 
-The PR description's `## Architecture choices` section embeds each ADR
-referenced in the diff. The ADR's *Decision* paragraph sits at level 1
-(always visible); its *Alternatives considered* + *Evaluation rubric*
-sit at level 2 (`<details>`); its *Implementation pointers* sit at
-level 3 (nested `<details>`). The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/.claude/skills/open-pr/SKILL.md) carries the
-exact mapping.
+The pull request body's *Decisions* table has one row per ADR the branch
+references, and the row links the record. The body repeats none of its
+reasoning. The skill at
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/6b7d31f245aa2b9a0fa543d4b7e2edf3390d32f2/.claude/skills/open-pr/SKILL.md) carries the
+rule.

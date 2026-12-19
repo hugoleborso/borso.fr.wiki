@@ -7,7 +7,7 @@ Generated from the code on every merge to `main`, so they describe the commit in
 - [Convention drift: where the code leaves its blueprints](standards-convention-drift)
 - [Rule provenance: which defect each rule answers](standards-rule-provenance)
 - [Blueprint defects](standards-blueprint-defects)
-- [Blueprint index: the canonical example of each layer](claude-skills-blueprint-blueprint-index)
+- [Blueprint index: the canonical example of each layer](standards-blueprint-index)
 
 ## Interactive, on GitHub Pages
 
