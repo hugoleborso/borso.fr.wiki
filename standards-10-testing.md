@@ -6,7 +6,8 @@ Vitest runs every test in this repository. Every `.core.ts` and `.utils.ts`
 file reaches full coverage and survives mutation testing with no surviving
 mutants. Mutation runs in CI on each pull request, scoped to what it changed;
 coverage runs in CI, because a per-file threshold cannot be read off a
-changed-only selection.
+changed-only selection. A `.hook.ts` file a pull request changes also survives
+mutation testing, through its sibling `.hook.test.ts(x)`.
 
 ## Reason
 
@@ -35,7 +36,7 @@ The `core` project runs the pure tests plus the CDK snapshot tests, it needs no
 services, and it runs on every commit.
 
 The `back-e2e` project runs the API against a real Postgres started by
-[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/scripts/local-postgres.sh), which needs no
+[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/scripts/local-postgres.sh), which needs no
 Docker, so the gate runs anywhere.
 
 The `site` project runs component tests in jsdom with Testing Library.
@@ -140,6 +141,7 @@ second is why it can be written at all.
 | `.service.ts`   | yes, orchestration          | no, it needs the database     | no, covered end to end |
 | `.repository.ts`| yes, queries                | no, and a mocked query proves nothing | no, covered end to end |
 | `.schema.ts`    | yes, a missing constraint is behaviour | yes, zod parses in process | coverage only, `api/src` |
+| `.hook.ts`      | yes: timers, retries, state rules | yes, `renderHook` and fake timers | mutation on change only; the copy timer of PR #525 shipped in a hook Stryker scored 0.00 ([the dantotsu](dantotsus-the-hooks-the-mutation-gate-never-reads)) |
 | `.queries.ts`   | yes, optimistic updates     | its pure half already moves to `.core.ts` / `.utils.ts` | no |
 | `.variants.ts`, `.types.ts`, `.d.ts`, `.config.ts` | declarative, the type checker is the test | n/a | no |
 
@@ -190,11 +192,11 @@ exactly the kind that is cheap to cover.
 any mutant survives.
 
 Two places run it. The `mutation` job of `ci.yml` runs
-[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/scripts/mutate-changed.sh) on every pull
+[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/scripts/mutate-changed.sh) on every pull
 request, scoped with `--mutate` to the pure files the branch changed, which is
 seconds to minutes rather than the fifteen to twenty-five minutes an unscoped
 run over one application costs. It ran in the pre-push hook until 2026-10-29,
-where it took 194 s of one 244 s push. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/.github/workflows/full-suite.yml)
+where it took 194 s of one 244 s push. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/.github/workflows/full-suite.yml)
 then runs it unscoped on `main`, one job per application, with Stryker's
 `--incremental` file restored from the Actions cache.
 

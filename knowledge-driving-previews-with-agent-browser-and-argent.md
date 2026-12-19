@@ -5,6 +5,7 @@ triggers:
     - '\.preview\.borso\.fr'
     - 'scripts/dev-server\.sh\s+start\s+pragma'
     - 'scripts/phone\.sh'
+    - '(?i)psql\b.*\b(update|insert into|delete from)\b'
     - 'agent-browser install'
     - 'agent-browser\s+network\s+route'
     - 'agent-browser\s+(\S+\s+)*upload\b'
@@ -54,13 +55,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/a999048490893b9074ce8da5bc8bdd112d9ed7b0/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/5cbbf5e2b2d83cd83312ae1895196032516c7a61/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -145,6 +146,8 @@ reload, and no request leaves the page. Two validators on PR #377 lost a row
 to it. Put the case in the app's test seed under `api/src/__test/` when you
 can, so the next run has it too. When you must write through the API, run
 `agent-browser eval "localStorage.removeItem('pragma.query-cache')"` and reload.
+A `psql` write to the local database hides the same way: a validator of PR #526
+kept seeing the old gear after reload and reopen until it removed the key.
 
 **pragma sends its reads as one `POST /api/read-batch`.** A `network route`
 on `/api/streaks` never matches, because no `GET /api/streaks` leaves the page
