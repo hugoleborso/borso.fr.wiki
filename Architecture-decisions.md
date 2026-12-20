@@ -4,6 +4,7 @@ Every ADR, newest first.
 
 - [ADR-{{id}}: {{short title naming the chosen path, never the question}}](adr-template)
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-20T1801: talos renders a learning's diff with react-diff-view](adr-2026-12-20T1801-talos-renders-diffs-with-react-diff-view)
 - [ADR-2026-12-19T1235: AWS's dsql-lint gates every migration, beside a trimmed local checker](adr-2026-12-19T1235-aws-dsql-lint-gates-migrations)
 - [ADR-2026-12-19T1234: Better Auth carries the accounts of every app, on DSQL without foreign keys](adr-2026-12-19T1234-better-auth-carries-every-app-account)
 - [ADR-2026-12-15T1400: last-loop-lepin date pickers come from React Aria Components](adr-2026-12-15T1400-last-loop-lepin-date-pickers-come-from-react-aria-components)

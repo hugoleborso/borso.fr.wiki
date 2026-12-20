@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `48edc045d`, from the last 400 commit(s).
+Read at `8e059ad17`, from the last 400 commit(s).
 
-11 pair(s) are left out because the module graph does not
+13 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -33,6 +33,7 @@ together.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
+| `apps/talos/site/src/components/molecules/LearningRow.tsx` | `apps/talos/site/src/components/organisms/learning-board.core.ts` | 100% | 4 | 4 / 4 |
 | `apps/banana-rush/vitest.config.ts` | `apps/borso-fr/vitest.config.ts` | 80% | 4 | 5 / 4 |
 | `apps/borso-fr/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 80% | 4 | 4 / 5 |
 | `apps/banana-rush/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 67% | 4 | 5 / 5 |
