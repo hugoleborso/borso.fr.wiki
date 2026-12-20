@@ -3,6 +3,7 @@
 One Dantotsu per real defect: impact, causal chain, countermeasure.
 
 - [<The problem, not its solution, phrased to spark curiosity>](dantotsus-_template)
+- [A Bash rewrite auto mode would not run](dantotsus-a-bash-rewrite-auto-mode-would-not-run)
 - [A black screen on Safari 16 from a colour function](dantotsus-a-black-screen-on-safari-16-from-a-colour-function)
 - [A body the hook read before the command wrote it](dantotsus-a-body-the-hook-read-before-the-command-wrote-it)
 - [A Borso Admin session that filed its own work for Borso Admin](dantotsus-a-borso-admin-session-that-filed-its-own-work-for-borso-admin)
@@ -53,6 +54,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [A pull request body the server quietly emptied](dantotsus-a-pull-request-body-the-server-quietly-emptied)
 - [A pull request number written before it existed](dantotsus-a-pull-request-number-written-before-it-existed)
 - [A push rejected by the pre-push gate read as a successful one for two hours](dantotsus-a-push-that-failed-and-reported-success)
+- [A question about removing a question](dantotsus-a-question-about-removing-a-question)
 - [A read-only brief the worktree guard sent to main](dantotsus-a-read-only-brief-the-worktree-guard-sent-to-main)
 - [A red main reported to a page nobody opens](dantotsus-a-red-main-reported-to-a-page-nobody-opens)
 - [A red probe reached the visual validator's dev server](dantotsus-a-red-probe-reached-the-visual-validators-dev-server)

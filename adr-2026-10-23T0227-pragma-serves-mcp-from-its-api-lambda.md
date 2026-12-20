@@ -7,7 +7,7 @@
 
 ## Context
 
-The [assistants spec](https://github.com/hugoleborso/borso.fr/blob/5ba513e6ed5dfe51838730e2f88f62748006ba59/docs/features/pragma/assistants-act-on-pragma/spec/spec.md) exposes everything a member can do in pragma as MCP tools, for Claude Code, Mistral Vibe, claude.ai and Le Chat. All four speak Streamable HTTP to a remote server. pragma's API is one Hono application on one Lambda, and every rule already lives in a service with a Zod input schema. A Lambda keeps no memory between invocations it can rely on, so a server that holds MCP sessions in memory would lose them.
+The [assistants spec](https://github.com/hugoleborso/borso.fr/blob/4a699d467b95654ce7fa2cd9a5067d7d1876a13a/docs/features/pragma/assistants-act-on-pragma/spec/spec.md) exposes everything a member can do in pragma as MCP tools, for Claude Code, Mistral Vibe, claude.ai and Le Chat. All four speak Streamable HTTP to a remote server. pragma's API is one Hono application on one Lambda, and every rule already lives in a service with a Zod input schema. A Lambda keeps no memory between invocations it can rely on, so a server that holds MCP sessions in memory would lose them.
 
 ## Decision
 
@@ -62,7 +62,7 @@ The [assistants spec](https://github.com/hugoleborso/borso.fr/blob/5ba513e6ed5df
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/assistants-act-on-pragma/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/5ba513e6ed5dfe51838730e2f88f62748006ba59/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)
+- Spec: [`docs/features/pragma/assistants-act-on-pragma/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/4a699d467b95654ce7fa2cd9a5067d7d1876a13a/docs/features/pragma/assistants-act-on-pragma/spec/spec.md)
 - Plan: to be written by `/technical-conception`
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/pragma/api/src/mcp/`, `apps/pragma/api/src/app.ts`
