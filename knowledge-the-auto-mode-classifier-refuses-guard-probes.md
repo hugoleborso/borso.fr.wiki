@@ -143,7 +143,7 @@ So no validator could start in that session. The cause is not known.
 
 When the first worktree call is denied this way, a retry in the same session
 fails too. Do not ask the operator to approve it, as
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/4a699d467b95654ce7fa2cd9a5067d7d1876a13a/.claude/skills/visual-validation/SKILL.md) says.
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/ebe57fe11f6d69ba369c6b1baaa1ac8f65e29c63/.claude/skills/visual-validation/SKILL.md) says.
 Say so once, and finish what needs no report. The operator then chose to open
 the pull request without the validators.
 
@@ -191,12 +191,16 @@ wildcarded path or reviewed it anyway is not known. The script still refuses
 any pull request without the `kaizen` label, green checks, a clean merge state
 and an empty deploy fan-out, so the call the operator approves is a checked one.
 
-The documentation lists « Some wildcarded paths, like `Bash($HOME/bin/*)` or
-`PowerShell(C:\tools\x.exe *)` » among the rules auto mode drops, and the
-rule had that shape (inferred). So the script now takes no argument and merges
-the current branch's open pull request, and the rule is the exact command
-`Bash(scripts/pr/merge-kaizen.sh)`. Whether that rule holds is measured on the
-next kaizen merge.
+PR #537 then made the rule the exact command `Bash(scripts/pr/merge-kaizen.sh)`,
+on the guess that auto mode had dropped the wildcard. The exact command was
+refused the same way on 2026-12-20 at 19:23 UTC (measured, the transcript of
+`session_01K69KnBg8gSgSfFwxndHh3z`). The documentation says narrow allow rules
+« resolve immediately », but it also calls « Destructive or Unwanted Actions »
+a server-side classifier and does not say whether an allow rule reaches it
+(<https://code.claude.com/docs/en/auto-mode-config.md>, read 2026-12-20). So no
+project allow rule clears this merge in auto mode (measured, three refusals).
+The operator approved the blocked call in the app, and it merged at 19:24.
+Run the script as the turn's last call, so the app shows him the blocked call.
 
 ## It refuses a session writing its own skip-review rule
 

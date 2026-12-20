@@ -304,6 +304,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The operator said merge, and the session that heard him passed it on](dantotsus-the-merge-clearance-that-travelled-as-a-peer-message)
 - [The merge guard that a `cd` switched off](dantotsus-the-merge-guard-that-a-cd-switched-off)
 - [The merge hook asked the one API the proxy refuses](dantotsus-the-merge-hook-asked-the-one-api-the-proxy-refuses)
+- [The merge no merge hook saw](dantotsus-the-merge-no-merge-hook-saw)
 - [The merge that linted against dependencies it never installed](dantotsus-the-merge-that-linted-against-dependencies-it-never-installed)
 - [The merge that re-gated the whole branch](dantotsus-the-merge-that-re-gated-the-whole-branch)
 - [The merge that read a font size as a colour](dantotsus-the-merge-that-read-a-font-size-as-a-colour)
