@@ -7,7 +7,7 @@
 
 ## Context
 
-The owner wants to reach the Talos memory from the Claude app in voice mode, as a custom connector at `https://talos.borso.fr/mcp` ([spec](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/docs/features/talos/mcp-connector/spec/spec.md)). A claude.ai custom connector authenticates with OAuth: protected resource discovery (RFC 9728), server metadata (RFC 8414), dynamic client registration (RFC 7591) and an authorization code with PKCE. pragma already serves exactly this from its API Lambda ([ADR-2026-10-23T0228](adr-2026-10-23T0228-pragma-is-its-own-oauth-authorization-server), [ADR-2026-10-23T0227](adr-2026-10-23T0227-pragma-serves-mcp-from-its-api-lambda)). Talos has one user, its owner, who signs in with a passkey (rpID `talos.borso.fr`) and then holds a session cookie set `SameSite=Strict` (`apps/talos/api/src/auth/auth.controller.ts`). Today the memory is reached only through three static agent tokens. No code is shared across apps, so pragma's module cannot be imported.
+The owner wants to reach the Talos memory from the Claude app in voice mode, as a custom connector at `https://talos.borso.fr/mcp` ([spec](https://github.com/hugoleborso/borso.fr/blob/c8f9894ebabaf11a4e44043d2db4fefc632171ae/docs/features/talos/mcp-connector/spec/spec.md)). A claude.ai custom connector authenticates with OAuth: protected resource discovery (RFC 9728), server metadata (RFC 8414), dynamic client registration (RFC 7591) and an authorization code with PKCE. pragma already serves exactly this from its API Lambda ([ADR-2026-10-23T0228](adr-2026-10-23T0228-pragma-is-its-own-oauth-authorization-server), [ADR-2026-10-23T0227](adr-2026-10-23T0227-pragma-serves-mcp-from-its-api-lambda)). Talos has one user, its owner, who signs in with a passkey (rpID `talos.borso.fr`) and then holds a session cookie set `SameSite=Strict` (`apps/talos/api/src/auth/auth.controller.ts`). Today the memory is reached only through three static agent tokens. No code is shared across apps, so pragma's module cannot be imported.
 
 ## Criteria
 
@@ -86,7 +86,7 @@ It wins because it is the only option that satisfies both high criteria with no 
 
 ## Implementation pointers
 
-- Spec: [`docs/features/talos/mcp-connector/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/docs/features/talos/mcp-connector/spec/spec.md) R1 to R5
+- Spec: [`docs/features/talos/mcp-connector/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/c8f9894ebabaf11a4e44043d2db4fefc632171ae/docs/features/talos/mcp-connector/spec/spec.md) R1 to R5
 - Plan: `docs/features/talos/mcp-connector/plan/plan.md`
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/talos/api/src/oauth/`, `apps/talos/api/src/mcp/`, `apps/talos/api/src/auth/auth.service.ts`, `apps/talos/cdk/lib/stack.ts`
