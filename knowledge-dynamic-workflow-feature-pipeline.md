@@ -13,8 +13,8 @@ that drives a ratified feature spec from its plan to an opened pull request.
 The substrate choice is in
 [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration).
 The script is
-[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/158f28b05dc03b0cd737bf31a6dcb7769dd521ec/.claude/workflows/feature-pipeline.js),
-and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/158f28b05dc03b0cd737bf31a6dcb7769dd521ec/.claude/workflows/README.md) says
+[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/.claude/workflows/feature-pipeline.js),
+and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/.claude/workflows/README.md) says
 how it is built. The ADR planned to save the script a first run generated.
 Nobody did, so the script was written by hand from the contract on 2026-12-13
 and no run had executed it on that date.
@@ -52,7 +52,7 @@ first agent of the script checks the same and stops the run.
 ## Outcomes
 
 The workflow returns one outcome, and
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/158f28b05dc03b0cd737bf31a6dcb7769dd521ec/.claude/commands/feature-pipeline.md)
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/.claude/commands/feature-pipeline.md)
 says what the main session does with each.
 
 - `pr-opened`. The pull request is a draft when a validator answered
@@ -84,6 +84,18 @@ says what the main session does with each.
 - The runtime caps a run at 1000 agents. This script runs its agents one at a
   time.
 - Run it on a small feature first to see what it costs.
+
+## Not proven: which hooks read a workflow's agents
+
+The rewritten script has not run once since PR #495 merged it (measured on
+2026-12-19, no run in that session's transcript). Four of its agents, `start`,
+`integrate`, the visual setup and `open-pr`, carry no `isolation` and no
+read-only agent type (`grep -n "isolation" .claude/workflows/feature-pipeline.js`).
+Nothing in this repository shows whether a `PreToolUse` hook sees an `agent()`
+call of a workflow. So it is unknown whether `agent-runs-in-worktree` refuses
+those four, or whether `subagent-no-staging` and the brief checks guard any of
+them. The first run settles it. Read its first agent's result for a hook
+refusal before trusting the rest, and write here what it showed.
 
 ## See also
 

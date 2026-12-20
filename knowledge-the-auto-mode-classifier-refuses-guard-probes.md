@@ -6,6 +6,7 @@ triggers:
   output:
     - 'denied by the Claude Code auto mode classifier'
     - 'Auto-Mode Bypass'
+    - 'a hook then changed it'
     - 'isolation:worktree has been denied'
     - 'Production Reads'
     - 'Undermining Oversight'
@@ -116,6 +117,15 @@ default mode starts a subagent without asking. So such a rule does nothing in
 either mode, and PR #510's sweep removed both. `autoMode.allow` is not read
 from `.claude/settings.json` either (<https://code.claude.com/docs/en/auto-mode-config.md>).
 
+On PR #495's session it came back a third time, on
+`git push --force-with-lease` of a branch whose pull request had merged, sent
+with `| tail -4` (measured, that transcript on 2026-12-19 at 15:32 UTC). Auto
+mode flagged the force push, `no-swallowed-push` added `set -o pipefail`, and
+the call was refused as one nothing had reviewed. The message does not say
+which of the two caused it. Send the push alone on its line, with no pipe, so
+no hook rewrites it. A merged branch is not reused: start a new one, as
+[`designated-branch-was-a-merged-pr-head`](dantotsus-designated-branch-was-a-merged-pr-head) says.
+
 ## A session can refuse every worktree agent for good
 
 On PR #518, the session's second `Agent` call with `isolation: "worktree"`
@@ -130,7 +140,7 @@ So no validator could start in that session. The cause is not known.
 
 When the first worktree call is denied this way, a retry in the same session
 fails too. Do not ask the operator to approve it, as
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/158f28b05dc03b0cd737bf31a6dcb7769dd521ec/.claude/skills/visual-validation/SKILL.md) says.
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/067f6c5cab05c015e4d8fe1becfedb30e4657f26/.claude/skills/visual-validation/SKILL.md) says.
 Say so once, and finish what needs no report. The operator then chose to open
 the pull request without the validators.
 
