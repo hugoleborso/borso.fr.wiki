@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2384 source file(s).
+Read from 2393 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -94,7 +94,7 @@ Read from 2384 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 346 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
+| the suffix names the layer | 348 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
 | nothing in the name says | 6 | `apps/last-loop-lepin/site/src/clock-store.ts`, `apps/last-loop-lepin/site/src/lib/api-error.ts`, `apps/last-loop-lepin/site/src/lib/api.ts` |
 
 ## How does a module that exports a hook say so in its name?
@@ -114,14 +114,14 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 556 |
+| `.core.ts` | 559 |
 | `.utils.ts` | 168 |
 | `.service.ts` | 121 |
-| `.adapter.ts` | 103 |
+| `.adapter.ts` | 108 |
 | `.controller.ts` | 93 |
 | `.queries.ts` | 66 |
+| `.repository.ts` | 65 |
 | `.schema.ts` | 65 |
-| `.repository.ts` | 64 |
 | `.setup.ts` | 58 |
 | `.hook.ts` | 50 |
 | `.types.ts` | 33 |

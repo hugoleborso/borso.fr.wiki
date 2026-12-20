@@ -1,6 +1,6 @@
 # ADR-2026-09-14T1904: `@simplewebauthn` carries the passkey flow, as an alternative single factor
 
-- **Status:** accepted
+- **Status:** superseded by ADR-2026-12-19T1234
 - **Date:** 2026-09-14
 - **Deciders:** Hugo Borsoni
 - **Tags:** member-accounts-and-setlist-voting, auth, deps
@@ -103,7 +103,7 @@ no shared process between the options call and the verify call.
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/22eb14aafa6ea43f786a6dd8338523bdaab5899a/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
+- Spec: [`docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/158f28b05dc03b0cd737bf31a6dcb7769dd521ec/docs/features/pragma/member-accounts-and-setlist-voting/spec/spec.md)
 - Plan: `docs/features/pragma/member-accounts-and-setlist-voting/plan/plan.md`
 - Commit: pending
 - Files: `apps/pragma/api/src/auth/passkey.adapter.ts`,

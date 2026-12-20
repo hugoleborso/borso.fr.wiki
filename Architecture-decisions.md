@@ -4,6 +4,8 @@ Every ADR, newest first.
 
 - [ADR-{{id}}: {{short title naming the chosen path, never the question}}](adr-template)
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-19T1235: AWS's dsql-lint gates every migration, beside a trimmed local checker](adr-2026-12-19T1235-aws-dsql-lint-gates-migrations)
+- [ADR-2026-12-19T1234: Better Auth carries the accounts of every app, on DSQL without foreign keys](adr-2026-12-19T1234-better-auth-carries-every-app-account)
 - [ADR-2026-12-15T1400: last-loop-lepin date pickers come from React Aria Components](adr-2026-12-15T1400-last-loop-lepin-date-pickers-come-from-react-aria-components)
 - [ADR-2026-12-15T1338: three.js draws the concert stage from a scene file](adr-2026-12-15T1338-three-js-draws-the-concert-stage-from-a-scene-file)
 - [ADR-2026-12-11T1740: last-loop-lepin bibs are paid by bank transfer or Wero, behind a payment-method seam](adr-2026-12-11T1740-last-loop-lepin-bibs-are-paid-by-transfer-behind-a-payment-method-seam)
