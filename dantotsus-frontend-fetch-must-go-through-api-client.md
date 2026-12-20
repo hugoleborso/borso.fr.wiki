@@ -118,10 +118,10 @@ on the read side. See the companion knowledge entry
 code gets a lint error.* Shipped as the Biome Grit plugin
 `no-direct-api-fetch-in-site.grit`, registered in
 `apps/last-loop-lepin/biome.jsonc`; the rule survived the move off Biome and is
-now [`eslint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/c8f9894ebabaf11a4e44043d2db4fefc632171ae/eslint-rules/no-direct-api-fetch-in-site.js),
+now [`eslint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/48edc045d61797a8ac7161d27c2dbce2af6b804e/eslint-rules/no-direct-api-fetch-in-site.js),
 which fires on a string or template literal starting with `/api/` passed as the
 first argument to `fetch`. Its sibling
-[`eslint-rules/no-api-anchor-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/c8f9894ebabaf11a4e44043d2db4fefc632171ae/eslint-rules/no-api-anchor-in-site.js)
+[`eslint-rules/no-api-anchor-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/48edc045d61797a8ac7161d27c2dbce2af6b804e/eslint-rules/no-api-anchor-in-site.js)
 refuses the same path in a JSX attribute, such as a link's `href`.
 Dynamic URLs (variables, absolute URLs returned by the API) are
 intentionally not caught. Those are the legitimate non-apiClient

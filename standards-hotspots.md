@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `c8f9894eb`, from the last 400 commit(s) over 2393 tracked source file(s).
+Read at `48edc045d`, from the last 400 commit(s) over 2393 tracked source file(s).
 
 ## The files
 
@@ -34,7 +34,7 @@ Read at `c8f9894eb`, from the last 400 commit(s) over 2393 tracked source file(s
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 7 | unknown | the path does not say what the file is | 7 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 8 | unknown | the path does not say what the file is | 8 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |

@@ -29,7 +29,7 @@ single test executes.
 
 ## Pattern — `scripts/local-postgres.sh`
 
-The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/c8f9894ebabaf11a4e44043d2db4fefc632171ae/scripts/local-postgres.sh):
+The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/48edc045d61797a8ac7161d27c2dbce2af6b804e/scripts/local-postgres.sh):
 a wrapper around the system `postgresql-16` package's `initdb` + `pg_ctl`
 that gives any app a sandbox-private cluster with **no Docker dependency**.
 
@@ -110,3 +110,10 @@ Behaviour:
   must exist). The repo's `scripts/install-repo-deps.sh` doesn't install
   this — it's a sandbox-side concern. Add it to your dockerfile / runner
   bootstrap if you need it everywhere.
+
+## Keep the data directory out of `/tmp/claude-0`
+
+On PR #532, `/tmp/claude-0` went back to mode 700 mid-session, and a Postgres
+the session had started as the `postgres` user under it lost its data
+directory (observed by the main session). The script's own data directory,
+`/tmp/borso-pg-<app>` (`scripts/local-postgres.sh`), sits outside it.

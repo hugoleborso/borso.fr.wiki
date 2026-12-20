@@ -44,6 +44,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [AWS Backup covers Aurora DSQL](knowledge-aws-backup-covers-aurora-dsql)
 - [`aws dsql generate-db-connect-admin-auth-token` wants `--hostname`, not `--identifier`](knowledge-aws-dsql-cli-token-flag-name)
 - [Bash `read` takes a pipe one byte at a time](knowledge-bash-read-takes-a-pipe-one-byte-at-a-time)
+- [Better Auth 1.7 differs from the servers it replaced](knowledge-better-auth-1-7-differs-from-the-servers-it-replaced)
 - [borso.fr attached to another repository's session](knowledge-borso-fr-attached-to-another-repositorys-session)
 - [`/tmp/cdk.out*` leftover directories silently fill the sandbox disk](knowledge-cdk-out-tmp-fills-the-sandbox-disk)
 - [CDK Route 53: trailing-dot `recordName` when the zone is a CFN token](knowledge-cdk-route53-zone-token-pitfall)
