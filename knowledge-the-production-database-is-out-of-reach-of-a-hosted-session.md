@@ -140,9 +140,16 @@ When the answer gates a merge, as it did here, say so in the pull
 request's *Before merge* block. No check in CI can see a production table,
 so a human or the read path above owns that line.
 
+## Row counts need `count(*)`
+
+`pg_stat_user_tables` returns no row to the reader. On pragma's prod schema on
+2026-12-20 it held 0 rows, while `information_schema.tables` listed 33 tables
+and `pg_class` 63 relations (measured with `db-read.sh`). Whether DSQL or the
+role empties it is unknown. Count rows with one `count(*)` per table.
+
 ## Related
 
-- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/8e059ad173d1a1652c8e5899b5dd70d937fe20c7/scripts/dsql-shell.sh) now requires `APP`;
+- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/5ba513e6ed5dfe51838730e2f88f62748006ba59/scripts/dsql-shell.sh) now requires `APP`;
   see [`the-database-shell-that-opened-the-other-app.md`](dantotsus-the-database-shell-that-opened-the-other-app).
 - [`aws-dsql-cli-token-flag-name.md`](knowledge-aws-dsql-cli-token-flag-name) for the
   token command's flag.
