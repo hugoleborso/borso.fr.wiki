@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `56847fb02`, from the last 400 commit(s) over 2401 tracked source file(s).
+Read at `195327aed`, from the last 400 commit(s) over 2402 tracked source file(s).
 
 ## The files
 
@@ -32,26 +32,26 @@ Read at `56847fb02`, from the last 400 commit(s) over 2401 tracked source file(s
 | `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/pragma/domain/input-limits.core.ts` | 9 | core | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 9 | unknown | the path does not say what the file is | 9 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 8 | unknown | the path does not say what the file is | 8 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/vite.config.ts` | 6 | config | follows no recorded pattern | 6 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 5 | core | follows no recorded pattern | 5 |
+| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
+| `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
+| `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 5 | route | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/routes/setlists/vote-deck.core.ts` | 5 | route | follows no recorded pattern | 5 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 5 | core | follows no recorded pattern | 5 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/pragma/api/src/members/members.schema.ts` | 4 | schema | follows no recorded pattern | 4 |
 | `apps/pragma/api/src/studies/studies.types.ts` | 4 | types | follows no recorded pattern | 4 |
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/page-rendering.core.ts` | 4 | core | follows no recorded pattern | 4 |
-| `apps/talos/site/src/lib/press-gesture.hook.ts` | 4 | hook | follows no recorded pattern | 4 |
-| `infra/cdk/src/internal/agent-reader/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 
-163 more file(s) score above zero and are not shown.
+164 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | setup | 39 | 75 |
-| core | 40 | 65 |
+| core | 40 | 64 |
+| unknown | 18 | 26 |
 | service | 6 | 25 |
 | config | 21 | 23 |
 | entrypoint | 5 | 23 |
 | types | 14 | 23 |
-| unknown | 17 | 21 |
 | schema | 7 | 20 |
 | atom | 12 | 16 |
 | route | 7 | 14 |

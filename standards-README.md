@@ -40,9 +40,9 @@ code cannot, whether a name is the one the domain uses, whether a repository is
 projecting when it should be returning rows. No rule can ask those.
 
 Every `reviewer` bullet in the numbered standards is what the
-[`technical-validator`](https://github.com/hugoleborso/borso.fr/blob/56847fb02e593e108f820d4fe1c4924c902eed32/.claude/agents/technical-validator.md)
+[`technical-validator`](https://github.com/hugoleborso/borso.fr/blob/195327aedcf6a0a92f9ca415403ed70576b73fad/.claude/agents/technical-validator.md)
 agent checks besides the spec, during
-[`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/56847fb02e593e108f820d4fe1c4924c902eed32/.claude/skills/technical-validation/SKILL.md).
+[`/technical-validation`](https://github.com/hugoleborso/borso.fr/blob/195327aedcf6a0a92f9ca415403ed70576b73fad/.claude/skills/technical-validation/SKILL.md).
 It never repeats what lint already did, and widening what it checks means
 writing a `reviewer` bullet in a standard rather than editing the agent.
 
@@ -82,7 +82,7 @@ patterns by exposure, which is followers times defects. A pattern with forty
 followers and one defect has propagated that mistake forty times.
 
 The index answers which patterns exist, and
-[`blueprint-coverage.html`](https://github.com/hugoleborso/borso.fr/blob/56847fb02e593e108f820d4fe1c4924c902eed32/docs/standards/blueprint-coverage.html)
+[`blueprint-coverage.html`](https://github.com/hugoleborso/borso.fr/blob/195327aedcf6a0a92f9ca415403ed70576b73fad/docs/standards/blueprint-coverage.html)
 answers which code carries one, bucketed by application and layer. Read it
 before adding a blueprint: a layer sitting at nought per cent is either a
 pattern nobody has written down yet or a layer whose files are genuinely all
@@ -103,7 +103,7 @@ fits none declares its own `@Blueprint`.
 
 ## How a standard differs from a dantotsu
 
-A standard records what we decided, and a [dantotsu](https://github.com/hugoleborso/borso.fr/blob/56847fb02e593e108f820d4fe1c4924c902eed32/docs/dantotsus) records what
+A standard records what we decided, and a [dantotsu](https://github.com/hugoleborso/borso.fr/blob/195327aedcf6a0a92f9ca415403ed70576b73fad/docs/dantotsus) records what
 we learned when a decision turned out to be incomplete.
 
 When a dantotsu ends by adding a rule, the rule belongs in this folder too,

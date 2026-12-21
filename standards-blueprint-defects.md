@@ -13,13 +13,13 @@ of them, and is the first place to look when the same bug appears twice.
 A dantotsu opts in by naming the pattern in its front matter, as
 `blueprints: [some-id]`. Most defects implicate no pattern and name none.
 
-Read from 425 dantotsu(s).
+Read from 429 dantotsu(s).
 
 Ordered by exposure, which is followers times defects.
 
 | Blueprint | Followers | Defects | Recorded in |
 | --- | --- | --- | --- |
-| `query-optimistic-mutation` — Optimistic Mutation | 59 | 5 | [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
+| `query-optimistic-mutation` — Optimistic Mutation | 59 | 6 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it), [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
 | `core-decision` — Core Decision Function | 213 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
 | `service-orchestration` — Service Orchestration | 106 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `test-lint-rule` — Lint Rule Tester Suite | 49 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
@@ -28,6 +28,7 @@ Ordered by exposure, which is followers times defects.
 | `core-lookup-table` — Core Lookup Table | 31 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
 | `test-cdk-synth` — Construct Synthesis Test | 25 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `repository-idempotent-upsert` — Repository Idempotent Upsert | 23 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `query-optimistic-insert` — Optimistic Insert | 13 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |
 | `core-form-schema` — Core Form Schema And Payload | 10 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `test-artifact-audit` — Test Artifact Audit | 10 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
 | `cloudfront-function-source` — CloudFront Function Source | 3 | 2 | [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [cloudfront-function-runtime-es5](dantotsus-cloudfront-function-runtime-es5) |

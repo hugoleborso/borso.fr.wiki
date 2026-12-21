@@ -29,7 +29,7 @@ single test executes.
 
 ## Pattern — `scripts/local-postgres.sh`
 
-The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/56847fb02e593e108f820d4fe1c4924c902eed32/scripts/local-postgres.sh):
+The repo ships [`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/195327aedcf6a0a92f9ca415403ed70576b73fad/scripts/local-postgres.sh):
 a wrapper around the system `postgresql-16` package's `initdb` + `pg_ctl`
 that gives any app a sandbox-private cluster with **no Docker dependency**.
 
@@ -106,8 +106,8 @@ Behaviour:
 
 ## Pre-requisites
 
-- `postgresql-16` apt package installed (`/usr/lib/postgresql/16/bin/initdb`
-  must exist). The repo's `scripts/install-repo-deps.sh` doesn't install
+- `postgresql-16` from apt (`/usr/lib/postgresql/16/bin/initdb` must exist), or
+  `brew install postgresql@16` on macOS, where the script reads Homebrew's keg. The repo's `scripts/install-repo-deps.sh` doesn't install
   this — it's a sandbox-side concern. Add it to your dockerfile / runner
   bootstrap if you need it everywhere.
 
