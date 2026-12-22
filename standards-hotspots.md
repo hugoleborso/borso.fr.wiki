@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `841c3e1d8`, from the last 400 commit(s) over 2375 tracked source file(s).
+Read at `c641e1ca7`, from the last 400 commit(s) over 2375 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `841c3e1d8`, from the last 400 commit(s) over 2375 tracked source file(s
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/page-rendering.core.ts` | 4 | core | follows no recorded pattern | 4 |
 
-165 more file(s) score above zero and are not shown.
+163 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -63,8 +63,8 @@ one.
 | --- | --- | --- |
 | setup | 39 | 76 |
 | core | 41 | 67 |
-| unknown | 18 | 26 |
 | service | 6 | 25 |
+| unknown | 18 | 25 |
 | config | 21 | 24 |
 | entrypoint | 5 | 24 |
 | types | 14 | 23 |
