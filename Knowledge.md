@@ -49,6 +49,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`/tmp/cdk.out*` leftover directories silently fill the sandbox disk](knowledge-cdk-out-tmp-fills-the-sandbox-disk)
 - [CDK Route 53: trailing-dot `recordName` when the zone is a CFN token](knowledge-cdk-route53-zone-token-pitfall)
 - [Unsticking a CloudFormation stack from `UPDATE_ROLLBACK_IN_PROGRESS` and similar transient states](knowledge-cfn-update-rollback-recovery)
+- [Chess sites and Stockfish from a cloud session](knowledge-chess-sites-and-stockfish-from-a-session)
 - [`chess.js` v1 throws on illegal moves (it used to return `null`)](knowledge-chessjs-v1-throws-on-illegal-move)
 - [Claude Code's built-in output styles live in the binary, not in the docs](knowledge-claude-code-built-in-output-styles)
 - [Claude Code links open in the app on a phone](knowledge-claude-code-links-open-in-the-app-on-a-phone)
