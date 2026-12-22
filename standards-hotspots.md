@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `a28304e8f`, from the last 400 commit(s) over 2402 tracked source file(s).
+Read at `64bbe486a`, from the last 400 commit(s) over 2375 tracked source file(s).
 
 ## The files
 
@@ -28,13 +28,13 @@ Read at `a28304e8f`, from the last 400 commit(s) over 2402 tracked source file(s
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 14 | service | follows no recorded pattern | 14 |
 | `infra/cdk/src/index.ts` | 7 | unknown | follows no recorded pattern; the path does not say what the file is | 14 |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
+| `apps/talos/site/src/App.tsx` | 12 | entrypoint | follows no recorded pattern | 12 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 11 | schema | follows no recorded pattern | 11 |
-| `apps/talos/site/src/App.tsx` | 11 | entrypoint | follows no recorded pattern | 11 |
 | `apps/pragma/domain/input-limits.core.ts` | 9 | core | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/App.tsx` | 9 | entrypoint | follows no recorded pattern | 9 |
+| `apps/talos/site/src/screen-loaders.setup.ts` | 9 | setup | follows no recorded pattern | 9 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 9 | unknown | the path does not say what the file is | 9 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
-| `apps/talos/site/src/screen-loaders.setup.ts` | 8 | setup | follows no recorded pattern | 8 |
 | `apps/pragma/api/src/setlists/setlists-tools.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
 | `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
@@ -51,7 +51,7 @@ Read at `a28304e8f`, from the last 400 commit(s) over 2402 tracked source file(s
 | `apps/pragma/site/src/lib/next-concert.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/page-rendering.core.ts` | 4 | core | follows no recorded pattern | 4 |
 
-164 more file(s) score above zero and are not shown.
+165 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,12 +61,12 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 39 | 75 |
-| core | 40 | 64 |
+| setup | 39 | 76 |
+| core | 41 | 67 |
 | unknown | 18 | 26 |
 | service | 6 | 25 |
-| config | 21 | 23 |
-| entrypoint | 5 | 23 |
+| config | 21 | 24 |
+| entrypoint | 5 | 24 |
 | types | 14 | 23 |
 | schema | 7 | 20 |
 | atom | 12 | 16 |
