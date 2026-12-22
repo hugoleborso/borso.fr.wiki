@@ -68,12 +68,12 @@ the type, write the test that states the behaviour. Only when neither works
 does the explanation belong in a document under `docs/`, because it is about
 something outside this file: a vendor bug, an edge runtime that is not Node, a
 CloudFormation intrinsic that looks like a mistake. That is a
-[knowledge entry](https://github.com/hugoleborso/borso.fr/blob/0dd49757db14c6447a3e1fdfaeaabf3fe8b3f91a/docs/knowledge) or an [architecture decision
+[knowledge entry](https://github.com/hugoleborso/borso.fr/blob/02ed73d33930f5e55d70823266a20e104a928d8c/docs/knowledge) or an [architecture decision
 record](../adr/README.md), and the code carries no trace of it.
 
 A comment recording how a piece of code changed over time is never the right
 artefact. What the code used to do belongs in `git log`, in the pull request,
-and in [the dantotsus](https://github.com/hugoleborso/borso.fr/blob/0dd49757db14c6447a3e1fdfaeaabf3fe8b3f91a/docs/dantotsus) when it cost us something.
+and in [the dantotsus](https://github.com/hugoleborso/borso.fr/blob/02ed73d33930f5e55d70823266a20e104a928d8c/docs/dantotsus) when it cost us something.
 
 What stays is not a comment but an annotation a generator parses: `@Blueprint`
 and its `@BlueprintName` / `@BlueprintUsage` / `@BlueprintDescription` fields,
@@ -102,7 +102,7 @@ Write what the code has to look like today. A reader does not need to know that
 a check was missing, that a path was wrong, or which review turned the rule up,
 and every sentence of that kind is one more sentence between them and the rule.
 The history belongs in `git log`, in the pull request, and in
-[the dantotsus](https://github.com/hugoleborso/borso.fr/blob/0dd49757db14c6447a3e1fdfaeaabf3fe8b3f91a/docs/dantotsus) when it cost us something.
+[the dantotsus](https://github.com/hugoleborso/borso.fr/blob/02ed73d33930f5e55d70823266a20e104a928d8c/docs/dantotsus) when it cost us something.
 
 ## How these documents are written
 

@@ -60,5 +60,5 @@ Each record carries its own title and status in its first lines:
 The pull request body's *Decisions* table has one row per ADR the branch
 references, and the row links the record. The body repeats none of its
 reasoning. The skill at
-[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/0dd49757db14c6447a3e1fdfaeaabf3fe8b3f91a/.claude/skills/open-pr/SKILL.md) carries the
+[`.claude/skills/open-pr/SKILL.md`](https://github.com/hugoleborso/borso.fr/blob/02ed73d33930f5e55d70823266a20e104a928d8c/.claude/skills/open-pr/SKILL.md) carries the
 rule.
