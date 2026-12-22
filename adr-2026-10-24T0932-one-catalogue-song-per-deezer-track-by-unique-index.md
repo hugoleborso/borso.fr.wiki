@@ -7,7 +7,7 @@
 
 ## Context
 
-The standards review of the takes branch (finding #16, [report](https://github.com/hugoleborso/borso.fr/blob/7ff679497accb12bf7a0d5a83a3b62c081f686cd/docs/features/pragma/song-takes-and-push/validation/standards-review-2026-10-24.md)) found that "one catalogue song per Deezer track" is decided from a read in `songs.service.ts`. When two audience members suggest the same unknown track at the same moment, both requests read "absent" and both import a song. The rule is keyed on an identifier an outside service assigns, which makes the fix an ADR trigger.
+The standards review of the takes branch (finding #16, [report](https://github.com/hugoleborso/borso.fr/blob/aeafd65417e2bdd1cf1987fa704d393dbe68807f/docs/features/pragma/song-takes-and-push/validation/standards-review-2026-10-24.md)) found that "one catalogue song per Deezer track" is decided from a read in `songs.service.ts`. When two audience members suggest the same unknown track at the same moment, both requests read "absent" and both import a song. The rule is keyed on an identifier an outside service assigns, which makes the fix an ADR trigger.
 
 DSQL builds every non-primary index asynchronously (`CREATE UNIQUE INDEX ASYNC`, [knowledge entry §11](knowledge-dsql-postgres-compat-gaps)). pragma's migration runner submits the statement and does not wait for the job in `sys.jobs`. A build that fails, for example on rows that already break the rule, leaves no error in the deploy, and the index does not enforce anything.
 
@@ -60,8 +60,8 @@ DSQL builds every non-primary index asynchronously (`CREATE UNIQUE INDEX ASYNC`,
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/song-takes-and-push/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/7ff679497accb12bf7a0d5a83a3b62c081f686cd/docs/features/pragma/song-takes-and-push/spec/spec.md)
-- Review: [`standards-review-2026-10-24.md`](https://github.com/hugoleborso/borso.fr/blob/7ff679497accb12bf7a0d5a83a3b62c081f686cd/docs/features/pragma/song-takes-and-push/validation/standards-review-2026-10-24.md), finding #16
+- Spec: [`docs/features/pragma/song-takes-and-push/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/aeafd65417e2bdd1cf1987fa704d393dbe68807f/docs/features/pragma/song-takes-and-push/spec/spec.md)
+- Review: [`standards-review-2026-10-24.md`](https://github.com/hugoleborso/borso.fr/blob/aeafd65417e2bdd1cf1987fa704d393dbe68807f/docs/features/pragma/song-takes-and-push/validation/standards-review-2026-10-24.md), finding #16
 - Commit: [`d117a320`](https://github.com/hugoleborso/borso.fr/commit/d117a320bc674195391e50c3e739654441d5f177) (PR #193, squashed)
 - Files: `apps/pragma/api/src/songs/songs.schema.ts`, `apps/pragma/api/src/songs/songs.service.ts`, `apps/pragma/api/src/database/migrations/`
 - Related ADRs: ADR-2026-06-06T1326 (no foreign keys on DSQL)

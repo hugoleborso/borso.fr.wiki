@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `7ff679497`, from the last 400 commit(s).
+Read at `aeafd6541`, from the last 400 commit(s).
 
-12 pair(s) are left out because the module graph does not
+7 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -34,22 +34,7 @@ together.
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
 | `apps/talos/site/src/components/molecules/LearningRow.tsx` | `apps/talos/site/src/components/organisms/learning-board.core.ts` | 100% | 4 | 4 / 4 |
-| `apps/banana-rush/vitest.config.ts` | `apps/borso-fr/vitest.config.ts` | 80% | 4 | 5 / 4 |
-| `apps/borso-fr/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 80% | 4 | 4 / 5 |
-| `apps/banana-rush/vitest.config.ts` | `apps/borsouvertures/vitest.config.ts` | 67% | 4 | 5 / 5 |
-| `apps/borso-fr/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 67% | 4 | 4 / 6 |
-| `apps/banana-rush/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 57% | 4 | 5 / 6 |
-| `apps/borso-fr/vitest.config.ts` | `apps/talos/vitest.config.ts` | 57% | 4 | 4 / 7 |
-| `apps/borsouvertures/vitest.config.ts` | `apps/last-loop-lepin/vitest.config.ts` | 57% | 4 | 5 / 6 |
-| `apps/banana-rush/vitest.config.ts` | `apps/talos/vitest.config.ts` | 50% | 4 | 5 / 7 |
-| `apps/borsouvertures/vitest.config.ts` | `apps/talos/vitest.config.ts` | 50% | 4 | 5 / 7 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/talos/vitest.config.ts` | 44% | 4 | 6 / 7 |
-| `apps/pragma/site/src/routes/catalog/SongScenePage.tsx` | `apps/pragma/site/src/routes/setlists/SetlistScenePage.tsx` | 40% | 4 | 6 / 8 |
-| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 33% | 5 | 13 / 7 |
-| `apps/borso-fr/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 31% | 4 | 4 / 13 |
-| `apps/banana-rush/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 29% | 4 | 5 / 13 |
-| `apps/borsouvertures/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 29% | 4 | 5 / 13 |
-| `apps/last-loop-lepin/vitest.config.ts` | `apps/pragma/vitest.config.ts` | 27% | 4 | 6 / 13 |
+| `apps/pragma/vitest.config.ts` | `apps/talos/vitest.config.ts` | 33% | 4 | 10 / 6 |
 
 ## Coupled, and connected
 

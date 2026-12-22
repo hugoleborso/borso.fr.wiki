@@ -25,7 +25,7 @@ Ordered by exposure, which is followers times defects.
 | `test-lint-rule` — Lint Rule Tester Suite | 49 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
 | `repository-query` — Repository Query | 75 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
 | `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 27 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
-| `core-lookup-table` — Core Lookup Table | 35 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
+| `core-lookup-table` — Core Lookup Table | 36 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
 | `test-cdk-synth` — Construct Synthesis Test | 25 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `repository-idempotent-upsert` — Repository Idempotent Upsert | 24 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
 | `query-optimistic-insert` — Optimistic Insert | 13 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |

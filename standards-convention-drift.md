@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 2605 source file(s).
+Read from 2604 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -67,7 +67,7 @@ Read from 2605 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 115 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
+| kebab | 113 | `apps/banana-rush/api/src/games/join-code.utils.ts`, `apps/banana-rush/api/src/games/player-token.utils.ts`, `apps/banana-rush/site/src/lib/banana-rain.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -85,7 +85,7 @@ Read from 2605 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 450 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
+| the suffix names the layer | 449 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
 | nothing in the name says | 8 | `apps/borsouvertures/scripts/build-openings.ts`, `apps/borsouvertures/site/src/config/openingsCacheVersion.ts`, `apps/borsouvertures/site/src/openings/loadOpenings.ts` |
 
 ## Does a file in last-loop-lepin say which layer it is in?
@@ -103,7 +103,7 @@ Read from 2605 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 59 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
+| <name>.hook.ts | 58 | `apps/banana-rush/site/src/lib/game-socket.hook.ts`, `apps/banana-rush/site/src/lib/round-clock.hook.ts`, `apps/banana-rush/site/src/lib/speech-bid.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,8 +114,8 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 627 |
-| `.utils.ts` | 187 |
+| `.core.ts` | 628 |
+| `.utils.ts` | 185 |
 | `.service.ts` | 118 |
 | `.adapter.ts` | 112 |
 | `.controller.ts` | 88 |
@@ -123,7 +123,7 @@ than 3 files is either a convention nobody wrote down or an accident.
 | `.repository.ts` | 66 |
 | `.schema.ts` | 65 |
 | `.queries.ts` | 64 |
-| `.hook.ts` | 60 |
+| `.hook.ts` | 59 |
 | `.types.ts` | 39 |
 | `.config.ts` | 32 |
 | `.middleware.ts` | 28 |
