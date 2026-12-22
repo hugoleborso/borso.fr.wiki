@@ -19,39 +19,39 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `aeafd6541`, from the last 400 commit(s) over 2604 tracked source file(s).
+Read at `95a0b8cc7`, from the last 400 commit(s) over 3084 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 10 | setup | follows no recorded pattern | 10 |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 10 | schema | follows no recorded pattern | 10 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 8 | atom | follows no recorded pattern | 8 |
-| `apps/talos/site/src/App.tsx` | 8 | entrypoint | follows no recorded pattern | 8 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 7 | service | follows no recorded pattern | 7 |
-| `apps/pragma/domain/input-limits.core.ts` | 7 | core | follows no recorded pattern | 7 |
-| `apps/borsouvertures/scripts/build-openings.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
-| `apps/borsouvertures/site/src/state/appState.ts` | 6 | unknown | the path does not say what the file is | 6 |
-| `apps/talos/site/src/screen-loaders.setup.ts` | 6 | setup | follows no recorded pattern | 6 |
-| `infra/cdk/src/index.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 8 | schema | follows no recorded pattern | 8 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 6 | service | follows no recorded pattern | 6 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
-| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
+| `apps/borsouvertures/site/src/state/appState.ts` | 5 | unknown | the path does not say what the file is | 5 |
+| `apps/pragma/domain/input-limits.core.ts` | 5 | core | follows no recorded pattern | 5 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 5 | atom | follows no recorded pattern | 5 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 5 | setup | follows no recorded pattern | 5 |
+| `apps/talos/site/src/App.tsx` | 5 | entrypoint | follows no recorded pattern | 5 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
-| `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 4 | atom | follows no recorded pattern | 4 |
-| `apps/borsouvertures/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 4 | core | follows no recorded pattern | 4 |
-| `apps/pragma/scripts/task-metrics/task-walks.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
-| `apps/pragma/site/src/App.tsx` | 4 | entrypoint | follows no recorded pattern | 4 |
+| `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
+| `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
+| `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
+| `infra/cdk/src/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `apps/last-loop-lepin/api/src/helpers/observability/unhandled-error.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
-| `apps/last-loop-lepin/site/src/observability/sentry.ts` | 3 | unknown | the path does not say what the file is | 3 |
+| `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
+| `apps/borsouvertures/vite.config.ts` | 3 | config | follows no recorded pattern | 3 |
+| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 3 | core | follows no recorded pattern | 3 |
+| `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
+| `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
+| `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 
-110 more file(s) score above zero and are not shown.
+77 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| setup | 41 | 50 |
-| core | 41 | 38 |
-| config | 21 | 23 |
-| unknown | 18 | 16 |
-| atom | 12 | 14 |
-| entrypoint | 5 | 14 |
-| schema | 7 | 14 |
-| service | 6 | 14 |
-| organism | 10 | 9 |
-| types | 14 | 9 |
+| core | 41 | 31 |
+| config | 26 | 29 |
+| setup | 43 | 26 |
+| unknown | 18 | 14 |
+| atom | 12 | 10 |
+| schema | 7 | 10 |
+| entrypoint | 5 | 9 |
+| service | 6 | 9 |
+| types | 14 | 8 |
+| organism | 10 | 6 |

@@ -9,7 +9,7 @@
 
 Pragma promises offline reading on the way to a concert: the catalog, the
 songs and the next session's setlist
-([first-features spec, section 5](https://github.com/hugoleborso/borso.fr/blob/aeafd65417e2bdd1cf1987fa704d393dbe68807f/docs/features/pragma/first-features/spec/spec.md)).
+([first-features spec, section 5](https://github.com/hugoleborso/borso.fr/blob/95a0b8cc788213457d6e43ba4cf61ee678ee83bc/docs/features/pragma/first-features/spec/spec.md)).
 Since commit `fec7d61e` the service worker answers the cached API reads with
 stale-while-revalidate (`apps/pragma/site/public/sw.js:124-135`). It returns
 its copy first whenever one exists, online too, and no write ever updates that
@@ -111,7 +111,7 @@ restored cache answers. There is no second copy left to drift from the first.
 
 ## Implementation pointers
 
-- Spec: [first-features, section 5](https://github.com/hugoleborso/borso.fr/blob/aeafd65417e2bdd1cf1987fa704d393dbe68807f/docs/features/pragma/first-features/spec/spec.md)
+- Spec: [first-features, section 5](https://github.com/hugoleborso/borso.fr/blob/95a0b8cc788213457d6e43ba4cf61ee678ee83bc/docs/features/pragma/first-features/spec/spec.md)
 - Plan: none yet, to be written after this record is accepted
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/pragma/site/public/sw.js:80-91` (cached API paths),

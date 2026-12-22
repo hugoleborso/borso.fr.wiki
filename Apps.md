@@ -2,6 +2,11 @@
 
 The README, vocabulary and contracts of each app under `apps/`.
 
+## archipel
+
+- [Credits](apps-archipel-CREDITS)
+- [Vocabulary — archipel](apps-archipel-VOCABULARY)
+
 ## banana-rush
 
 - [Vocabulary — banana-rush](apps-banana-rush-VOCABULARY)
