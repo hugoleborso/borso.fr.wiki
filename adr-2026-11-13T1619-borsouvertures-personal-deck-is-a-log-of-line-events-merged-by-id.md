@@ -82,7 +82,7 @@ It would be worth reversing if the operator wants to edit a line's moves in plac
 
 ## Implementation pointers
 
-- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/fcf17e6a90e5a7fd7152f3f465e5642bff7a25d1/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision row of 2026-11-13 on the open explorer and the personal deck
+- Spec: [`docs/features/borsouvertures/opening-trainer/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/docs/features/borsouvertures/opening-trainer/spec/spec.md), decision row of 2026-11-13 on the open explorer and the personal deck
 - Plan: none, the change was briefed directly
 - Commit: stamped by /after-task-kaizen on merge
 - Files: `apps/borsouvertures/domain/deck-line-event.core.ts`, `apps/borsouvertures/api/src/deck-line-events/`, `apps/borsouvertures/api/src/database/migrations/0001_deck_line_event.sql`, `apps/borsouvertures/site/src/personal-deck/`, `apps/borsouvertures/site/src/review/sync.setup.ts`

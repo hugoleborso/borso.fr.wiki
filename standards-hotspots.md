@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `fcf17e6a9`, from the last 400 commit(s) over 3089 tracked source file(s).
+Read at `5f46106d2`, from the last 400 commit(s) over 3097 tracked source file(s).
 
 ## The files
 
@@ -33,7 +33,6 @@ Read at `fcf17e6a9`, from the last 400 commit(s) over 3089 tracked source file(s
 | `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 4 | service | follows no recorded pattern | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
@@ -42,14 +41,15 @@ Read at `fcf17e6a9`, from the last 400 commit(s) over 3089 tracked source file(s
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/domain/input-limits.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 3 | atom | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
 
 64 more file(s) score above zero and are not shown.
 
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | config | 26 | 30 |
-| core | 41 | 24 |
-| setup | 43 | 15 |
+| core | 41 | 23 |
+| setup | 43 | 14 |
 | unknown | 18 | 14 |
 | entrypoint | 5 | 9 |
 | atom | 12 | 8 |
 | schema | 7 | 8 |
-| service | 6 | 7 |
 | types | 14 | 7 |
+| service | 6 | 6 |
 | organism | 10 | 5 |

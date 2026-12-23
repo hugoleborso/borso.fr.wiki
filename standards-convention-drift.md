@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3089 source file(s).
+Read from 3097 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -22,7 +22,7 @@ Read from 3089 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 46 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
+| kebab | 47 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
@@ -31,7 +31,7 @@ Read from 3089 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 246 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
+| pascal | 247 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -94,7 +94,7 @@ Read from 3089 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 347 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
+| the suffix names the layer | 357 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
 | nothing in the name says | 6 | `apps/last-loop-lepin/site/src/clock-store.ts`, `apps/last-loop-lepin/site/src/lib/api-error.ts`, `apps/last-loop-lepin/site/src/lib/api.ts` |
 
 ## How does a module that exports a hook say so in its name?
@@ -114,12 +114,12 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 827 |
+| `.core.ts` | 830 |
 | `.utils.ts` | 200 |
-| `.service.ts` | 129 |
-| `.adapter.ts` | 123 |
+| `.service.ts` | 130 |
+| `.adapter.ts` | 121 |
 | `.controller.ts` | 94 |
-| `.setup.ts` | 84 |
+| `.setup.ts` | 85 |
 | `.hook.ts` | 73 |
 | `.repository.ts` | 72 |
 | `.schema.ts` | 71 |
