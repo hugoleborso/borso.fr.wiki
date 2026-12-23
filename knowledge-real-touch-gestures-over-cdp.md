@@ -52,7 +52,7 @@ cdp-url` prints `ws://127.0.0.1:<port>/…`; list the page targets at
 `http://127.0.0.1:<port>/json/list` and open the page's
 `webSocketDebuggerUrl`. Measured 2026-10-29: a raw CDP client and
 `agent-browser` drive the same page in turn without either one timing out.
-[`scripts/browser/cdp-session.ts`](https://github.com/hugoleborso/borso.fr/blob/95a0b8cc788213457d6e43ba4cf61ee678ee83bc/scripts/browser/cdp-session.ts) holds
+[`scripts/browser/cdp-session.ts`](https://github.com/hugoleborso/borso.fr/blob/6c7d6de64eb357c4be376ec0bd4b662210543267/scripts/browser/cdp-session.ts) holds
 the client both drivers share.
 
 ```js

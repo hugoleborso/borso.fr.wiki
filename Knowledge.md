@@ -37,6 +37,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Testing on a phone from an agent session](knowledge-agentic-device-testing)
 - [An agent `main` added is not dispatchable in a session that predates it](knowledge-an-agent-added-by-main-is-not-dispatchable-yet)
 - [An exit status read through a pipe is the pipe's](knowledge-an-exit-status-read-through-a-pipe-is-the-pipes)
+- [An installed iPhone app is shorter than the screen](knowledge-an-installed-iphone-app-is-shorter-than-the-screen)
 - [An invariants heading is a vocabulary term](knowledge-an-invariants-heading-is-a-vocabulary-term)
 - [API Gateway HTTP API has no end-to-end response streaming](knowledge-apigw-http-api-has-no-response-streaming)
 - [Audit imported deps and patterns when planning](knowledge-audit-imported-deps-and-patterns-when-planning)
