@@ -143,7 +143,7 @@ So no validator could start in that session. The cause is not known.
 
 When the first worktree call is denied this way, a retry in the same session
 fails too. Do not ask the operator to approve it, as
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/307fedff716951d38906babf047c75afacaa7d0d/.claude/skills/visual-validation/SKILL.md) says.
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/56834fbe5e65bb11473863398f63394b0f587229/.claude/skills/visual-validation/SKILL.md) says.
 Say so once, and finish what needs no report. The operator then chose to open
 the pull request without the validators.
 

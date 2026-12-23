@@ -410,6 +410,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The touch probe that left with the page](dantotsus-the-touch-probe-that-left-with-the-page)
 - [The touch verdict judged the label, not the chip](dantotsus-the-touch-verdict-judged-the-label-not-the-chip)
 - [The trace that carried the secret in its path](dantotsus-the-trace-that-carried-the-secret-in-its-path)
+- [The trade that hid the paper it gave](dantotsus-the-trade-that-hid-the-paper-it-gave)
 - [The warning about `test:e2e --` could not match `test:e2e`](dantotsus-the-trigger-that-could-not-match-test-e2e)
 - [The two seconds that could end after one](dantotsus-the-two-seconds-that-could-end-after-one)
 - [The typecheck that ran on modules nobody installed](dantotsus-the-typecheck-that-ran-on-modules-nobody-installed)
