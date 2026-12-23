@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3084 source file(s).
+Read from 3089 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -67,7 +67,7 @@ Read from 3084 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 127 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 128 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -114,8 +114,8 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 823 |
-| `.utils.ts` | 199 |
+| `.core.ts` | 827 |
+| `.utils.ts` | 200 |
 | `.service.ts` | 129 |
 | `.adapter.ts` | 123 |
 | `.controller.ts` | 94 |

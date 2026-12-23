@@ -19,24 +19,21 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `6c7d6de64`, from the last 400 commit(s) over 3084 tracked source file(s).
+Read at `fcf17e6a9`, from the last 400 commit(s) over 3089 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/talos/api/src/memory/memory-changes.schema.ts` | 8 | schema | follows no recorded pattern | 8 |
+| `apps/talos/api/src/memory/memory-changes.schema.ts` | 6 | schema | follows no recorded pattern | 6 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
 | `apps/borsouvertures/site/src/state/appState.ts` | 5 | unknown | the path does not say what the file is | 5 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 5 | service | follows no recorded pattern | 5 |
 | `apps/talos/site/src/App.tsx` | 5 | entrypoint | follows no recorded pattern | 5 |
 | `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
-| `apps/pragma/domain/input-limits.core.ts` | 4 | core | follows no recorded pattern | 4 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 4 | atom | follows no recorded pattern | 4 |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 4 | service | follows no recorded pattern | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
@@ -45,13 +42,16 @@ Read at `6c7d6de64`, from the last 400 commit(s) over 3084 tracked source file(s
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/__test/test-seed-fixture.core.ts` | 3 | core | follows no recorded pattern | 3 |
+| `apps/pragma/domain/input-limits.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
+| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 3 | atom | follows no recorded pattern | 3 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
 
-70 more file(s) score above zero and are not shown.
+64 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | config | 26 | 30 |
-| core | 41 | 29 |
-| setup | 43 | 21 |
+| core | 41 | 24 |
+| setup | 43 | 15 |
 | unknown | 18 | 14 |
-| schema | 7 | 10 |
-| atom | 12 | 9 |
 | entrypoint | 5 | 9 |
-| service | 6 | 8 |
+| atom | 12 | 8 |
+| schema | 7 | 8 |
+| service | 6 | 7 |
 | types | 14 | 7 |
 | organism | 10 | 5 |
