@@ -9,7 +9,7 @@ This file names the things the application talks about. Use these words in
 identifiers, file names, commit messages and specs. The French name is
 what a French player reads on the screen. The English word is the one code
 uses. The names were decided in
-[the spec](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/docs/features/archipel/core-game/spec/spec.md), which
+[the spec](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/docs/features/archipel/core-game/spec/spec.md), which
 takes the genre's usual words and invents none.
 
 The rules each term holds, and the tests that hold them, sit beside the

@@ -149,7 +149,7 @@ role empties it is unknown. Count rows with one `count(*)` per table.
 
 ## Related
 
-- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/scripts/dsql-shell.sh) now requires `APP`;
+- [`scripts/dsql-shell.sh`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/scripts/dsql-shell.sh) now requires `APP`;
   see [`the-database-shell-that-opened-the-other-app.md`](dantotsus-the-database-shell-that-opened-the-other-app).
 - [`aws-dsql-cli-token-flag-name.md`](knowledge-aws-dsql-cli-token-flag-name) for the
   token command's flag.

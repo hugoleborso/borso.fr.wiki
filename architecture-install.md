@@ -25,7 +25,7 @@ check is a rule that holds, and "put the service logic in the service" is not
 one until the file name says which file is the service.
 
 The resolution order lives in one place,
-[`scripts/blueprints/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/scripts/blueprints/blueprint-utils.ts),
+[`scripts/blueprints/blueprint-utils.ts`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/scripts/blueprints/blueprint-utils.ts),
 shared with the blueprint scripts so the two can never disagree:
 
 1. **Composition roots by name.** `api/src/app.ts`, `api/src/main.ts`,
@@ -73,12 +73,12 @@ exports, call chains and Hono routes, so a `classifyByAst` step could fill the
 
 Each application declares what no source file owns: who uses it, which runtime
 containers it deploys into, and what each external system is. One file under
-[`scripts/architecture/manifests/`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/scripts/architecture/manifests), one
+[`scripts/architecture/manifests/`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/scripts/architecture/manifests), one
 line in the register in
-[`architecture-manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/scripts/architecture/architecture-manifest.ts).
+[`architecture-manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/scripts/architecture/architecture-manifest.ts).
 
 Start from
-[`borso-fr.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/5f46106d265b9d483dc5134d9d73fcfd31f06a33/scripts/architecture/manifests/borso-fr.manifest.ts),
+[`borso-fr.manifest.ts`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/scripts/architecture/manifests/borso-fr.manifest.ts),
 which is the smallest one: a single actor, two containers, no externals.
 
 The manifest is cross-checked against the code in both directions. A declared

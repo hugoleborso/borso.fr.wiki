@@ -36,6 +36,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`agent-browser` device emulation does not propagate `(pointer: coarse)` to `matchMedia`](knowledge-agent-browser-coarse-pointer-emulation)
 - [Testing on a phone from an agent session](knowledge-agentic-device-testing)
 - [An agent `main` added is not dispatchable in a session that predates it](knowledge-an-agent-added-by-main-is-not-dispatchable-yet)
+- [An archipel game edited in the database stops replaying](knowledge-an-archipel-game-edited-in-the-database-stops-replaying)
 - [An exit status read through a pipe is the pipe's](knowledge-an-exit-status-read-through-a-pipe-is-the-pipes)
 - [An installed iPhone app is shorter than the screen](knowledge-an-installed-iphone-app-is-shorter-than-the-screen)
 - [An invariants heading is a vocabulary term](knowledge-an-invariants-heading-is-a-vocabulary-term)

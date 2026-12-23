@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `5f46106d2`, from the last 400 commit(s) over 3097 tracked source file(s).
+Read at `7843a743a`, from the last 400 commit(s) over 3097 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `5f46106d2`, from the last 400 commit(s) over 3097 tracked source file(s
 | `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
 
-64 more file(s) score above zero and are not shown.
+52 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 26 | 30 |
-| core | 41 | 23 |
-| setup | 43 | 14 |
+| config | 26 | 26 |
+| core | 41 | 21 |
 | unknown | 18 | 14 |
-| entrypoint | 5 | 9 |
+| setup | 43 | 11 |
 | atom | 12 | 8 |
-| schema | 7 | 8 |
-| types | 14 | 7 |
+| entrypoint | 5 | 8 |
+| schema | 7 | 7 |
 | service | 6 | 6 |
+| types | 14 | 6 |
 | organism | 10 | 5 |
