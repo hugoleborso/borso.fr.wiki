@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `7843a743a`, from the last 400 commit(s) over 3097 tracked source file(s).
+Read at `a25681e9a`, from the last 400 commit(s) over 3090 tracked source file(s).
 
 ## The files
 
@@ -33,7 +33,6 @@ Read at `7843a743a`, from the last 400 commit(s) over 3097 tracked source file(s
 | `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
-| `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
@@ -45,13 +44,14 @@ Read at `7843a743a`, from the last 400 commit(s) over 3097 tracked source file(s
 | `apps/pragma/domain/input-limits.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 3 | atom | follows no recorded pattern | 3 |
+| `apps/pragma/vite.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
 
-52 more file(s) score above zero and are not shown.
+54 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,10 +61,10 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 26 | 26 |
+| config | 26 | 25 |
 | core | 41 | 21 |
 | unknown | 18 | 14 |
-| setup | 43 | 11 |
+| setup | 43 | 10 |
 | atom | 12 | 8 |
 | entrypoint | 5 | 8 |
 | schema | 7 | 7 |

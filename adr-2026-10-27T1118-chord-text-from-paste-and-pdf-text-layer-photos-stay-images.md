@@ -114,7 +114,7 @@ What makes the question hard is not reading characters but keeping columns. A ch
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/7843a743a1c35b68b64450f1aee0ae502dc14772/docs/features/pragma/ux-redesign/spec/spec.md), *Chords by paste, photo or PDF*, question Q6, *Slices* (slice 6)
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/a25681e9a8c07154d3e79f58fa3e0d2756fa6572/docs/features/pragma/ux-redesign/spec/spec.md), *Chords by paste, photo or PDF*, question Q6, *Slices* (slice 6)
 - Plan: `docs/features/pragma/ux-redesign/plan/plan.md` (to be written by `/technical-conception`)
 - Commit: stamped by `/after-task-kaizen` on merge
 - Files: `apps/pragma/domain/chords-above-lyrics.core.ts` (new, shared by paste and PDF), a new `pdf-text.adapter.ts` beside the chord editor in `apps/pragma/site/src/routes/catalog/` holding the only import of `pdfjs-dist`, `apps/pragma/package.json`, `apps/pragma/api/src/songs/songs.schema.ts` (chart kinds unchanged)
