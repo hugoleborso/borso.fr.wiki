@@ -17,6 +17,7 @@ with. The rules a term holds sit elsewhere: for an application, in the
 - [borso-fr](apps-borso-fr-VOCABULARY)
 - [borsouvertures](apps-borsouvertures-VOCABULARY)
 - [last-loop-lepin](apps-last-loop-lepin-VOCABULARY)
+- [mois-des-darons](apps-mois-des-darons-VOCABULARY)
 - [pragma](apps-pragma-VOCABULARY)
 - [skull-king](apps-skull-king-VOCABULARY)
 - [talos](apps-talos-VOCABULARY)

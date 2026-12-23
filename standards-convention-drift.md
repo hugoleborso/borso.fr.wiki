@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3090 source file(s).
+Read from 3394 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -22,7 +22,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 47 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
+| kebab | 49 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
@@ -31,7 +31,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 247 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
+| pascal | 263 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -40,7 +40,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 8 | `apps/archipel/site/src/main.tsx`, `apps/banana-rush/site/src/main.tsx`, `apps/borso-fr/site/src/main.tsx` |
+| kebab | 9 | `apps/archipel/site/src/main.tsx`, `apps/banana-rush/site/src/main.tsx`, `apps/borso-fr/site/src/main.tsx` |
 | pascal | 4 | `apps/banana-rush/site/src/App.tsx`, `apps/last-loop-lepin/site/src/App.tsx`, `apps/pragma/site/src/App.tsx` |
 
 ## How is the name of a organism.ts file written?
@@ -49,7 +49,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 134 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.hook.ts` |
+| kebab | 154 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.hook.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -58,7 +58,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 51 | `apps/archipel/api/src/bots/bot-position.types.ts`, `apps/archipel/api/src/groups/groups.types.ts`, `apps/archipel/api/src/helpers/errors/game-error.types.ts` |
+| kebab | 56 | `apps/archipel/api/src/bots/bot-position.types.ts`, `apps/archipel/api/src/groups/groups.types.ts`, `apps/archipel/api/src/helpers/errors/game-error.types.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/lib/componentTable.types.ts` |
 
 ## How is the name of a utils.ts file written?
@@ -67,7 +67,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 128 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 133 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -103,7 +103,7 @@ Read from 3090 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 72 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
+| <name>.hook.ts | 74 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,24 +114,24 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 823 |
-| `.utils.ts` | 200 |
-| `.service.ts` | 130 |
-| `.adapter.ts` | 121 |
-| `.controller.ts` | 94 |
-| `.setup.ts` | 85 |
-| `.hook.ts` | 73 |
-| `.repository.ts` | 72 |
-| `.schema.ts` | 71 |
-| `.queries.ts` | 68 |
-| `.types.ts` | 56 |
-| `.config.ts` | 38 |
-| `.store.ts` | 33 |
-| `.middleware.ts` | 32 |
-| `.environment.ts` | 31 |
+| `.core.ts` | 914 |
+| `.utils.ts` | 206 |
+| `.service.ts` | 146 |
+| `.adapter.ts` | 141 |
+| `.controller.ts` | 112 |
+| `.setup.ts` | 90 |
+| `.schema.ts` | 82 |
+| `.repository.ts` | 81 |
+| `.queries.ts` | 76 |
+| `.hook.ts` | 75 |
+| `.types.ts` | 62 |
+| `.config.ts` | 43 |
+| `.environment.ts` | 39 |
+| `.middleware.ts` | 37 |
+| `.store.ts` | 35 |
 | `.variants.ts` | 19 |
-| `.client.ts` | 10 |
-| `.dev.ts` | 7 |
+| `.client.ts` | 11 |
+| `.dev.ts` | 8 |
 | `.websocket.ts` | 4 |
 | `.worker.ts` | 3 |
 | `.errors.ts` | 1 — rare |

@@ -9,7 +9,7 @@ This file names the things the application talks about. Use these words in
 identifiers, file names, commit messages and specs. The French name is
 what a French player reads on the screen. The English word is the one code
 uses. The names were decided in
-[the spec](https://github.com/hugoleborso/borso.fr/blob/a4751597a99781248c427dc5ffb70139b451c3fe/docs/features/archipel/core-game/spec/spec.md), which
+[the spec](https://github.com/hugoleborso/borso.fr/blob/307fedff716951d38906babf047c75afacaa7d0d/docs/features/archipel/core-game/spec/spec.md), which
 takes the genre's usual words and invents none.
 
 The rules each term holds, and the tests that hold them, sit beside the
@@ -992,6 +992,16 @@ Lives in: `api/src/bots/`
 Invariants: `api/src/bots/INVARIANTS.md`
 
 - Code: `countMostPointsInATurn`, `canWinInATurn`, `canPartnerWinAfter`, `findFewestLinksToLength`, `measureLinksToVertices`
+
+## Wide table
+
+The running game on a window at least 1024 px wide, played or watched. The
+board, the hand and the build tiles are on the left, the opponents and the open
+log on the right. Below that width the screen keeps the phone order.
+
+Lives in: `site/src/components/organisms/`, `site/src/lib/`
+
+- Code: `useIsWideTable`, `TableSideColumn`, `LogView`
 
 ## Words we do not use
 

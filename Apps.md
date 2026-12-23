@@ -30,6 +30,10 @@ The README, vocabulary and contracts of each app under `apps/`.
 - [last-loop-lepin](apps-last-loop-lepin-README)
 - [Vocabulary — last-loop-lepin](apps-last-loop-lepin-VOCABULARY)
 
+## mois-des-darons
+
+- [Vocabulary — mois-des-darons](apps-mois-des-darons-VOCABULARY)
+
 ## pragma
 
 - [pragma](apps-pragma-README)

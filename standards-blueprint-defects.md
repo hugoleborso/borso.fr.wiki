@@ -20,17 +20,17 @@ Ordered by exposure, which is followers times defects.
 | Blueprint | Followers | Defects | Recorded in |
 | --- | --- | --- | --- |
 | `query-optimistic-mutation` — Optimistic Mutation | 58 | 6 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it), [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
-| `core-decision` — Core Decision Function | 291 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
-| `service-orchestration` — Service Orchestration | 115 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
+| `core-decision` — Core Decision Function | 325 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
+| `service-orchestration` — Service Orchestration | 125 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `test-lint-rule` — Lint Rule Tester Suite | 49 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
-| `repository-query` — Repository Query | 81 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
-| `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 29 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
-| `core-lookup-table` — Core Lookup Table | 53 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
-| `test-cdk-synth` — Construct Synthesis Test | 26 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
-| `repository-idempotent-upsert` — Repository Idempotent Upsert | 25 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `repository-query` — Repository Query | 88 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
+| `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 37 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
+| `core-lookup-table` — Core Lookup Table | 58 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
+| `repository-idempotent-upsert` — Repository Idempotent Upsert | 28 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `test-cdk-synth` — Construct Synthesis Test | 27 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
+| `core-form-schema` — Core Form Schema And Payload | 18 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `query-optimistic-insert` — Optimistic Insert | 13 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |
-| `test-artifact-audit` — Test Artifact Audit | 12 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
-| `core-form-schema` — Core Form Schema And Payload | 11 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
+| `test-artifact-audit` — Test Artifact Audit | 13 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
 | `cloudfront-function-source` — CloudFront Function Source | 3 | 2 | [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [cloudfront-function-runtime-es5](dantotsus-cloudfront-function-runtime-es5) |
-| `observability-adapter` — Observability Adapter | 2 | 1 | [a-feature-that-was-never-switched-on-in-any-stage](dantotsus-a-feature-that-was-never-switched-on-in-any-stage) |
+| `observability-adapter` — Observability Adapter | 3 | 1 | [a-feature-that-was-never-switched-on-in-any-stage](dantotsus-a-feature-that-was-never-switched-on-in-any-stage) |
 | `middleware-public-rate-limit` — Middleware Rate Limiting A Public Route | 1 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |

@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `a4751597a`, from the last 400 commit(s) over 3090 tracked source file(s).
+Read at `307fedff7`, from the last 400 commit(s) over 3394 tracked source file(s).
 
 ## The files
 
@@ -40,18 +40,18 @@ Read at `a4751597a`, from the last 400 commit(s) over 3090 tracked source file(s
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
-| `apps/pragma/domain/input-limits.core.ts` | 3 | core | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/components/atoms/InterfaceGlyphs.tsx` | 3 | atom | follows no recorded pattern | 3 |
 | `apps/pragma/vite.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 2 | service | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/auth/auth.service.ts` | 2 | service | follows no recorded pattern | 2 |
+| `apps/talos/api/src/memory/page-rendering.core.ts` | 2 | core | follows no recorded pattern | 2 |
 
-54 more file(s) score above zero and are not shown.
+60 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 26 | 25 |
-| core | 41 | 21 |
+| config | 30 | 29 |
+| core | 41 | 19 |
 | unknown | 18 | 14 |
-| setup | 43 | 10 |
-| atom | 12 | 8 |
-| entrypoint | 5 | 8 |
+| setup | 46 | 13 |
 | schema | 7 | 7 |
-| service | 6 | 6 |
+| atom | 12 | 6 |
+| entrypoint | 5 | 6 |
 | types | 14 | 6 |
 | organism | 10 | 5 |
+| service | 6 | 4 |
