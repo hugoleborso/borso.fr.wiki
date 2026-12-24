@@ -19,29 +19,27 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `2f5a415ba`, from the last 400 commit(s) over 3499 tracked source file(s).
+Read at `816ae3c98`, from the last 400 commit(s) over 3500 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 4 | unknown | follows no recorded pattern; the path does not say what the file is | 8 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 7 | schema | follows no recorded pattern | 7 |
-| `apps/borsouvertures/site/src/state/appState.ts` | 5 | unknown | the path does not say what the file is | 5 |
+| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 3 | unknown | follows no recorded pattern; the path does not say what the file is | 6 |
 | `apps/borsouvertures/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
 | `apps/talos/site/src/App.tsx` | 5 | entrypoint | follows no recorded pattern | 5 |
 | `apps/talos/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `apps/borsouvertures/site/src/state/appState.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 4 | core | follows no recorded pattern | 4 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `infra/cdk/src/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/auth/auth.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/talos/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
@@ -49,9 +47,11 @@ Read at `2f5a415ba`, from the last 400 commit(s) over 3499 tracked source file(s
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
-| `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/site/src/components/atoms/HeadlineTicket.tsx` | 2 | atom | follows no recorded pattern | 2 |
 
-75 more file(s) score above zero and are not shown.
+72 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -63,10 +63,10 @@ one.
 | --- | --- | --- |
 | config | 30 | 41 |
 | core | 41 | 19 |
-| unknown | 18 | 18 |
-| setup | 46 | 14 |
-| service | 6 | 9 |
+| unknown | 18 | 16 |
+| setup | 46 | 13 |
 | schema | 7 | 8 |
+| service | 6 | 8 |
 | atom | 12 | 7 |
 | client | 4 | 6 |
 | organism | 9 | 6 |
