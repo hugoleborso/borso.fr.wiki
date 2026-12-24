@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `d011c159d`, from the last 400 commit(s) over 3495 tracked source file(s).
+Read at `2f5a415ba`, from the last 400 commit(s) over 3499 tracked source file(s).
 
 ## The files
 
@@ -27,11 +27,11 @@ Read at `d011c159d`, from the last 400 commit(s) over 3495 tracked source file(s
 | --- | --- | --- | --- | --- |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 4 | unknown | follows no recorded pattern; the path does not say what the file is | 8 |
 | `apps/talos/api/src/memory/memory-changes.schema.ts` | 7 | schema | follows no recorded pattern | 7 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 6 | unknown | the path does not say what the file is | 6 |
 | `apps/borsouvertures/site/src/state/appState.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/borsouvertures/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
 | `apps/talos/site/src/App.tsx` | 5 | entrypoint | follows no recorded pattern | 5 |
 | `apps/talos/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 5 | unknown | the path does not say what the file is | 5 |
 | `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/pragma/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
@@ -39,10 +39,8 @@ Read at `d011c159d`, from the last 400 commit(s) over 3495 tracked source file(s
 | `apps/talos/site/src/screen-loaders.setup.ts` | 4 | setup | follows no recorded pattern | 4 |
 | `infra/cdk/src/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/index-build-wait.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/schema-catalogue.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/api/src/auth/auth.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
@@ -50,8 +48,10 @@ Read at `d011c159d`, from the last 400 commit(s) over 3495 tracked source file(s
 | `apps/archipel/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
 
-77 more file(s) score above zero and are not shown.
+75 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -63,11 +63,11 @@ one.
 | --- | --- | --- |
 | config | 30 | 41 |
 | core | 41 | 19 |
-| unknown | 18 | 19 |
+| unknown | 18 | 18 |
 | setup | 46 | 14 |
-| service | 6 | 10 |
+| service | 6 | 9 |
 | schema | 7 | 8 |
 | atom | 12 | 7 |
 | client | 4 | 6 |
-| entrypoint | 5 | 6 |
 | organism | 9 | 6 |
+| types | 14 | 6 |

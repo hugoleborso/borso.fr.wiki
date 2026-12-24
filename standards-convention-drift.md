@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3495 source file(s).
+Read from 3499 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -22,7 +22,7 @@ Read from 3495 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 49 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
+| kebab | 50 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts`, `apps/archipel/site/src/components/atoms/game-icons.core.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
@@ -67,7 +67,7 @@ Read from 3495 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 138 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 139 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -103,7 +103,7 @@ Read from 3495 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 79 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
+| <name>.hook.ts | 80 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,15 +114,15 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 924 |
-| `.utils.ts` | 212 |
+| `.core.ts` | 925 |
+| `.utils.ts` | 213 |
 | `.service.ts` | 151 |
 | `.adapter.ts` | 148 |
 | `.controller.ts` | 112 |
 | `.setup.ts` | 90 |
 | `.repository.ts` | 82 |
 | `.schema.ts` | 82 |
-| `.hook.ts` | 80 |
+| `.hook.ts` | 81 |
 | `.queries.ts` | 77 |
 | `.types.ts` | 62 |
 | `.config.ts` | 43 |

@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `d011c159d`, from the last 400 commit(s).
+Read at `2f5a415ba`, from the last 400 commit(s).
 
-4 pair(s) are left out because the module graph does not
+2 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
