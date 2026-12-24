@@ -85,8 +85,8 @@ request's diff stat. Report it before any figure about a part of the file.
 
 ## Where this is enforced
 
-- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
-- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
+- [`.claude/skills/specification/standard.md`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/.claude/skills/specification/standard.md#input-vs-output-metrics-amazon-flywheel) — the rule.
+- [`.claude/skills/specification/template.md`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/.claude/skills/specification/template.md) — *Why* and *Production strategy → Analytics* sections require both.
 - The `specification` skill's step-12 inconsistency sweep flags any "measurable objective" that
   reads like an output metric without a paired input metric.
 

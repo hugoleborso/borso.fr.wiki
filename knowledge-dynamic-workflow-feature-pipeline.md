@@ -13,8 +13,8 @@ that drives a ratified feature spec from its plan to an opened pull request.
 The substrate choice is in
 [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration).
 The script is
-[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/.claude/workflows/feature-pipeline.js),
-and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/.claude/workflows/README.md) says
+[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/.claude/workflows/feature-pipeline.js),
+and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/.claude/workflows/README.md) says
 how it is built. The ADR planned to save the script a first run generated.
 Nobody did, so the script was written by hand from the contract on 2026-12-13
 and no run had executed it on that date.
@@ -52,7 +52,7 @@ first agent of the script checks the same and stops the run.
 ## Outcomes
 
 The workflow returns one outcome, and
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/.claude/commands/feature-pipeline.md)
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/.claude/commands/feature-pipeline.md)
 says what the main session does with each.
 
 - `pr-opened`. The pull request is a draft when a validator answered

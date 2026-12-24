@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `10dda2431`, from the last 400 commit(s) over 3500 tracked source file(s).
+Read at `ea4403cc2`, from the last 400 commit(s) over 3500 tracked source file(s).
 
 ## The files
 
@@ -35,13 +35,13 @@ Read at `10dda2431`, from the last 400 commit(s) over 3500 tracked source file(s
 | `apps/talos/site/src/App.tsx` | 4 | entrypoint | follows no recorded pattern | 4 |
 | `apps/talos/vite.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `infra/cdk/src/index.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 | `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/memory/memory-changes.core.ts` | 3 | core | follows no recorded pattern | 3 |
 | `apps/talos/site/src/screen-loaders.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
 | `apps/talos/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
+| `infra/cdk/src/internal/migration-runner/index.ts` | 3 | unknown | the path does not say what the file is | 3 |
 | `apps/archipel/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |

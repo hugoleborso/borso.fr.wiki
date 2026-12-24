@@ -206,7 +206,7 @@ The user was created by hand, because it holds the access key every hosted sessi
 stack that owned it could delete that key. Its two AWS managed policies, `ReadOnlyAccess` and
 `job-function/ViewOnlyAccess`, are attached by hand too. Everything else it may or may not do
 is owned by the `borso-shared` stack, in
-[`infra/shared/lib/agent-read-only-user.ts`](https://github.com/hugoleborso/borso.fr/blob/10dda2431b650b27a617f17c84a4eb358478204c/infra/shared/lib/agent-read-only-user.ts):
+[`infra/shared/lib/agent-read-only-user.ts`](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/infra/shared/lib/agent-read-only-user.ts):
 
 | Policy | Kind | What it does |
 | --- | --- | --- |
@@ -388,7 +388,7 @@ several collapses them into one templated answer that tells you nothing:
 
 ```bash
 for f in pragma-prod-agent-reader last-loop-lepin-prod-agent-reader borsouvertures-prod-agent-reader \
-         banana-rush-prod-agent-reader skull-king-prod-agent-reader pragma-prod-api; do
+         banana-rush-prod-agent-reader skull-king-prod-agent-reader mois-des-darons-prod-agent-reader pragma-prod-api; do
   printf '%s -> %s\n' "$f" "$(aws --profile borso-admin iam simulate-principal-policy \
     --policy-source-arn arn:aws:iam::756586757578:user/AI-Dev-ReadOnly \
     --action-names lambda:InvokeFunction \
