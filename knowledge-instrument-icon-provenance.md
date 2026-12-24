@@ -14,7 +14,7 @@ no-comments rule keeps the notice out of `Icon.tsx` and a licence
 notice that lives nowhere is a licence notice nobody honours.
 
 The glyphs live in the `ICONS` map in
-[`apps/pragma/site/src/components/atoms/Icon.tsx`](https://github.com/hugoleborso/borso.fr/blob/28f99fb749c4ad930633e78bf74cb0a5774b6321/apps/pragma/site/src/components/atoms/Icon.tsx),
+[`apps/pragma/site/src/components/atoms/Icon.tsx`](https://github.com/hugoleborso/borso.fr/blob/d011c159dc7596bdd6089b76f130405c1621071c/apps/pragma/site/src/components/atoms/Icon.tsx),
 under the keys `micVocal`, `guitar`, `bass`, `piano`, `drum` and
 `music`. [ADR-2026-09-18T2339](adr-2026-09-18T2339-instruments-carry-their-own-icon-order-and-primacy)
 is the decision to copy path data into that map rather than add an

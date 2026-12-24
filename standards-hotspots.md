@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `28f99fb74`, from the last 400 commit(s) over 3495 tracked source file(s).
+Read at `d011c159d`, from the last 400 commit(s) over 3495 tracked source file(s).
 
 ## The files
 
@@ -44,12 +44,12 @@ Read at `28f99fb74`, from the last 400 commit(s) over 3495 tracked source file(s
 | `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/api/src/auth/auth.service.ts` | 3 | service | follows no recorded pattern | 3 |
+| `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/talos/api/src/auth/passkey.core.ts` | 3 | core | follows no recorded pattern | 3 |
+| `apps/talos/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/archipel/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
-| `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
-| `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
 
 77 more file(s) score above zero and are not shown.
 
@@ -61,7 +61,7 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 30 | 39 |
+| config | 30 | 41 |
 | core | 41 | 19 |
 | unknown | 18 | 19 |
 | setup | 46 | 14 |

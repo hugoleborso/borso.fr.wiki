@@ -4,9 +4,8 @@
 
 Vitest runs every test in this repository. Every `.core.ts` and `.utils.ts`
 file reaches full coverage and survives mutation testing with no surviving
-mutants. Mutation runs in CI on each pull request, scoped to what it changed;
-coverage runs in CI, because a per-file threshold cannot be read off a
-changed-only selection. A `.hook.ts` file a pull request changes also survives
+mutants. Mutation runs in CI on each pull request, scoped to what it changed.
+Coverage runs at push time over the changed files, and in CI over all of them. A `.hook.ts` file a pull request changes also survives
 mutation testing, through its sibling `.hook.test.ts(x)`.
 
 ## Reason
@@ -36,7 +35,7 @@ The `core` project runs the pure tests plus the CDK snapshot tests, it needs no
 services, and it runs on every commit.
 
 The `back-e2e` project runs the API against a real Postgres started by
-[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/28f99fb749c4ad930633e78bf74cb0a5774b6321/scripts/local-postgres.sh), which needs no
+[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/d011c159dc7596bdd6089b76f130405c1621071c/scripts/local-postgres.sh), which needs no
 Docker, so the gate runs anywhere.
 
 The `site` project runs component tests in jsdom with Testing Library.
@@ -101,7 +100,7 @@ SDK clients and the network calls to third-party services.
 statement, branch, function, and line coverage. Every `vitest.config.ts` takes
 its coverage block from `coverageGate()` in `scripts/vitest-coverage-gate.ts`,
 whose `GATED_FILE_SUFFIXES` is also the list `borso/test-file-has-sibling-source`
-reads. Pre-push and CI pass `--coverage` to `test:core`; no package script
+reads. Pre-push and CI pass `--coverage` to every Vitest run; no package script
 carries it.
 
 The first two are pure. The third is not, and it is on the list anyway: an
@@ -192,13 +191,13 @@ exactly the kind that is cheap to cover.
 any mutant survives.
 
 Two places run it. The `mutation` job of `ci.yml` runs
-[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/28f99fb749c4ad930633e78bf74cb0a5774b6321/scripts/mutate-changed.sh) on every pull
+[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/d011c159dc7596bdd6089b76f130405c1621071c/scripts/mutate-changed.sh) on every pull
 request, scoped with `--mutate` to the pure files the branch changed, which is
 seconds to minutes rather than the fifteen to twenty-five minutes an unscoped
 run over one application costs. It ran in the pre-push hook until 2026-10-29,
 where it took 194 s of one 244 s push. A pull request with more pure files than
 one runner grades in ten minutes is split over several runners, which
-`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/28f99fb749c4ad930633e78bf74cb0a5774b6321/.github/workflows/full-suite.yml)
+`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/d011c159dc7596bdd6089b76f130405c1621071c/.github/workflows/full-suite.yml)
 then runs it unscoped on `main`, one job per application, with Stryker's
 `--incremental` file restored from the Actions cache.
 
