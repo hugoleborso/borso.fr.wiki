@@ -1,1 +1,1 @@
-Generated from the repository at [`0a9ba0228`](https://github.com/hugoleborso/borso.fr/commit/0a9ba02284b69ef1d30372c15ec4c68fd09ebb65). Edit the markdown in the repository, not here: every merge to `main` rewrites the wiki.
+Generated from the repository at [`28f99fb74`](https://github.com/hugoleborso/borso.fr/commit/28f99fb749c4ad930633e78bf74cb0a5774b6321). Edit the markdown in the repository, not here: every merge to `main` rewrites the wiki.

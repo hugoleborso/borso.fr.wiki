@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `0a9ba0228`, from the last 400 commit(s) over 3495 tracked source file(s).
+Read at `28f99fb74`, from the last 400 commit(s) over 3495 tracked source file(s).
 
 ## The files
 
@@ -51,7 +51,7 @@ Read at `0a9ba0228`, from the last 400 commit(s) over 3495 tracked source file(s
 | `apps/borsouvertures/site/src/openings/loadOpenings.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
 
-79 more file(s) score above zero and are not shown.
+77 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,7 +62,7 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | config | 30 | 39 |
-| core | 41 | 21 |
+| core | 41 | 19 |
 | unknown | 18 | 19 |
 | setup | 46 | 14 |
 | service | 6 | 10 |
