@@ -20,10 +20,10 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-51 rule(s), read against 454 dantotsu(s).
+53 rule(s), read against 454 dantotsu(s).
 
 - 34 came from a defect that actually happened.
-- 17 were written from principle.
+- 19 were written from principle.
 
 1 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`.
 
@@ -63,7 +63,9 @@ page puts it in the lower half.
 | `borso/no-server-state-in-use-state` | a defect | [two-taps-one-step](dantotsus-two-taps-one-step) |
 | `borso/no-vertical-scroll-container` | a defect | [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
 | `borso/verb-promises-match-return-type` | a defect | [the-find-that-threw-behind-a-clean-annotation](dantotsus-the-find-that-threw-behind-a-clean-annotation) |
+| `borso/api-slice-adds-wide-event-fields` | principle | — |
 | `borso/atomic-design-import-direction` | principle | — |
+| `borso/entrypoint-runs-in-wide-event` | principle | — |
 | `borso/function-names-are-verb-phrases` | principle | — |
 | `borso/no-array-methods-in-controllers` | principle | — |
 | `borso/no-components-outside-buckets` | principle | — |

@@ -4,6 +4,7 @@ Every ADR, newest first.
 
 - [ADR-{{id}}: {{short title naming the chosen path, never the question}}](adr-template)
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-23T1815: Archipel draws its buttons round and pill-shaped with a brass rim, its titles in Fraunces and its text in Figtree](adr-2026-12-23T1815-archipel-brass-rimmed-buttons-and-readable-text)
 - [ADR-2026-12-23T1340: mois-des-darons is set in Anton and Archivo, self-hosted](adr-2026-12-23T1340-mois-des-darons-is-set-in-anton-and-archivo)
 - [ADR-2026-12-22T0108: Games are fetched by the browser and stay on the device](adr-2026-12-22T0108-games-are-fetched-by-the-browser-and-stay-on-the-device)
 - [ADR-2026-12-22T0107: Every training answer is a review event with a new card kind](adr-2026-12-22T0107-borsouvertures-training-answers-are-review-events)

@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3394 source file(s).
+Read from 3495 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -31,7 +31,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 263 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
+| pascal | 288 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 154 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.hook.ts` |
+| kebab | 157 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.hook.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -67,7 +67,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 133 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 138 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -76,7 +76,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 64 | `apps/borso-fr/bin/app.ts`, `apps/borso-fr/site/src/art/mondrian/animation.core.ts`, `apps/borso-fr/site/src/art/mondrian/keyboard.utils.ts` |
+| the suffix names the layer | 65 | `apps/borso-fr/bin/app.ts`, `apps/borso-fr/site/src/art/mondrian/animation.core.ts`, `apps/borso-fr/site/src/art/mondrian/keyboard.utils.ts` |
 | nothing in the name says | 14 | `apps/borso-fr/site/src/12-travaux/App.tsx`, `apps/borso-fr/site/src/12-travaux/main.tsx`, `apps/borso-fr/site/src/art/mondrian/App.tsx` |
 
 ## Does a file in borsouvertures say which layer it is in?
@@ -85,7 +85,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 448 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
+| the suffix names the layer | 450 | `apps/borsouvertures/api/scripts/hash-password.ts`, `apps/borsouvertures/api/src/__test/test-seed-fixture.core.ts`, `apps/borsouvertures/api/src/__test/test-seed.controller.ts` |
 | nothing in the name says | 8 | `apps/borsouvertures/scripts/build-openings.ts`, `apps/borsouvertures/site/src/config/openingsCacheVersion.ts`, `apps/borsouvertures/site/src/openings/loadOpenings.ts` |
 
 ## Does a file in last-loop-lepin say which layer it is in?
@@ -94,7 +94,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 355 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
+| the suffix names the layer | 374 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
 | nothing in the name says | 6 | `apps/last-loop-lepin/site/src/clock-store.ts`, `apps/last-loop-lepin/site/src/lib/api-error.ts`, `apps/last-loop-lepin/site/src/lib/api.ts` |
 
 ## How does a module that exports a hook say so in its name?
@@ -103,7 +103,7 @@ Read from 3394 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 74 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
+| <name>.hook.ts | 79 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,16 +114,16 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 914 |
-| `.utils.ts` | 206 |
-| `.service.ts` | 146 |
-| `.adapter.ts` | 141 |
+| `.core.ts` | 924 |
+| `.utils.ts` | 212 |
+| `.service.ts` | 151 |
+| `.adapter.ts` | 148 |
 | `.controller.ts` | 112 |
 | `.setup.ts` | 90 |
+| `.repository.ts` | 82 |
 | `.schema.ts` | 82 |
-| `.repository.ts` | 81 |
-| `.queries.ts` | 76 |
-| `.hook.ts` | 75 |
+| `.hook.ts` | 80 |
+| `.queries.ts` | 77 |
 | `.types.ts` | 62 |
 | `.config.ts` | 43 |
 | `.environment.ts` | 39 |
