@@ -143,7 +143,7 @@ So no validator could start in that session. The cause is not known.
 
 When the first worktree call is denied this way, a retry in the same session
 fails too. Do not ask the operator to approve it, as
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/56834fbe5e65bb11473863398f63394b0f587229/.claude/skills/visual-validation/SKILL.md) says.
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/0946b2e479e1d776f7a71cca68ea1431b01c0cd8/.claude/skills/visual-validation/SKILL.md) says.
 Say so once, and finish what needs no report. The operator then chose to open
 the pull request without the validators.
 
@@ -211,6 +211,16 @@ do not reach a cloud session (<https://code.claude.com/docs/en/settings.md>).
 So GitHub merges instead. `.github/workflows/kaizen-merge.yml` runs the script
 from main whenever a pull request workflow finishes, and the session only adds
 the `kaizen` label before CI ends.
+
+On 2026-12-23 it refused the label too, on PR #570, as « Destructive or Unwanted
+Actions » (measured). The session had opened that pull request, and its fan-out
+named no application. The operator allowed the exact command in the app, and
+wrote that he does not want to be asked. The label is what starts the merge, which
+may be why it was refused (inferred). Other sweeps labelled theirs with no refusal
+found in the logs, so it is not refused every time.
+
+On the operator's order, `kaizen-merge.yml` now sets the label itself on a pull
+request titled `docs: lessons from PR #<N>`. The session sets nothing.
 
 ## It refuses a session writing its own skip-review rule
 

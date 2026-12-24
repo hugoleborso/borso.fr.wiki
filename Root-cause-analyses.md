@@ -200,6 +200,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The allowance that parked a duplicate, and then let it grow](dantotsus-the-allowance-that-let-a-duplicate-grow)
 - [The anchor button that took no icon](dantotsus-the-anchor-button-that-took-no-icon)
 - [The app icons drawn when the logo board was missing](dantotsus-the-app-icons-drawn-when-the-logo-board-was-missing)
+- [The app lists only CI compared](dantotsus-the-app-lists-only-ci-compared)
 - [The app that signed for its neighbour](dantotsus-the-app-that-signed-for-its-neighbour)
 - [The architecture page counted the mutation sandbox](dantotsus-the-architecture-page-counted-the-mutation-sandbox)
 - [The audit that measured buttons, not jobs](dantotsus-the-audit-that-measured-buttons-not-jobs)

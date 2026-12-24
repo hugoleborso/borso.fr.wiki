@@ -7,7 +7,7 @@ declares the ones they did, with or without a photo.
 This file names the things the application talks about. Use these words in
 identifiers, file names, commit messages and specs. The French name is what a
 member reads on the screen. The English word is the one code uses. The names
-come from [the spec](https://github.com/hugoleborso/borso.fr/blob/56834fbe5e65bb11473863398f63394b0f587229/docs/features/mois-des-darons/competition/spec/spec.md).
+come from [the spec](https://github.com/hugoleborso/borso.fr/blob/0946b2e479e1d776f7a71cca68ea1431b01c0cd8/docs/features/mois-des-darons/competition/spec/spec.md).
 
 The rules each term holds, and the tests that hold them, sit beside the code in
 the `INVARIANTS.md` its `Invariants:` line names. The repository's own words are

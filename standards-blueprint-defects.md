@@ -13,7 +13,7 @@ of them, and is the first place to look when the same bug appears twice.
 A dantotsu opts in by naming the pattern in its front matter, as
 `blueprints: [some-id]`. Most defects implicate no pattern and name none.
 
-Read from 453 dantotsu(s).
+Read from 454 dantotsu(s).
 
 Ordered by exposure, which is followers times defects.
 
@@ -30,7 +30,7 @@ Ordered by exposure, which is followers times defects.
 | `test-cdk-synth` — Construct Synthesis Test | 27 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `core-form-schema` — Core Form Schema And Payload | 18 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
 | `query-optimistic-insert` — Optimistic Insert | 13 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |
-| `test-artifact-audit` — Test Artifact Audit | 13 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
+| `test-artifact-audit` — Test Artifact Audit | 12 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
 | `cloudfront-function-source` — CloudFront Function Source | 3 | 2 | [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [cloudfront-function-runtime-es5](dantotsus-cloudfront-function-runtime-es5) |
 | `observability-adapter` — Observability Adapter | 3 | 1 | [a-feature-that-was-never-switched-on-in-any-stage](dantotsus-a-feature-that-was-never-switched-on-in-any-stage) |
 | `middleware-public-rate-limit` — Middleware Rate Limiting A Public Route | 1 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
