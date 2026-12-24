@@ -128,7 +128,6 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Parallel agents share one scratchpad, and they pick the same filename](knowledge-parallel-agents-share-one-scratchpad)
 - [`PersistQueryClientProvider` awaits `onSuccess`](knowledge-persist-query-client-provider-awaits-on-success)
 - [`pgrep -f` matches the loop that is waiting on it](knowledge-pgrep-f-matches-its-own-wait-loop)
-- [`pnpm dev` serves a schema it never migrated](knowledge-pnpm-dev-serves-a-schema-it-never-migrated)
 - [`pnpm exec` runs from the package root](knowledge-pnpm-exec-runs-from-the-package-root)
 - [pnpm keeps a locked version its range has outgrown](knowledge-pnpm-keeps-a-locked-version-its-range-has-outgrown)
 - [`pnpm install` warns on incompatible peer deps but installs anyway](knowledge-pnpm-peer-warning-is-not-enforcement)
