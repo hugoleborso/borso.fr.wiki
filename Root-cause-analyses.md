@@ -219,6 +219,7 @@ One Dantotsu per real defect: impact, causal chain, countermeasure.
 - [The bot tweak that broke the history tests](dantotsus-the-bot-tweak-that-broke-the-history-tests)
 - [The boundary a sentence held and a copy crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed)
 - [The brief our own hook refused](dantotsus-the-brief-our-own-hook-refused)
+- [The brief that named two branches](dantotsus-the-brief-that-named-two-branches)
 - [The brief that rewrote the spec in class names](dantotsus-the-brief-that-rewrote-the-spec-in-class-names)
 - [The brief that sent validation round the hook](dantotsus-the-brief-that-sent-validation-round-the-hook)
 - [The browser moved and the wrapper died silently](dantotsus-the-browser-moved-and-the-wrapper-died-silently)

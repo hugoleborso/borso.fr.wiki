@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3599 source file(s).
+Read from 3606 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -67,7 +67,7 @@ Read from 3599 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 155 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 156 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -94,7 +94,7 @@ Read from 3599 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| the suffix names the layer | 375 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
+| the suffix names the layer | 376 | `apps/last-loop-lepin/api/src/__test/test-seed.controller.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.core.ts`, `apps/last-loop-lepin/api/src/__test/test-seed.schema.ts` |
 | nothing in the name says | 6 | `apps/last-loop-lepin/site/src/clock-store.ts`, `apps/last-loop-lepin/site/src/lib/api-error.ts`, `apps/last-loop-lepin/site/src/lib/api.ts` |
 
 ## How does a module that exports a hook say so in its name?
@@ -103,7 +103,7 @@ Read from 3599 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 87 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
+| <name>.hook.ts | 89 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,16 +114,16 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 947 |
-| `.utils.ts` | 229 |
+| `.core.ts` | 948 |
+| `.utils.ts` | 231 |
 | `.adapter.ts` | 155 |
 | `.service.ts` | 152 |
 | `.controller.ts` | 112 |
-| `.setup.ts` | 96 |
-| `.hook.ts` | 88 |
+| `.setup.ts` | 97 |
+| `.hook.ts` | 90 |
 | `.repository.ts` | 86 |
 | `.schema.ts` | 84 |
-| `.queries.ts` | 79 |
+| `.queries.ts` | 80 |
 | `.types.ts` | 62 |
 | `.config.ts` | 44 |
 | `.store.ts` | 42 |

@@ -19,39 +19,39 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `578d9b32c`, from the last 400 commit(s) over 3599 tracked source file(s).
+Read at `f5e83856b`, from the last 400 commit(s) over 3606 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/lib/query-client.setup.ts` | 12 | setup | follows no recorded pattern | 12 |
+| `apps/pragma/site/src/lib/query-client.setup.ts` | 13 | setup | follows no recorded pattern | 13 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 9 | route | follows no recorded pattern | 9 |
+| `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 8 | organism | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 6 | organism | follows no recorded pattern | 6 |
+| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 6 | organism | follows no recorded pattern | 6 |
 | `apps/borsouvertures/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 5 | organism | follows no recorded pattern | 5 |
-| `apps/archipel/vitest.mutation.config.ts` | 4 | config | follows no recorded pattern | 4 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/state/appState.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `apps/archipel/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 3 | organism | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 3 | organism | follows no recorded pattern | 3 |
-| `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
-| `apps/talos/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
-| `infra/cdk/src/internal/migration-runner/index.ts` | 3 | unknown | the path does not say what the file is | 3 |
-| `apps/archipel/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
-| `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/site/src/lib/api.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 2 | service | follows no recorded pattern | 2 |
-| `apps/pragma/api/src/auth/auth.service.ts` | 2 | service | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/App.tsx` | 2 | entrypoint | follows no recorded pattern | 2 |
+| `apps/pragma/site/src/components/molecules/DeezerTrackTakenNotice.tsx` | 2 | molecule | follows no recorded pattern | 2 |
+| `apps/pragma/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `apps/talos/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
+| `apps/talos/site/src/lib/query-client.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
+| `apps/talos/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `apps/talos/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
 
-66 more file(s) score above zero and are not shown.
+64 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 30 | 34 |
-| setup | 46 | 23 |
-| organism | 9 | 19 |
+| organism | 9 | 27 |
+| config | 30 | 26 |
+| setup | 46 | 25 |
+| route | 5 | 12 |
 | unknown | 18 | 12 |
-| route | 5 | 11 |
-| core | 41 | 8 |
-| service | 6 | 8 |
 | client | 4 | 6 |
+| service | 6 | 6 |
+| core | 41 | 5 |
 | molecule | 5 | 5 |
 | atom | 12 | 4 |

@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `578d9b32c`, from the last 400 commit(s).
+Read at `f5e83856b`, from the last 400 commit(s).
 
-3 pair(s) are left out because the module graph does not
+13 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -33,7 +33,6 @@ together.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/talos/site/src/components/molecules/LearningRow.tsx` | `apps/talos/site/src/components/organisms/learning-board.core.ts` | 100% | 4 | 4 / 4 |
 | `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 33% | 4 | 11 / 5 |
 
 ## Coupled, and connected
@@ -43,4 +42,8 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
+| `apps/pragma/site/src/components/organisms/SketchTimeline.tsx` | `apps/pragma/site/src/routes/compos/sketch-timeline.core.ts` | 57% | 4 | 7 / 4 |
+| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 44% | 4 | 7 / 6 |
+| `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 38% | 5 | 12 / 6 |
+| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | 27% | 4 | 7 / 12 |
 | `apps/pragma/site/src/components/molecules/RefusedChangeNotice.tsx` | `apps/pragma/site/src/components/molecules/refused-change.core.ts` | 24% | 4 | 11 / 10 |

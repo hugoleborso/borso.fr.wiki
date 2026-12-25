@@ -7,7 +7,7 @@
 
 ## Context
 
-On 2026-12-23 the operator chose the softened flyer among the drawn directions of the [spec](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/mois-des-darons/competition/spec/spec.md), *Visual direction*. Its signature is a very large condensed number, such as a member's 131 points at 136 px beside a 124 px starburst on a 375 px screen. The app was loading no font file, and its earlier tokens named two families it never shipped. A font package is a new dependency, which needs a record here. Fonts are self-hosted through Fontsource, as in the other apps, because a font host would see the address of every member.
+On 2026-12-23 the operator chose the softened flyer among the drawn directions of the [spec](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/docs/features/mois-des-darons/competition/spec/spec.md), *Visual direction*. Its signature is a very large condensed number, such as a member's 131 points at 136 px beside a 124 px starburst on a 375 px screen. The app was loading no font file, and its earlier tokens named two families it never shipped. A font package is a new dependency, which needs a record here. Fonts are self-hosted through Fontsource, as in the other apps, because a font host would see the address of every member.
 
 Sizes are the `latin` WOFF2 files of the 5.3.1 packages, measured with `npm pack` on 2026-12-23. The `latin` files hold every accent French uses.
 
@@ -70,6 +70,6 @@ Sizes are the `latin` WOFF2 files of the 5.3.1 packages, measured with `npm pack
 
 ## Implementation pointers
 
-- Spec: [`spec.md`](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/mois-des-darons/competition/spec/spec.md), *Visual direction*
-- Plan: [`plan.md`](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/mois-des-darons/competition/plan/plan.md), slice 11
+- Spec: [`spec.md`](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/docs/features/mois-des-darons/competition/spec/spec.md), *Visual direction*
+- Plan: [`plan.md`](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/docs/features/mois-des-darons/competition/plan/plan.md), slice 11
 - Files: `apps/mois-des-darons/site/src/main.tsx` (the imports), `apps/mois-des-darons/site/src/styles/tokens.css` (`--font-display`, `--font-sans`)

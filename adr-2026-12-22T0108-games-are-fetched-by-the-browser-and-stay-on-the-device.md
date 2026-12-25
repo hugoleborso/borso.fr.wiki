@@ -7,7 +7,7 @@
 
 ## Context
 
-The coach reads the operator's games to find his blunders and his openings ([spec](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/borsouvertures/coach/spec/spec.md)). Chess.com and Lichess publish a player's games on public endpoints that need no key. Chess.com answered 403 to a fast series of 13 monthly archives and asked for a much lower rate (measured on 2026-12-22). It answers `access-control-allow-origin: *` on the player endpoint (measured the same day), and Lichess does on its API (measured). The question is who reads them and where they live.
+The coach reads the operator's games to find his blunders and his openings ([spec](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/docs/features/borsouvertures/coach/spec/spec.md)). Chess.com and Lichess publish a player's games on public endpoints that need no key. Chess.com answered 403 to a fast series of 13 monthly archives and asked for a much lower rate (measured on 2026-12-22). It answers `access-control-allow-origin: *` on the player endpoint (measured the same day), and Lichess does on its API (measured). The question is who reads them and where they live.
 
 ## Criteria
 
