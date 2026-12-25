@@ -20,7 +20,7 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-56 rule(s), read against 466 dantotsu(s).
+56 rule(s), read against 471 dantotsu(s).
 
 - 34 came from a defect that actually happened.
 - 22 were written from principle.
