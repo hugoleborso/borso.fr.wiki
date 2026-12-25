@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `f5e83856b`, from the last 400 commit(s) over 3606 tracked source file(s).
+Read at `d41fa16c9`, from the last 400 commit(s) over 3750 tracked source file(s).
 
 ## The files
 
@@ -30,15 +30,12 @@ Read at `f5e83856b`, from the last 400 commit(s) over 3606 tracked source file(s
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 8 | organism | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 6 | organism | follows no recorded pattern | 6 |
 | `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 6 | organism | follows no recorded pattern | 6 |
-| `apps/borsouvertures/vite.config.ts` | 5 | config | follows no recorded pattern | 5 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 5 | organism | follows no recorded pattern | 5 |
 | `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `apps/borsouvertures/site/src/state/appState.ts` | 4 | unknown | the path does not say what the file is | 4 |
-| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `apps/archipel/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
-| `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
+| `apps/borsouvertures/vite.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/borsouvertures/site/src/state/appState.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/site/src/lib/api.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
@@ -48,10 +45,13 @@ Read at `f5e83856b`, from the last 400 commit(s) over 3606 tracked source file(s
 | `apps/pragma/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/talos/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/talos/site/src/lib/query-client.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
-| `apps/talos/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/talos/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `infra/cdk/src/internal/agent-reader/index.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `infra/cdk/src/internal/origin-verify-generator/index.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/archipel/vite.config.ts` | 1 | config | follows no recorded pattern | 1 |
 
-64 more file(s) score above zero and are not shown.
+49 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| organism | 9 | 27 |
-| config | 30 | 26 |
-| setup | 46 | 25 |
+| organism | 9 | 26 |
+| setup | 46 | 20 |
+| config | 30 | 18 |
 | route | 5 | 12 |
-| unknown | 18 | 12 |
+| unknown | 18 | 7 |
 | client | 4 | 6 |
 | service | 6 | 6 |
-| core | 41 | 5 |
 | molecule | 5 | 5 |
-| atom | 12 | 4 |
+| core | 41 | 4 |
+| hook | 9 | 3 |

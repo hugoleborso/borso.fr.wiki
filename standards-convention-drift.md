@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3606 source file(s).
+Read from 3750 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -22,7 +22,7 @@ Read from 3606 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 51 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/figure-icons.core.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts` |
+| kebab | 72 | `apps/archipel/site/src/components/atoms/card-face.variants.ts`, `apps/archipel/site/src/components/atoms/figure-icons.core.ts`, `apps/archipel/site/src/components/atoms/game-icon-paths.core.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` |
 
 ## How is the name of a atom.tsx file written?
@@ -31,7 +31,7 @@ Read from 3606 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 293 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
+| pascal | 317 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 3606 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 159 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-bubble.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts` |
+| kebab | 175 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-bubble.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -58,7 +58,7 @@ Read from 3606 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 56 | `apps/archipel/api/src/bots/bot-position.types.ts`, `apps/archipel/api/src/groups/groups.types.ts`, `apps/archipel/api/src/helpers/errors/game-error.types.ts` |
+| kebab | 59 | `apps/archipel/api/src/bots/bot-position.types.ts`, `apps/archipel/api/src/groups/groups.types.ts`, `apps/archipel/api/src/helpers/errors/game-error.types.ts` |
 | camel | 1 | `apps/borsouvertures/site/src/lib/componentTable.types.ts` |
 
 ## How is the name of a utils.ts file written?
@@ -103,7 +103,7 @@ Read from 3606 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| <name>.hook.ts | 89 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
+| <name>.hook.ts | 97 | `apps/archipel/site/src/components/organisms/board-camera.hook.ts`, `apps/archipel/site/src/components/organisms/board-scene.hook.ts`, `apps/archipel/site/src/lib/card-aim.hook.ts` |
 | no marker in the name | 7 | `apps/borso-fr/site/src/art/mondrian/composition-url.ts`, `apps/borsouvertures/site/src/state/appState.ts`, `apps/last-loop-lepin/site/src/lib/queries/auth.ts` |
 | use<Name>.ts | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
@@ -114,17 +114,17 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 948 |
-| `.utils.ts` | 231 |
-| `.adapter.ts` | 155 |
-| `.service.ts` | 152 |
-| `.controller.ts` | 112 |
+| `.core.ts` | 983 |
+| `.utils.ts` | 247 |
+| `.adapter.ts` | 158 |
+| `.service.ts` | 153 |
+| `.controller.ts` | 113 |
+| `.hook.ts` | 98 |
 | `.setup.ts` | 97 |
-| `.hook.ts` | 90 |
-| `.repository.ts` | 86 |
-| `.schema.ts` | 84 |
-| `.queries.ts` | 80 |
-| `.types.ts` | 62 |
+| `.repository.ts` | 87 |
+| `.schema.ts` | 85 |
+| `.queries.ts` | 81 |
+| `.types.ts` | 68 |
 | `.config.ts` | 44 |
 | `.store.ts` | 42 |
 | `.environment.ts` | 39 |

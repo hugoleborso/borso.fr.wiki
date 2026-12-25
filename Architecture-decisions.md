@@ -4,6 +4,7 @@ Every ADR, newest first.
 
 - [ADR-{{id}}: {{short title naming the chosen path, never the question}}](adr-template)
 - [Architecture Decision Records (ADR)](adr-README)
+- [ADR-2026-12-25T1820: Check a page on an iPhone simulator run by Appium on a GitHub macOS machine](adr-2026-12-25T1820-iphone-simulator-on-github-macos-machines)
 - [ADR-2026-12-23T1815: Archipel draws its buttons round and pill-shaped with a brass rim, its titles in Fraunces and its text in Figtree](adr-2026-12-23T1815-archipel-brass-rimmed-buttons-and-readable-text)
 - [ADR-2026-12-23T1340: mois-des-darons is set in Anton and Archivo, self-hosted](adr-2026-12-23T1340-mois-des-darons-is-set-in-anton-and-archivo)
 - [ADR-2026-12-23T0102: Pragma keeps every write on the phone until the server answers, and the server applies each one once](adr-2026-12-23T0102-pragma-writes-leave-through-a-durable-outbox)

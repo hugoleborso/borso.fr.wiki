@@ -35,7 +35,7 @@ The `core` project runs the pure tests plus the CDK snapshot tests, it needs no
 services, and it runs on every commit.
 
 The `back-e2e` project runs the API against a real Postgres started by
-[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/scripts/local-postgres.sh), which needs no
+[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/d41fa16c948cbb875ef1d0e4f34a0146de742de1/scripts/local-postgres.sh), which needs no
 Docker, so the gate runs anywhere.
 
 The `core` project runs in Node. A test that needs a page opens with
@@ -194,13 +194,13 @@ exactly the kind that is cheap to cover.
 any mutant survives.
 
 Two places run it. The `mutation` job of `ci.yml` runs
-[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/scripts/mutate-changed.sh) on every pull
+[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/d41fa16c948cbb875ef1d0e4f34a0146de742de1/scripts/mutate-changed.sh) on every pull
 request, scoped with `--mutate` to the pure files the branch changed, which is
 seconds to minutes rather than the fifteen to twenty-five minutes an unscoped
 run over one application costs. It ran in the pre-push hook until 2026-10-29,
 where it took 194 s of one 244 s push. A pull request with more pure files than
 one runner grades in ten minutes is split over several runners, which
-`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/f5e83856b9c7887bd33525d40e240f8dd07080ba/.github/workflows/full-suite.yml)
+`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/d41fa16c948cbb875ef1d0e4f34a0146de742de1/.github/workflows/full-suite.yml)
 then runs it unscoped on `main`, one job per application, with Stryker's
 `--incremental` file restored from the Actions cache.
 
