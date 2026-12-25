@@ -15,7 +15,7 @@
 
 ## Context
 
-The 3S board ([spec](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a451454e7d1c3a699d1b13c51b7c/docs/features/meta/quality-dashboard/spec/spec.md)) reads CloudWatch, Sentry, GitHub security alerts and pragma's bug reports. A first version published it from `pages.yml` on GitHub Pages. That needed an OIDC role for CloudWatch, a Sentry read token, and a database role for CI to read pragma's production `improvement` table. The page was public. A Claude session already holds every one of these accesses: AWS read keys, the Sentry MCP, the Pragma MCP and `gh`.
+The 3S board ([spec](https://github.com/hugoleborso/borso.fr/blob/ae3812e28e2cc49524721e25137537ab572ad57e/docs/features/meta/quality-dashboard/spec/spec.md)) reads CloudWatch, Sentry, GitHub security alerts and pragma's bug reports. A first version published it from `pages.yml` on GitHub Pages. That needed an OIDC role for CloudWatch, a Sentry read token, and a database role for CI to read pragma's production `improvement` table. The page was public. A Claude session already holds every one of these accesses: AWS read keys, the Sentry MCP, the Pragma MCP and `gh`.
 
 ## Decision
 
@@ -64,3 +64,13 @@ The 3S board ([spec](https://github.com/hugoleborso/borso.fr/blob/ea4403cc2906a4
 
 - Spec: `docs/features/meta/quality-dashboard/spec/spec.md`
 - Files: `scripts/quality/quality-dashboard.ts`, `scripts/quality/quality-sources.adapter.ts`, `.claude/skills/quality-dashboard/SKILL.md`
+
+## Revisions
+
+### Revision 2026-12-22: the board queries Sentry and pragma when it opens
+
+What changed: the Dashboard artifact type runs a stored connector call in the reader's browser, with the reader's own access. The operator asked for a board that pulls its own data. Sentry errors, issues and response times, and pragma's bug reports, now come from such calls, stored in `scripts/quality/dashboard/live-datasets.json`.
+
+Why: it adds no role, token or database grant and shows nothing to a reader who lacks the access, so both high criteria still hold. CloudWatch, GitHub Actions, `pnpm audit` and the dantotsu record have no connector, so a session still collects them.
+
+Implication for the original decision: still valid. The consequence "the numbers move only when the operator asks a session" now covers the session-collected part alone.

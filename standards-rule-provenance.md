@@ -20,10 +20,10 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-53 rule(s), read against 464 dantotsu(s).
+55 rule(s), read against 466 dantotsu(s).
 
 - 34 came from a defect that actually happened.
-- 19 were written from principle.
+- 21 were written from principle.
 
 1 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`.
 
@@ -68,10 +68,12 @@ page puts it in the lower half.
 | `borso/entrypoint-runs-in-wide-event` | principle | — |
 | `borso/function-names-are-verb-phrases` | principle | — |
 | `borso/no-array-methods-in-controllers` | principle | — |
+| `borso/no-bare-row-lookup` | principle | — |
 | `borso/no-components-outside-buckets` | principle | — |
 | `borso/no-controller-imports-outside-service` | principle | — |
 | `borso/no-cross-slice-repository-imports` | principle | — |
 | `borso/no-database-client-outside-repository` | principle | — |
+| `borso/no-default-on-unread-data` | principle | — |
 | `borso/no-direct-query-cache-write` | principle | — |
 | `borso/no-french-identifiers` | principle | — |
 | `borso/no-horizontal-folders-in-api` | principle | — |

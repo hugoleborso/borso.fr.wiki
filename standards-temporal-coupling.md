@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `ea4403cc2`, from the last 400 commit(s).
+Read at `ae3812e28`, from the last 400 commit(s).
 
-2 pair(s) are left out because the module graph does not
+3 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -34,7 +34,13 @@ together.
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
 | `apps/talos/site/src/components/molecules/LearningRow.tsx` | `apps/talos/site/src/components/organisms/learning-board.core.ts` | 100% | 4 | 4 / 4 |
+| `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 33% | 4 | 11 / 5 |
 
 ## Coupled, and connected
 
-No pair with an import path between them changes together often.
+Expected, and here for contrast: this is what coupling looks like when the
+graph already admits to it.
+
+| File | Changes with | Degree | Shared | Their commits |
+| --- | --- | --- | --- | --- |
+| `apps/pragma/site/src/components/molecules/RefusedChangeNotice.tsx` | `apps/pragma/site/src/components/molecules/refused-change.core.ts` | 24% | 4 | 11 / 10 |
