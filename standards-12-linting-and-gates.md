@@ -140,6 +140,7 @@ There is no cache: the whole repository takes under a minute.
 | `borso/no-circle-in-non-uniform-svg`                   | a dantotsu, kept from the Biome plugins                    |
 | `borso/no-flex-one-in-auto-height-dialog`              | a dantotsu, [08](standards-08-styling)                          |
 | `borso/no-scroll-container-on-main`                    | a dantotsu, [08](standards-08-styling)                          |
+| `borso/no-one-sided-stripe`                            | [08](standards-08-styling)                                      |
 | `borso/no-vertical-scroll-container`                   | [05](standards-05-frontend-architecture), [08](standards-08-styling) |
 
 Six of the rules above came across from the Biome grit plugins, which are

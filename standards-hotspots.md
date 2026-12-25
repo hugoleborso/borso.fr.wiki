@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `ae3812e28`, from the last 400 commit(s) over 3573 tracked source file(s).
+Read at `6f46ed536`, from the last 400 commit(s) over 3599 tracked source file(s).
 
 ## The files
 
@@ -35,7 +35,6 @@ Read at `ae3812e28`, from the last 400 commit(s) over 3573 tracked source file(s
 | `apps/borsouvertures/site/src/state/appState.ts` | 4 | unknown | the path does not say what the file is | 4 |
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
 | `apps/borsouvertures/site/src/components/atoms/buttonStyles.ts` | 3 | atom | follows no recorded pattern | 3 |
-| `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 3 | middleware | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 3 | organism | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 3 | organism | follows no recorded pattern | 3 |
 | `apps/pragma/vitest.mutation.config.ts` | 3 | config | follows no recorded pattern | 3 |
@@ -44,14 +43,15 @@ Read at `ae3812e28`, from the last 400 commit(s) over 3573 tracked source file(s
 | `apps/archipel/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/last-loop-lepin/api/src/auth/auth.middleware.ts` | 2 | middleware | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
-| `apps/last-loop-lepin/api/src/ranking/ranking.types.ts` | 2 | types | follows no recorded pattern | 2 |
-| `apps/last-loop-lepin/domain/account-limits.core.ts` | 2 | core | follows no recorded pattern | 2 |
-| `apps/last-loop-lepin/site/src/components/atoms/HeadlineTicket.tsx` | 2 | atom | follows no recorded pattern | 2 |
-| `apps/last-loop-lepin/site/src/components/molecules/date-picker-styles.ts` | 2 | molecule | follows no recorded pattern | 2 |
-| `apps/last-loop-lepin/site/src/components/organisms/navigation-styles.ts` | 2 | organism | follows no recorded pattern | 2 |
+| `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 2 | service | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/auth/auth.service.ts` | 2 | service | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
+| `apps/pragma/site/src/App.tsx` | 2 | entrypoint | follows no recorded pattern | 2 |
 
-80 more file(s) score above zero and are not shown.
+66 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| config | 30 | 35 |
-| setup | 46 | 24 |
-| organism | 9 | 22 |
-| core | 41 | 14 |
+| config | 30 | 34 |
+| setup | 46 | 23 |
+| organism | 9 | 19 |
 | unknown | 18 | 12 |
 | route | 5 | 11 |
+| core | 41 | 8 |
 | service | 6 | 8 |
-| atom | 12 | 7 |
-| types | 14 | 7 |
 | client | 4 | 6 |
+| molecule | 5 | 5 |
+| atom | 12 | 4 |
