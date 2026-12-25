@@ -78,6 +78,6 @@ Concretely, every new cascade follows three layered conventions:
 ## See also
 
 - [`docs/knowledge/dsql-postgres-compat-gaps.md`](knowledge-dsql-postgres-compat-gaps) §1 (no `jsonb`), §3 (no FK enforcement at write time).
-- [`apps/pragma/api/src/members/members.repository.ts`](https://github.com/hugoleborso/borso.fr/blob/383a7a41bfced0d75f0aa673c8403a5a18ec608d/apps/pragma/api/src/members/members.repository.ts) — the canonical implementation of this pattern.
-- [`apps/pragma/api/src/members/lineup-scrub.core.ts`](https://github.com/hugoleborso/borso.fr/blob/383a7a41bfced0d75f0aa673c8403a5a18ec608d/apps/pragma/api/src/members/lineup-scrub.core.ts) — the pure-core companion.
-- [`docs/features/pragma/lineup-editor/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/383a7a41bfced0d75f0aa673c8403a5a18ec608d/docs/features/pragma/lineup-editor/spec/spec.md) — the user-facing decision that the cascade behaviour is "cascade, not preserve".
+- [`apps/pragma/api/src/members/members.repository.ts`](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/apps/pragma/api/src/members/members.repository.ts) — the canonical implementation of this pattern.
+- [`apps/pragma/api/src/members/lineup-scrub.core.ts`](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/apps/pragma/api/src/members/lineup-scrub.core.ts) — the pure-core companion.
+- [`docs/features/pragma/lineup-editor/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/pragma/lineup-editor/spec/spec.md) — the user-facing decision that the cascade behaviour is "cascade, not preserve".

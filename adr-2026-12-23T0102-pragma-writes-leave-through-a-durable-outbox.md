@@ -1,13 +1,13 @@
 # ADR-2026-12-23T0102: Pragma keeps every write on the phone until the server answers, and the server applies each one once
 
-- **Status:** proposed
+- **Status:** accepted
 - **Date:** 2026-12-23
 - **Deciders:** Hugo
 - **Tags:** pragma, offline, data
 
 ## Context
 
-A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/383a7a41bfced0d75f0aa673c8403a5a18ec608d/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
+A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/578d9b32ca317ffd7835ba352a26c23cb523631f/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
 
 ## Criteria
 
