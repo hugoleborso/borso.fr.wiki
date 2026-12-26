@@ -20,12 +20,12 @@ first rung of the eradication ladder. The number is an input to the decision
 about the *next* rule, and nothing else. Do not delete a rule because this
 page puts it in the lower half.
 
-56 rule(s), read against 482 dantotsu(s).
+57 rule(s), read against 485 dantotsu(s).
 
-- 34 came from a defect that actually happened.
+- 35 came from a defect that actually happened.
 - 22 were written from principle.
 
-1 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`.
+2 rule(s) registered and enabled nowhere: `borso/no-hidden-role-query`, `borso/site-test-lists-sources-as-modules`.
 
 | Rule | Written because | Recorded in |
 | --- | --- | --- |
@@ -62,6 +62,7 @@ page puts it in the lower half.
 | `borso/no-request-fan-out-in-site` | a defect | [forty-requests-at-a-ten-seat-function](dantotsus-forty-requests-at-a-ten-seat-function) |
 | `borso/no-server-state-in-use-state` | a defect | [two-taps-one-step](dantotsus-two-taps-one-step) |
 | `borso/no-vertical-scroll-container` | a defect | [the-shell-that-scrolled-inside-a-window-that-still-could](dantotsus-the-shell-that-scrolled-inside-a-window-that-still-could) |
+| `borso/site-test-lists-sources-as-modules` | a defect | [the-name-cutting-test-no-changed-run-selected](dantotsus-the-name-cutting-test-no-changed-run-selected) |
 | `borso/verb-promises-match-return-type` | a defect | [the-find-that-threw-behind-a-clean-annotation](dantotsus-the-find-that-threw-behind-a-clean-annotation) |
 | `borso/api-slice-adds-wide-event-fields` | principle | — |
 | `borso/atomic-design-import-direction` | principle | — |

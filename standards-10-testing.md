@@ -35,7 +35,7 @@ The `core` project runs the pure tests plus the CDK snapshot tests, it needs no
 services, and it runs on every commit.
 
 The `back-e2e` project runs the API against a real Postgres started by
-[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/local-postgres.sh), which needs no
+[`scripts/local-postgres.sh`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/scripts/local-postgres.sh), which needs no
 Docker, so the gate runs anywhere.
 
 The `core` project runs in Node. A test that needs a page opens with
@@ -194,13 +194,13 @@ exactly the kind that is cheap to cover.
 any mutant survives.
 
 Two places run it. The `mutation` job of `ci.yml` runs
-[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/mutate-changed.sh) on every pull
+[`scripts/mutate-changed.sh`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/scripts/mutate-changed.sh) on every pull
 request, scoped with `--mutate` to the pure files the branch changed, which is
 seconds to minutes rather than the fifteen to twenty-five minutes an unscoped
 run over one application costs. It ran in the pre-push hook until 2026-10-29,
 where it took 194 s of one 244 s push. A pull request with more pure files than
 one runner grades in ten minutes is split over several runners, which
-`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/.github/workflows/full-suite.yml)
+`mutation-shards` sizes from the files' weight. [`full-suite.yml`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/.github/workflows/full-suite.yml)
 then runs it unscoped on `main`, one job per application, with Stryker's
 `--incremental` file restored from the Actions cache.
 
@@ -226,6 +226,11 @@ e.g., a change that cannot alter behaviour, and say why on the line.
   pointed at them.
 - `oxlint:borso/no-hidden-role-query` fails on a `*ByRole` query passed
   `hidden: true` in a front-end file.
+- `oxlint:borso/site-test-lists-sources-as-modules` fails on a front-end test
+  that lists its sources with `readdirSync`, with a glob that carries a
+  `query`, or with a glob inside a function. A changed-only run selects a test
+  through its module graph, so such a test first runs in CI. A module-level
+  `import.meta.glob([...])` puts the sources in the graph.
 - `oxlint:borso/test-file-has-sibling-source` fails when a `.core.ts` or
   `.utils.ts` file has no sibling test file.
 - `reviewer` checks that a test name states the behaviour and the condition,

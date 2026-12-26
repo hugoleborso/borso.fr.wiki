@@ -246,7 +246,7 @@ lookups, four at a time, all answered 200 in 2.8 s (measured 2026-12-26). The
 operator asked that existing songs get their id with nothing for him to do
 (his answer, 2026-12-26), which rules out re-linking each song and a script
 that needs production write. The playlist export
-([spec](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)) needs the
+([spec](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)) needs the
 ids.
 
 Implication for the original decision: still valid. The match is still by

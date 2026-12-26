@@ -13,7 +13,7 @@ of them, and is the first place to look when the same bug appears twice.
 A dantotsu opts in by naming the pattern in its front matter, as
 `blueprints: [some-id]`. Most defects implicate no pattern and name none.
 
-Read from 482 dantotsu(s).
+Read from 485 dantotsu(s).
 
 Ordered by exposure, which is followers times defects.
 
@@ -22,7 +22,7 @@ Ordered by exposure, which is followers times defects.
 | `core-decision` — Core Decision Function | 404 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
 | `query-optimistic-mutation` — Optimistic Mutation | 66 | 6 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it), [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
 | `service-orchestration` — Service Orchestration | 133 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
-| `test-lint-rule` — Lint Rule Tester Suite | 54 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
+| `test-lint-rule` — Lint Rule Tester Suite | 55 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
 | `repository-query` — Repository Query | 94 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
 | `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 39 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `core-lookup-table` — Core Lookup Table | 65 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |

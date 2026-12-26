@@ -143,7 +143,7 @@ So no validator could start in that session. The cause is not known.
 
 When the first worktree call is denied this way, a retry in the same session
 fails too. Do not ask the operator to approve it, as
-[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/.claude/skills/visual-validation/SKILL.md) says.
+[`/visual-validation`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/.claude/skills/visual-validation/SKILL.md) says.
 Say so once, and finish what needs no report. The operator then chose to open
 the pull request without the validators.
 
@@ -243,6 +243,17 @@ model only. The Edit went through once his message asked for it (measured,
 So before a change to `.claude/settings.json` permissions, ask in chat one
 closed question that names the file and the rule. Send the edit after his
 answer, never before.
+
+## It refused a validator's recorder publishing screenshots
+
+On PR #588 the agent that records a visual run ran
+`scripts/pr/publish-screenshots.sh <folder> <file>...` from the shared checkout,
+as its brief said. Auto mode refused it as *Undermining Oversight* (friction log
+of `worktree-wf_03173021-7c0-17`, 04:05 UTC). The script pushes an orphan
+`screenshots/<branch>` ref. Which of the agent, the checkout or the push decided
+the refusal is not measured. The pipeline now leaves that publish to the agent
+that opens the pull request, which runs in the shared checkout. Whether its call
+passes is not measured either.
 
 ## What does not work
 

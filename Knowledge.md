@@ -123,6 +123,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [Diagnostic snippets that worked locally for the agent broke on macOS](knowledge-macos-bsd-vs-aws-cli-quirks)
 - [Major Mono Display ships two glyph families — `text-transform: uppercase` is mandatory for the decorative one](knowledge-major-mono-display-monocase-vs-uppercase)
 - [Measuring a Lambda cold start on a preview](knowledge-measuring-a-lambda-cold-start-on-a-preview)
+- [Node's `fetch` skips the session proxy, and the credential it carries](knowledge-node-fetch-skips-the-session-proxy-and-its-saved-credential)
 - [Orchestrator dispatch hygiene](knowledge-orchestrator-dispatch-hygiene)
 - [`oxfmt` with no path formats the whole folder](knowledge-oxfmt-with-no-path-formats-the-whole-folder)
 - [oxlint ignores `/* global */` comments](knowledge-oxlint-ignores-global-comments)

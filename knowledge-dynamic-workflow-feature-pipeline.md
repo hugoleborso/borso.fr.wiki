@@ -13,8 +13,8 @@ that drives a ratified feature spec from its plan to an opened pull request.
 The substrate choice is in
 [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration).
 The script is
-[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/.claude/workflows/feature-pipeline.js),
-and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/.claude/workflows/README.md) says
+[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/.claude/workflows/feature-pipeline.js),
+and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/.claude/workflows/README.md) says
 how it is built. The ADR planned to save the script a first run generated.
 Nobody did, so the script was written by hand from the contract on
 2026-12-13.
@@ -52,11 +52,12 @@ first agent of the script checks the same and stops the run.
 ## Outcomes
 
 The workflow returns one outcome, and
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/.claude/commands/feature-pipeline.md)
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/.claude/commands/feature-pipeline.md)
 says what the main session does with each.
 
-- `pr-opened`. The pull request is a draft when a validator answered
-  `PASS_EXCEPT_UNVERIFIABLE`.
+- `pr-opened`. The pull request is ready for review, and its body carries
+  only the UNVERIFIABLE rows of each validator's last run. A fix round has
+  closed every finding and question before it opens.
 - `needs-human-input`. An agent met a product call, or the spec is not ready.
 - `needs-human-adr-ratification`. An implementer met a decision reserved for
   the operator. Its trigger is in `state.json` as `pendingAdr`.
@@ -68,8 +69,8 @@ says what the main session does with each.
 ## Recovery
 
 - The run record is under `docs/features/<app>/<slug>/runs/<run-id>/`. Each
-  agent appends a line to `journal.md.jsonl` and writes its verdict under
-  `agents/`.
+  agent that commits appends a line to `journal.md.jsonl` and writes its
+  verdict under `agents/`. The agent that opens the pull request writes none.
 - The agents commit in their own worktrees, and the `integrate` agent brings
   the branch onto their commits before each validator, before the pull
   request and before an exit. Commits of an agent that died before the next

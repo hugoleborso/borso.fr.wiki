@@ -55,13 +55,13 @@ scripts/phone.sh stop
 ```
 
 `touch` drives the `phone` session of `agent-browser` through
-[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/browser/touch-tap.ts): it sets a
+[`scripts/browser/touch-tap.ts`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/scripts/browser/touch-tap.ts): it sets a
 375 × 812 mobile viewport with touch emulation, sends
 `Input.dispatchTouchEvent`, and exits 1 unless `touchstart` and a `click` with
 `pointerType: "touch"` reached the element.
 
 A drag as touch is `scripts/phone.sh drag '<from>' '<to>'`, through
-[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/browser/touch-drag.ts). It moves
+[`scripts/browser/touch-drag.ts`](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/scripts/browser/touch-drag.ts). It moves
 a react-chessboard piece, which `agent-browser click` cannot:
 `scripts/phone.sh drag '#bors-board-piece-bP-e7' '[data-square="e5"]'`. It
 exits 1 when the browser took the gesture to pan (`pointercancel`), so read the
@@ -93,6 +93,16 @@ as `text=Colette Marchand100 j`. A toast that leaves after a few seconds can
 be gone before the next `phone.sh` call taps it, as the undo toast of PR #465
 was. Run the action and the tap from one script file, so no model turn sits
 between them.
+`touch` taps only a point where the page answers with the target or with
+something inside it (`scripts/browser/touch-tap.ts`). An icon inside a button
+can answer with the button, and the tap then exits 1 with « the whole target
+stayed covered, its centre by `<button …>` », as the logo of PR #591 did. Aim
+at the button the message names, which is what takes the tap.
+`scripts/browser/screens.ts` sets each of its six sizes in turn, waits 600 ms
+and shoots, so a state that leaves on a timer is gone before the last one: on
+PR #591 a notice that stays 5 s was. Shoot such a state one size per action,
+from a script file that sets the size, runs the action and takes the
+screenshot.
 Two validators of PR #380 tagged elements with data attributes at runtime
 before this existed.
 
