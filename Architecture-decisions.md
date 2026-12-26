@@ -7,6 +7,7 @@ Every ADR, newest first.
 - [ADR-2026-12-26T0054: pragma connects the band's Spotify account with the authorization-code flow and an API callback](adr-2026-12-26T0054-pragma-connects-spotify-with-the-authorization-code-flow)
 - [ADR-2026-12-26T0053: pragma keeps the band's Spotify refresh token in a table no preview and no reader can read](adr-2026-12-26T0053-pragma-keeps-the-band-spotify-refresh-token-in-a-blocked-table)
 - [ADR-2026-12-25T1820: Check a page on an iPhone simulator run by Appium on a GitHub macOS machine](adr-2026-12-25T1820-iphone-simulator-on-github-macos-machines)
+- [ADR-2026-12-25T1157: Pragma is offline first through TanStack DB and its offline transactions](adr-2026-12-25T1157-pragma-is-offline-first-through-tanstack-db)
 - [ADR-2026-12-23T1815: Archipel draws its buttons round and pill-shaped with a brass rim, its titles in Fraunces and its text in Figtree](adr-2026-12-23T1815-archipel-brass-rimmed-buttons-and-readable-text)
 - [ADR-2026-12-23T1340: mois-des-darons is set in Anton and Archivo, self-hosted](adr-2026-12-23T1340-mois-des-darons-is-set-in-anton-and-archivo)
 - [ADR-2026-12-23T0102: Pragma keeps every write on the phone until the server answers, and the server applies each one once](adr-2026-12-23T0102-pragma-writes-leave-through-a-durable-outbox)

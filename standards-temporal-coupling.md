@@ -19,9 +19,9 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `27998f1a1`, from the last 400 commit(s).
+Read at `10fb03784`, from the last 400 commit(s).
 
-14 pair(s) are left out because the module graph does not
+18 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
 does not model. Nothing can be said about a connection that never existed.
 
@@ -42,8 +42,9 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SketchTimeline.tsx` | `apps/pragma/site/src/routes/compos/sketch-timeline.core.ts` | 57% | 4 | 7 / 4 |
-| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 40% | 4 | 7 / 7 |
-| `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 33% | 5 | 13 / 7 |
-| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | 25% | 4 | 7 / 13 |
-| `apps/pragma/site/src/components/molecules/RefusedChangeNotice.tsx` | `apps/pragma/site/src/components/molecules/refused-change.core.ts` | 24% | 4 | 11 / 10 |
+| `apps/pragma/site/src/components/organisms/SketchTimeline.tsx` | `apps/pragma/site/src/routes/compos/sketch-timeline.core.ts` | 50% | 4 | 7 / 5 |
+| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 33% | 4 | 8 / 8 |
+| `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 29% | 5 | 14 / 8 |
+| `apps/pragma/site/src/lib/failure-notice.core.ts` | `apps/pragma/site/src/lib/failure-notice.store.ts` | 29% | 7 | 15 / 16 |
+| `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | 22% | 4 | 8 / 14 |
+| `apps/pragma/site/src/components/molecules/RefusedChangeNotice.tsx` | `apps/pragma/site/src/components/molecules/refused-change.core.ts` | 20% | 4 | 12 / 12 |

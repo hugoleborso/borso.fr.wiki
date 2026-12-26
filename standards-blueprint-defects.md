@@ -19,18 +19,18 @@ Ordered by exposure, which is followers times defects.
 
 | Blueprint | Followers | Defects | Recorded in |
 | --- | --- | --- | --- |
-| `core-decision` — Core Decision Function | 404 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
-| `query-optimistic-mutation` — Optimistic Mutation | 66 | 6 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it), [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
+| `core-decision` — Core Decision Function | 406 | 1 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop) |
 | `service-orchestration` — Service Orchestration | 133 | 1 | [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
 | `test-lint-rule` — Lint Rule Tester Suite | 55 | 2 | [a-lint-rule-that-knew-only-one-of-three-spellings](dantotsus-a-lint-rule-that-knew-only-one-of-three-spellings), [purity-rule-was-wrong-four-times](dantotsus-purity-rule-was-wrong-four-times) |
-| `repository-query` — Repository Query | 94 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
+| `repository-query` — Repository Query | 102 | 1 | [the-marker-that-moved-to-the-function-below-it](dantotsus-the-marker-that-moved-to-the-function-below-it) |
+| `query-optimistic-mutation` — Optimistic Mutation | 16 | 6 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it), [optimistic-reorder-reverted-by-stale-dsql-read](dantotsus-optimistic-reorder-reverted-by-stale-dsql-read), [the-blueprint-that-mandated-the-refetch-that-undid-it](dantotsus-the-blueprint-that-mandated-the-refetch-that-undid-it), [the-offline-cache-that-answered-first-online](dantotsus-the-offline-cache-that-answered-first-online), [the-optimistic-update-nobody-could-see](dantotsus-the-optimistic-update-nobody-could-see), [the-poll-that-undid-the-tap-a-second-later](dantotsus-the-poll-that-undid-the-tap-a-second-later) |
 | `schema-dsql-constraints` — Schema With DSQL Constraints Written Down | 39 | 2 | [a-voided-punch-still-held-its-loop](dantotsus-a-voided-punch-still-held-its-loop), [five-monkeys-at-a-three-seat-table](dantotsus-five-monkeys-at-a-three-seat-table) |
-| `core-lookup-table` — Core Lookup Table | 65 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
+| `core-lookup-table` — Core Lookup Table | 71 | 1 | [the-mutants-were-judged-by-the-wrong-jury](dantotsus-the-mutants-were-judged-by-the-wrong-jury) |
 | `repository-idempotent-upsert` — Repository Idempotent Upsert | 38 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
 | `test-cdk-synth` — Construct Synthesis Test | 27 | 1 | [cdk-tests-leak-a-temp-assembly-per-synth](dantotsus-cdk-tests-leak-a-temp-assembly-per-synth) |
 | `core-form-schema` — Core Form Schema And Payload | 19 | 1 | [the-boundary-a-sentence-held-and-a-copy-crossed](dantotsus-the-boundary-a-sentence-held-and-a-copy-crossed) |
-| `query-optimistic-insert` — Optimistic Insert | 16 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |
 | `test-artifact-audit` — Test Artifact Audit | 12 | 1 | [sixteen-gates-were-trusted-because-they-had-never-failed](dantotsus-sixteen-gates-were-trusted-because-they-had-never-failed) |
 | `cloudfront-function-source` — CloudFront Function Source | 3 | 2 | [a-comment-that-shipped-to-the-cloudfront-edge](dantotsus-a-comment-that-shipped-to-the-cloudfront-edge), [cloudfront-function-runtime-es5](dantotsus-cloudfront-function-runtime-es5) |
 | `observability-adapter` — Observability Adapter | 3 | 1 | [a-feature-that-was-never-switched-on-in-any-stage](dantotsus-a-feature-that-was-never-switched-on-in-any-stage) |
 | `middleware-public-rate-limit` — Middleware Rate Limiting A Public Route | 1 | 1 | [rate-limits-keyed-on-a-header-the-client-writes](dantotsus-rate-limits-keyed-on-a-header-the-client-writes) |
+| `query-optimistic-insert` — Optimistic Insert | 1 | 1 | [a-failed-write-that-took-the-next-ones-with-it](dantotsus-a-failed-write-that-took-the-next-ones-with-it) |

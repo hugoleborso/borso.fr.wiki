@@ -13,11 +13,9 @@ that drives a ratified feature spec from its plan to an opened pull request.
 The substrate choice is in
 [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration).
 The script is
-[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/27998f1a1a2d3eed7d6bb0aa401b7b4a28012b2c/.claude/workflows/feature-pipeline.js),
-and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/27998f1a1a2d3eed7d6bb0aa401b7b4a28012b2c/.claude/workflows/README.md) says
-how it is built. The ADR planned to save the script a first run generated.
-Nobody did, so the script was written by hand from the contract on
-2026-12-13.
+[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/10fb037841d401fb5e1eea81bb793f235a7fcb4d/.claude/workflows/feature-pipeline.js),
+and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/10fb037841d401fb5e1eea81bb793f235a7fcb4d/.claude/workflows/README.md) says
+how it is built.
 
 ## Launch
 
@@ -52,7 +50,7 @@ first agent of the script checks the same and stops the run.
 ## Outcomes
 
 The workflow returns one outcome, and
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/27998f1a1a2d3eed7d6bb0aa401b7b4a28012b2c/.claude/commands/feature-pipeline.md)
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/10fb037841d401fb5e1eea81bb793f235a7fcb4d/.claude/commands/feature-pipeline.md)
 says what the main session does with each.
 
 - `pr-opened`. The pull request is ready for review, and its body carries
@@ -84,17 +82,15 @@ says what the main session does with each.
 - A workflow counts toward the plan's usage like any session.
 - The runtime caps a run at 1000 agents. This script runs its agents one at a
   time.
-- Run it on a small feature first to see what it costs.
 
 ## Which hooks read a workflow's agents
 
-Settled by the run that built PR #579 on 2026-12-24, whose record is in
-`docs/features/mois-des-darons/custom-boards/runs/`. The agents with no
-`isolation`, such as `start` and `integrate`, ran in the shared checkout, so
-`agent-runs-in-worktree` does not refuse an `agent()` call of a workflow. The
-hooks on Bash do read those agents: `no-broad-kill` refused a command of
-`implementation-05` and logged it. So a rule on how an agent is dispatched
-belongs in the script itself, because no hook reads the dispatch.
+The agents with no `isolation`, such as `start` and `integrate`, run in the
+shared checkout, so `agent-runs-in-worktree` does not refuse an `agent()` call
+of a workflow. The hooks on Bash do read those agents: `no-broad-kill` refused
+a command of `implementation-05` in the run recorded under
+`docs/features/mois-des-darons/custom-boards/runs/`. So a rule on how an agent
+is dispatched belongs in the script itself, because no hook reads the dispatch.
 
 ## See also
 

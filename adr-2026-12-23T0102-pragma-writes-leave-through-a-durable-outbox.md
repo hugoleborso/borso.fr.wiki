@@ -7,7 +7,7 @@
 
 ## Context
 
-A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/27998f1a1a2d3eed7d6bb0aa401b7b4a28012b2c/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
+A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/10fb037841d401fb5e1eea81bb793f235a7fcb4d/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
 
 ## Criteria
 
@@ -78,4 +78,4 @@ A change made in pragma lives in memory until the server answers. A network cut 
 
 - Spec: `docs/features/pragma/writes-survive-the-network/spec/spec.md`
 - Files: `apps/pragma/site/src/lib/api.client.ts`, `apps/pragma/api/src/app.ts`
-- Related ADRs: ADR-2026-11-01T1313, builds on
+- Related ADRs: ADR-2026-11-01T1313, builds on. ADR-2026-12-25T1157 replaces the outbox on the phone and keeps the idempotency gate
