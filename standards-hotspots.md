@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `707d8c71d`, from the last 400 commit(s) over 3822 tracked source file(s).
+Read at `d6369d61f`, from the last 400 commit(s) over 3822 tracked source file(s).
 
 ## The files
 
@@ -28,7 +28,7 @@ Read at `707d8c71d`, from the last 400 commit(s) over 3822 tracked source file(s
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 13 | setup | follows no recorded pattern | 13 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 9 | route | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 8 | organism | follows no recorded pattern | 8 |
-| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 7 | organism | follows no recorded pattern | 7 |
+| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 8 | organism | follows no recorded pattern | 8 |
 | `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 6 | organism | follows no recorded pattern | 6 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 5 | organism | follows no recorded pattern | 5 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
@@ -61,7 +61,7 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| organism | 9 | 28 |
+| organism | 9 | 29 |
 | setup | 47 | 21 |
 | config | 30 | 17 |
 | route | 5 | 12 |

@@ -50,9 +50,9 @@ triggers:
 - `output` are regular expressions searched in what a Bash or MCP call printed
   or failed with.
 
-[`knowledge-triggers.core.ts`](https://github.com/hugoleborso/borso.fr/blob/707d8c71da9edd68c028c3615b34ad209842d9af/scripts/hooks/checks/knowledge-triggers.core.ts)
+[`knowledge-triggers.core.ts`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/hooks/checks/knowledge-triggers.core.ts)
 does the matching and prints the summary and the path, once per entry per
-session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/707d8c71da9edd68c028c3615b34ad209842d9af/scripts/check-knowledge-triggers.sh)
+session. [`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/check-knowledge-triggers.sh)
 fails an entry with no summary or no trigger, in pre-commit and in CI. If you
 cannot name a path, a command or an output that recognises the moment an entry
 applies, the entry has no reader: merge it into one that has, or do not write
@@ -76,7 +76,7 @@ extend it, so the hook does not print two entries for one trap.
 
 Every entry needs the `summary:` and `triggers:` front matter described
 under *Every entry has a trigger* above, because
-[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/707d8c71da9edd68c028c3615b34ad209842d9af/scripts/check-knowledge-triggers.sh)
+[`check-knowledge-triggers.sh`](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/scripts/check-knowledge-triggers.sh)
 fails an entry without them in pre-commit and in CI. The body below the
 front matter has no fixed structure — write whatever helps the next
 reader. Keep it concrete and short (short enough to re-read every time you

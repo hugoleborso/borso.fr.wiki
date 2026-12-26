@@ -7,7 +7,7 @@
 
 ## Context
 
-The coach adds problems, endgames, position types, strategy, words, vision and replayed blunders to the opening cards ([spec](https://github.com/hugoleborso/borso.fr/blob/707d8c71da9edd68c028c3615b34ad209842d9af/docs/features/borsouvertures/coach/spec/spec.md)). Each answer has to feed a rating, points, a flame and a daily mission, and follow the operator from his phone to his laptop. The app already stores one immutable event per answer and merges the logs of two devices by id (ADR-2026-11-13T0000). The question is where the new answers go.
+The coach adds problems, endgames, position types, strategy, words, vision and replayed blunders to the opening cards ([spec](https://github.com/hugoleborso/borso.fr/blob/d6369d61f7856cef90499cf27b6c51b05219cb66/docs/features/borsouvertures/coach/spec/spec.md)). Each answer has to feed a rating, points, a flame and a daily mission, and follow the operator from his phone to his laptop. The app already stores one immutable event per answer and merges the logs of two devices by id (ADR-2026-11-13T0000). The question is where the new answers go.
 
 ## Criteria
 
