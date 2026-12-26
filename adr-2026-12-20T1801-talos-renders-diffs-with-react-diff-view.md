@@ -7,7 +7,7 @@
 
 ## Context
 
-The « Apprentissages » sheet of talos shows the diff of the fix Talos drew from a friction ([spec](https://github.com/hugoleborso/borso.fr/blob/6d0c7063f62c0de1d439ca60e52de1a7f9a891fd/docs/features/talos/learnings/spec/spec.md), S2.3). The first version printed the diff as raw text in a `<pre>`, where a removed line and an added line look alike and long lines run past a 375 px screen. On 2026-12-20 the operator asked: « Si tu veux afficher une diff affiche la avec une lib ». No diff or highlighting library was installed in the repository (measured with `grep` over every `package.json`). The diff arrives as unified diff text, often without its `diff --git` line.
+The « Apprentissages » sheet of talos shows the diff of the fix Talos drew from a friction ([spec](https://github.com/hugoleborso/borso.fr/blob/f1948f29a76921f6991934f1934de6dcea94ec5b/docs/features/talos/learnings/spec/spec.md), S2.3). The first version printed the diff as raw text in a `<pre>`, where a removed line and an added line look alike and long lines run past a 375 px screen. On 2026-12-20 the operator asked: « Si tu veux afficher une diff affiche la avec une lib ». No diff or highlighting library was installed in the repository (measured with `grep` over every `package.json`). The diff arrives as unified diff text, often without its `diff --git` line.
 
 ## Criteria
 

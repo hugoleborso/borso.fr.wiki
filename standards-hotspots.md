@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `6d0c7063f`, from the last 400 commit(s) over 3750 tracked source file(s).
+Read at `f1948f29a`, from the last 400 commit(s) over 3822 tracked source file(s).
 
 ## The files
 
@@ -28,17 +28,16 @@ Read at `6d0c7063f`, from the last 400 commit(s) over 3750 tracked source file(s
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 13 | setup | follows no recorded pattern | 13 |
 | `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 9 | route | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 8 | organism | follows no recorded pattern | 8 |
+| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 7 | organism | follows no recorded pattern | 7 |
 | `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 6 | organism | follows no recorded pattern | 6 |
-| `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 6 | organism | follows no recorded pattern | 6 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 5 | organism | follows no recorded pattern | 5 |
-| `apps/borsouvertures/scripts/build-openings.ts` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
-| `apps/borsouvertures/vite.config.ts` | 3 | config | follows no recorded pattern | 3 |
 | `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
-| `apps/borsouvertures/site/src/state/appState.ts` | 2 | unknown | the path does not say what the file is | 2 |
+| `apps/borsouvertures/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/api/src/database/client.ts` | 2 | database | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/site/src/lib/api.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 2 | service | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/App.tsx` | 2 | entrypoint | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/components/molecules/DeezerTrackTakenNotice.tsx` | 2 | molecule | follows no recorded pattern | 2 |
@@ -50,8 +49,9 @@ Read at `6d0c7063f`, from the last 400 commit(s) over 3750 tracked source file(s
 | `infra/cdk/src/internal/migration-runner/apply-migrations.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `infra/cdk/src/internal/origin-verify-generator/index.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/archipel/vite.config.ts` | 1 | config | follows no recorded pattern | 1 |
+| `apps/banana-rush/vite.config.ts` | 1 | config | follows no recorded pattern | 1 |
 
-49 more file(s) score above zero and are not shown.
+50 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| organism | 9 | 26 |
-| setup | 46 | 20 |
-| config | 30 | 18 |
+| organism | 9 | 28 |
+| setup | 47 | 21 |
+| config | 30 | 17 |
 | route | 5 | 12 |
-| unknown | 18 | 7 |
+| service | 6 | 7 |
 | client | 4 | 6 |
-| service | 6 | 6 |
 | molecule | 5 | 5 |
+| unknown | 18 | 5 |
 | core | 41 | 4 |
 | hook | 9 | 3 |
