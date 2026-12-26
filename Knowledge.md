@@ -36,6 +36,7 @@ Vendor surprises and reusable lessons. A hook prints the entry that applies.
 - [`agent-browser click @ref` no-ops on some React `onClick` handlers; `element.click()` via `eval` works](knowledge-agent-browser-cdp-click-no-op-on-react-onclick)
 - [`agent-browser` CLI quirks worth remembering](knowledge-agent-browser-cli-quirks)
 - [`agent-browser` device emulation does not propagate `(pointer: coarse)` to `matchMedia`](knowledge-agent-browser-coarse-pointer-emulation)
+- [`find role … --name` clicks the first substring match](knowledge-agent-browser-find-clicks-the-first-substring-match)
 - [Testing on a phone from an agent session](knowledge-agentic-device-testing)
 - [An agent `main` added is not dispatchable in a session that predates it](knowledge-an-agent-added-by-main-is-not-dispatchable-yet)
 - [An archipel game edited in the database stops replaying](knowledge-an-archipel-game-edited-in-the-database-stops-replaying)

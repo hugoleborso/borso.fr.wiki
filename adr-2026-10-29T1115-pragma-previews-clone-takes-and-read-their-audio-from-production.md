@@ -75,6 +75,6 @@ The operator wants the production takes visible and playable on every preview. T
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/10fb037841d401fb5e1eea81bb793f235a7fcb4d/docs/features/pragma/ux-redesign/spec/spec.md)
+- Spec: [`docs/features/pragma/ux-redesign/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/aed7dd549d4a45476625a241f60deff4591254ee/docs/features/pragma/ux-redesign/spec/spec.md)
 - Files: `apps/pragma/cdk/lib/stack.ts` (clone blocklist, `ProductionUploadsBucket`, the `s3:GetObject` statement), `apps/pragma/api/src/uploads/uploads.core.ts` (`canReadFromProductionBucket`), `apps/pragma/api/src/uploads/uploads.service.ts` (`mintChartGetUrl`), `apps/pragma/api/src/uploads/uploads.adapter.ts` (`isStoredInOwnBucket`, `presignGetObject`'s `source`)
 - Related ADRs: supersedes the `take` and `take_comment` part of [ADR-2026-08-09T1654](adr-2026-08-09T1654-pragma-previews-clone-production)'s `tableBlocklist`; builds on [ADR-2026-10-23T0932](adr-2026-10-23T0932-pragma-sends-web-push-like-talos), which added them
