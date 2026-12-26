@@ -14,7 +14,7 @@ at twenty files.
 `convention-baseline.json` holds the current count per question and the
 gate fails only on an increase. Fixing one and running `--accept` lowers it.
 
-Read from 3872 source file(s).
+Read from 3885 source file(s).
 
 ## How is the name of a atom.ts file written?
 
@@ -31,7 +31,7 @@ Read from 3872 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| pascal | 327 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
+| pascal | 328 | `apps/archipel/site/src/components/atoms/ActionRow.tsx`, `apps/archipel/site/src/components/atoms/AtlasImage.tsx`, `apps/archipel/site/src/components/atoms/BoardDefs.tsx` |
 | camel | 1 | `apps/borsouvertures/site/src/components/atoms/boardPieces.tsx` |
 
 ## How is the name of a entrypoint.tsx file written?
@@ -49,7 +49,7 @@ Read from 3872 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 177 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-bubble.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts` |
+| kebab | 178 | `apps/archipel/site/src/components/organisms/account/account-view.core.ts`, `apps/archipel/site/src/components/organisms/board-bubble.core.ts`, `apps/archipel/site/src/components/organisms/board-camera.core.ts` |
 | camel | 2 | `apps/last-loop-lepin/site/src/components/organisms/useGpxFile.ts`, `apps/last-loop-lepin/site/src/components/organisms/useRunnerPhotoUpload.ts` |
 
 ## How is the name of a types.ts file written?
@@ -67,7 +67,7 @@ Read from 3872 source file(s).
 
 | Spelling | Files | For example |
 | --- | --- | --- |
-| kebab | 159 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
+| kebab | 160 | `apps/archipel/api/src/games/join-code.utils.ts`, `apps/archipel/api/src/games/player-token.utils.ts`, `apps/archipel/site/src/lib/board/board-drawing.utils.ts` |
 | camel | 6 | `apps/borsouvertures/site/src/openings/openingIds.utils.ts`, `apps/borsouvertures/site/src/openings/openingsLoad.utils.ts`, `apps/borsouvertures/site/src/openings/parseOpenings.utils.ts` |
 
 ## Does a file in borso-fr say which layer it is in?
@@ -114,15 +114,15 @@ than 3 files is either a convention nobody wrote down or an accident.
 
 | Suffix | Files |
 | --- | --- |
-| `.core.ts` | 1022 |
-| `.utils.ts` | 251 |
+| `.core.ts` | 1026 |
+| `.utils.ts` | 252 |
 | `.adapter.ts` | 166 |
 | `.service.ts` | 160 |
 | `.controller.ts` | 117 |
 | `.setup.ts` | 114 |
 | `.hook.ts` | 101 |
 | `.queries.ts` | 94 |
-| `.repository.ts` | 90 |
+| `.repository.ts` | 92 |
 | `.schema.ts` | 87 |
 | `.types.ts` | 68 |
 | `.config.ts` | 45 |

@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `aed7dd549`, from the last 400 commit(s).
+Read at `127b2139a`, from the last 400 commit(s).
 
 18 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -33,7 +33,7 @@ together.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 33% | 4 | 11 / 5 |
+| `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 29% | 4 | 12 / 6 |
 
 ## Coupled, and connected
 

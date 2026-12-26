@@ -19,7 +19,7 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `aed7dd549`, from the last 400 commit(s) over 3872 tracked source file(s).
+Read at `127b2139a`, from the last 400 commit(s) over 3885 tracked source file(s).
 
 ## The files
 
@@ -31,6 +31,7 @@ Read at `aed7dd549`, from the last 400 commit(s) over 3872 tracked source file(s
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 9 | organism | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 9 | organism | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 7 | organism | follows no recorded pattern | 7 |
+| `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/browser/band-page.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/observability/error-reporting.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
@@ -38,20 +39,19 @@ Read at `aed7dd549`, from the last 400 commit(s) over 3872 tracked source file(s
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/last-loop-lepin/site/src/lib/api.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
-| `apps/pragma/api/src/__test/test-seed.service.ts` | 2 | service | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/setlists/setlist-position.service.ts` | 2 | service | follows no recorded pattern | 2 |
+| `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/components/molecules/DeezerTrackTakenNotice.tsx` | 2 | molecule | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/components/molecules/SetlistSummaryRow.tsx` | 2 | molecule | follows no recorded pattern | 2 |
+| `apps/pragma/site/src/lib/listen-links.utils.ts` | 2 | utils | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/routes/setlists/SessionSetlistRedirectPage.tsx` | 2 | route | follows no recorded pattern | 2 |
 | `apps/pragma/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/pragma/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/talos/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/talos/site/src/lib/query-client.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
-| `apps/talos/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
-| `infra/cdk/src/internal/agent-reader/index.ts` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 
-49 more file(s) score above zero and are not shown.
+50 more file(s) score above zero and are not shown.
 
 ## The next blueprint worth writing
 
@@ -62,12 +62,12 @@ one.
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
 | organism | 9 | 36 |
-| setup | 48 | 34 |
+| setup | 48 | 35 |
 | config | 30 | 17 |
 | route | 5 | 14 |
-| service | 6 | 8 |
+| service | 6 | 9 |
 | client | 4 | 6 |
+| atom | 12 | 5 |
 | molecule | 5 | 5 |
 | unknown | 18 | 5 |
-| atom | 12 | 4 |
 | entrypoint | 5 | 3 |
