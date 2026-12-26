@@ -13,8 +13,8 @@ that drives a ratified feature spec from its plan to an opened pull request.
 The substrate choice is in
 [ADR-2026-06-05T2337](adr-2026-06-05T2337-dynamic-workflows-for-orchestration).
 The script is
-[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/.claude/workflows/feature-pipeline.js),
-and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/.claude/workflows/README.md) says
+[`.claude/workflows/feature-pipeline.js`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/.claude/workflows/feature-pipeline.js),
+and [`.claude/workflows/README.md`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/.claude/workflows/README.md) says
 how it is built.
 
 ## Launch
@@ -50,7 +50,7 @@ first agent of the script checks the same and stops the run.
 ## Outcomes
 
 The workflow returns one outcome, and
-[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/.claude/commands/feature-pipeline.md)
+[`.claude/commands/feature-pipeline.md`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/.claude/commands/feature-pipeline.md)
 says what the main session does with each.
 
 - `pr-opened`. The pull request is ready for review, and its body carries

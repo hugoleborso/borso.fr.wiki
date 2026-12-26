@@ -103,8 +103,8 @@ OpenStreetMap copyright page.
 
 ## Implementation pointers
 
-- Spec: [`docs/features/pragma/bar-owner/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/docs/features/pragma/bar-owner/spec/spec.md)
-- Plan: [`docs/features/pragma/bar-owner/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/docs/features/pragma/bar-owner/plan/plan.md)
+- Spec: [`docs/features/pragma/bar-owner/spec/spec.md`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/docs/features/pragma/bar-owner/spec/spec.md)
+- Plan: [`docs/features/pragma/bar-owner/plan/plan.md`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/docs/features/pragma/bar-owner/plan/plan.md)
 - Commit: pending
 - Files: `apps/pragma/api/src/bars/bar-search.adapter.ts`,
   `apps/pragma/api/src/bars/bar-search.core.ts`,

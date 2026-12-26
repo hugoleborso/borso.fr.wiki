@@ -118,10 +118,10 @@ on the read side. See the companion knowledge entry
 code gets a lint error.* Shipped as the Biome Grit plugin
 `no-direct-api-fetch-in-site.grit`, registered in
 `apps/last-loop-lepin/biome.jsonc`; the rule survived the move off Biome and is
-now [`lint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/lint-rules/no-direct-api-fetch-in-site.js),
+now [`lint-rules/no-direct-api-fetch-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/lint-rules/no-direct-api-fetch-in-site.js),
 which fires on a string or template literal starting with `/api/` passed as the
 first argument to `fetch`. Its sibling
-[`lint-rules/no-api-anchor-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/lint-rules/no-api-anchor-in-site.js)
+[`lint-rules/no-api-anchor-in-site.js`](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/lint-rules/no-api-anchor-in-site.js)
 refuses the same path in a JSX attribute, such as a link's `href`.
 Dynamic URLs (variables, absolute URLs returned by the API) are
 intentionally not caught. Those are the legitimate non-apiClient

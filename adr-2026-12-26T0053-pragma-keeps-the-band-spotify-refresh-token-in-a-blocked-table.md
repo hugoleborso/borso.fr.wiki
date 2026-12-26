@@ -8,7 +8,7 @@
 ## Context
 
 A member exports a setlist as a playlist in the band's one Spotify account
-([spec](https://github.com/hugoleborso/borso.fr/blob/127b2139a29d0ec3c13322cb0c00bace697931af/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)). Spotify
+([spec](https://github.com/hugoleborso/borso.fr/blob/2999ec6e9469036d02f5b631999db4a7717d5aba/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)). Spotify
 lets pragma write there only with a token a person approved. That token is a
 refresh token. It lasts 180 days from the approval, and a refresh sometimes
 returns a new one that replaces it (Spotify's page on refreshing tokens, read

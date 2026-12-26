@@ -19,7 +19,7 @@ This is a report, not a gate. The input is the history, so it changes on
 every commit whether or not any source moved, and a freshness check on it
 would fail every commit for a reason nobody could act on.
 
-Read at `127b2139a`, from the last 400 commit(s).
+Read at `2999ec6e9`, from the last 400 commit(s).
 
 18 pair(s) are left out because the module graph does not
 describe one of the two files: deleted, renamed, or in a workspace the graph
@@ -33,7 +33,7 @@ together.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 29% | 4 | 12 / 6 |
+| `apps/pragma/site/src/components/organisms/SongDetail.tsx` | `apps/pragma/site/src/components/organisms/VoteDeck.tsx` | 25% | 4 | 13 / 7 |
 
 ## Coupled, and connected
 
@@ -42,7 +42,7 @@ graph already admits to it.
 
 | File | Changes with | Degree | Shared | Their commits |
 | --- | --- | --- | --- | --- |
-| `apps/pragma/site/src/components/organisms/SketchTimeline.tsx` | `apps/pragma/site/src/routes/compos/sketch-timeline.core.ts` | 50% | 4 | 7 / 5 |
+| `apps/pragma/site/src/components/organisms/SketchTimeline.tsx` | `apps/pragma/site/src/routes/compos/sketch-timeline.core.ts` | 44% | 4 | 8 / 5 |
 | `apps/pragma/site/src/components/organisms/setlist-breaks.core.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 33% | 4 | 8 / 8 |
 | `apps/pragma/site/src/lib/queries/setlist-entries.queries.ts` | `apps/pragma/site/src/lib/queries/setlists.utils.ts` | 29% | 5 | 14 / 8 |
 | `apps/pragma/site/src/lib/failure-notice.core.ts` | `apps/pragma/site/src/lib/failure-notice.store.ts` | 29% | 7 | 15 / 16 |

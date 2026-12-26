@@ -19,37 +19,37 @@ The input is the history, so the page changes on every commit whether or
 not any source moved; a staleness gate would fail every commit for a reason
 nobody could act on. It records the commit it was read at instead.
 
-Read at `127b2139a`, from the last 400 commit(s) over 3885 tracked source file(s).
+Read at `2999ec6e9`, from the last 400 commit(s) over 3898 tracked source file(s).
 
 ## The files
 
 | File | Commits | Layer | Weak because | Risk |
 | --- | --- | --- | --- | --- |
 | `apps/pragma/site/src/lib/query-client.setup.ts` | 20 | setup | follows no recorded pattern | 20 |
-| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 10 | route | follows no recorded pattern | 10 |
-| `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 9 | organism | follows no recorded pattern | 9 |
+| `apps/pragma/site/src/routes/improvements/ImprovementsPage.tsx` | 11 | route | follows no recorded pattern | 11 |
+| `apps/pragma/site/src/components/organisms/AttachSetlistDialog.tsx` | 10 | organism | follows no recorded pattern | 10 |
 | `apps/pragma/site/src/components/organisms/setlist-breaks.hook.ts` | 9 | organism | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/SetlistHeaderActions.tsx` | 9 | organism | follows no recorded pattern | 9 |
 | `apps/pragma/site/src/components/organisms/practice-songs.hook.ts` | 7 | organism | follows no recorded pattern | 7 |
+| `apps/borso-fr/site/src/12-travaux/App.tsx` | 2 | unknown | follows no recorded pattern; the path does not say what the file is | 4 |
+| `apps/pragma/site/src/App.tsx` | 4 | entrypoint | follows no recorded pattern | 4 |
 | `apps/pragma/api/src/__test/test-seed.service.ts` | 3 | service | follows no recorded pattern | 3 |
 | `apps/pragma/browser/band-page.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
-| `apps/pragma/site/src/App.tsx` | 3 | entrypoint | follows no recorded pattern | 3 |
+| `apps/pragma/site/src/components/molecules/SetlistSummaryRow.tsx` | 3 | molecule | follows no recorded pattern | 3 |
 | `apps/pragma/site/src/observability/error-reporting.setup.ts` | 3 | setup | follows no recorded pattern | 3 |
-| `apps/borso-fr/site/src/12-travaux/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
 | `apps/borso-fr/site/src/art/mondrian/App.tsx` | 1 | unknown | follows no recorded pattern; the path does not say what the file is | 2 |
+| `apps/last-loop-lepin/site/src/components/atoms/HeadlineTicket.tsx` | 2 | atom | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/site/src/components/molecules/date-picker-styles.ts` | 2 | molecule | follows no recorded pattern | 2 |
+| `apps/last-loop-lepin/site/src/components/organisms/navigation-styles.ts` | 2 | organism | follows no recorded pattern | 2 |
 | `apps/last-loop-lepin/site/src/lib/api.ts` | 2 | unknown | the path does not say what the file is | 2 |
 | `apps/mois-des-darons/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
 | `apps/pragma/api/src/setlists/setlist-position.service.ts` | 2 | service | follows no recorded pattern | 2 |
 | `apps/pragma/scripts/task-metrics/audit-seed.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/components/molecules/DeezerTrackTakenNotice.tsx` | 2 | molecule | follows no recorded pattern | 2 |
-| `apps/pragma/site/src/components/molecules/SetlistSummaryRow.tsx` | 2 | molecule | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/lib/listen-links.utils.ts` | 2 | utils | follows no recorded pattern | 2 |
 | `apps/pragma/site/src/routes/setlists/SessionSetlistRedirectPage.tsx` | 2 | route | follows no recorded pattern | 2 |
 | `apps/pragma/vite.config.ts` | 2 | config | follows no recorded pattern | 2 |
-| `apps/pragma/vitest.mutation.config.ts` | 2 | config | follows no recorded pattern | 2 |
-| `apps/talos/api/src/helpers/secrets/parameter-store.client.ts` | 2 | client | follows no recorded pattern | 2 |
-| `apps/talos/site/src/lib/query-client.setup.ts` | 2 | setup | follows no recorded pattern | 2 |
 
 50 more file(s) score above zero and are not shown.
 
@@ -61,13 +61,13 @@ one.
 
 | Layer | Files following nothing | Their commits |
 | --- | --- | --- |
-| organism | 9 | 36 |
+| organism | 9 | 38 |
 | setup | 48 | 35 |
 | config | 30 | 17 |
-| route | 5 | 14 |
+| route | 5 | 15 |
 | service | 6 | 9 |
+| molecule | 5 | 7 |
+| atom | 12 | 6 |
 | client | 4 | 6 |
-| atom | 12 | 5 |
-| molecule | 5 | 5 |
-| unknown | 18 | 5 |
-| entrypoint | 5 | 3 |
+| unknown | 18 | 6 |
+| entrypoint | 5 | 4 |
