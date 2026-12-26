@@ -10,7 +10,7 @@
 pragma talks to Spotify with the client-credentials flow, which reaches the
 search endpoint and nothing that belongs to a person (ADR-2026-09-15T2023).
 Creating a playlist in the band's account needs a person's approval
-([spec](https://github.com/hugoleborso/borso.fr/blob/f1948f29a76921f6991934f1934de6dcea94ec5b/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)). The
+([spec](https://github.com/hugoleborso/borso.fr/blob/707d8c71da9edd68c028c3615b34ad209842d9af/docs/features/pragma/setlist-spotify-playlist/spec/spec.md)). The
 operator chose one account for the whole band, connected from the Band tab by
 any member (his answers, 2026-12-26).
 
