@@ -7,7 +7,7 @@
 
 ## Context
 
-A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/c04020773ac89c3c340fa56f9f7a131cea2da38b/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
+A change made in pragma lives in memory until the server answers. A network cut rolls it back, closing the app without network erases it, and an answer lost after the commit makes the member enter it twice. The three were measured on 2026-12-23 ([spec](https://github.com/hugoleborso/borso.fr/blob/781317d15c64430c607f65a4aa5d110987acc79e/docs/features/pragma/writes-survive-the-network/spec/spec.md)). The site has 90 mutations and the API has more than 50 write routes, so protection added hook by hook would miss the next one. [ADR-2026-11-01T1313](adr-2026-11-01T1313-pragma-offline-reads-through-the-query-cache) put offline writes out of scope, and the operator's request of 2026-12-23 puts them in.
 
 ## Criteria
 
